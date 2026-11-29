@@ -391,6 +391,14 @@
     "id": 105,
     "name": "Stade Brestois"
   },
+  "2720": {
+    "id": 2720,
+    "name": "Kongsvinger"
+  },
+  "4429": {
+    "id": 4429,
+    "name": "Stabæk Fotball"
+  },
   "2072": {
     "id": 2072,
     "name": "Renaissance Zemamra"
@@ -3079,14 +3087,6 @@
     "id": 1865,
     "name": "SG Dynamo Dresden"
   },
-  "2731": {
-    "id": 2731,
-    "name": "FK Pardubice"
-  },
-  "120": {
-    "id": 120,
-    "name": "SK Slavia Praha"
-  },
   "125": {
     "id": 125,
     "name": "Galatasaray"
@@ -3118,6 +3118,14 @@
   "593": {
     "id": 593,
     "name": "Pyramids FC"
+  },
+  "2731": {
+    "id": 2731,
+    "name": "FK Pardubice"
+  },
+  "120": {
+    "id": 120,
+    "name": "SK Slavia Praha"
   },
   "346": {
     "id": 346,
@@ -3830,10 +3838,6 @@
   "450": {
     "id": 450,
     "name": "Örgryte IS"
-  },
-  "4429": {
-    "id": 4429,
-    "name": "Stabæk Fotball"
   },
   "3741": {
     "id": 3741,
