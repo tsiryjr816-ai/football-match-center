@@ -271,14 +271,6 @@
     "id": 5269,
     "name": "Delfín"
   },
-  "778": {
-    "id": 778,
-    "name": "LDU"
-  },
-  "793": {
-    "id": 793,
-    "name": "Independiente del Valle"
-  },
   "776": {
     "id": 776,
     "name": "Barcelona SC Guayaquil"
@@ -286,14 +278,6 @@
   "752": {
     "id": 752,
     "name": "Macará"
-  },
-  "2687": {
-    "id": 2687,
-    "name": "Aucas"
-  },
-  "803": {
-    "id": 803,
-    "name": "Universidad Católica del Ecuador"
   },
   "3512": {
     "id": 3512,
@@ -1670,6 +1654,22 @@
   "4580": {
     "id": 4580,
     "name": "Deportes Concepción"
+  },
+  "778": {
+    "id": 778,
+    "name": "LDU"
+  },
+  "793": {
+    "id": 793,
+    "name": "Independiente del Valle"
+  },
+  "2687": {
+    "id": 2687,
+    "name": "Aucas"
+  },
+  "803": {
+    "id": 803,
+    "name": "Universidad Católica del Ecuador"
   },
   "31": {
     "id": 31,
