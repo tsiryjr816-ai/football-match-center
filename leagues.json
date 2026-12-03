@@ -783,10 +783,10 @@
           {
             "stage": "group-stage",
             "stage_name": "Group stage",
-            "matches": 49,
-            "rounds": 12,
+            "matches": 53,
+            "rounds": 13,
             "start_date": "2026-01-18",
-            "end_date": "2026-12-06"
+            "end_date": "2026-12-10"
           },
           {
             "stage": "quarterfinals",
