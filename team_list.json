@@ -1119,14 +1119,6 @@
     "id": 1935,
     "name": "Urawa Red Diamonds"
   },
-  "4800": {
-    "id": 4800,
-    "name": "Real Cartagena"
-  },
-  "4642": {
-    "id": 4642,
-    "name": "Envigado FC"
-  },
   "736": {
     "id": 736,
     "name": "Millonarios"
@@ -1142,6 +1134,14 @@
   "771": {
     "id": 771,
     "name": "Atlético Bucaramanga"
+  },
+  "4800": {
+    "id": 4800,
+    "name": "Real Cartagena"
+  },
+  "4642": {
+    "id": 4642,
+    "name": "Envigado FC"
   },
   "62": {
     "id": 62,
