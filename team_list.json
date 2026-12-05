@@ -2383,6 +2383,14 @@
     "id": 1802,
     "name": "Stal Rzeszów"
   },
+  "5138": {
+    "id": 5138,
+    "name": "Seoul E-Land FC"
+  },
+  "1957": {
+    "id": 1957,
+    "name": "Gwangju FC"
+  },
   "1945": {
     "id": 1945,
     "name": "Kashiwa Reysol"
@@ -3615,6 +3623,10 @@
     "id": 2078,
     "name": "Rosenborg BK"
   },
+  "203": {
+    "id": 203,
+    "name": "Coventry City"
+  },
   "6752": {
     "id": 6752,
     "name": "Latina"
@@ -3718,10 +3730,6 @@
   "1362": {
     "id": 1362,
     "name": "St. Johnstone"
-  },
-  "203": {
-    "id": 203,
-    "name": "Coventry City"
   },
   "2080": {
     "id": 2080,
@@ -3871,10 +3879,6 @@
     "id": 2386,
     "name": "Western Sydney Wanderers"
   },
-  "5138": {
-    "id": 5138,
-    "name": "Seoul E-Land FC"
-  },
   "5137": {
     "id": 5137,
     "name": "Daegu FC"
@@ -3898,10 +3902,6 @@
   "1959": {
     "id": 1959,
     "name": "FC Anyang"
-  },
-  "1957": {
-    "id": 1957,
-    "name": "Gwangju FC"
   },
   "1952": {
     "id": 1952,
