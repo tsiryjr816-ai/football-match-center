@@ -1367,6 +1367,14 @@
     "id": 187,
     "name": "Kasımpaşa"
   },
+  "2184": {
+    "id": 2184,
+    "name": "TPS Akatemia"
+  },
+  "2136": {
+    "id": 2136,
+    "name": "Pargas IF"
+  },
   "2340": {
     "id": 2340,
     "name": "Melbourne Victory"
@@ -2607,14 +2615,6 @@
     "id": 145,
     "name": "Rangers"
   },
-  "68": {
-    "id": 68,
-    "name": "Fiorentina"
-  },
-  "4095": {
-    "id": 4095,
-    "name": "Guiseley AFC"
-  },
   "6195": {
     "id": 6195,
     "name": "Monopoli"
@@ -2622,6 +2622,14 @@
   "5045": {
     "id": 5045,
     "name": "Giugliano"
+  },
+  "68": {
+    "id": 68,
+    "name": "Fiorentina"
+  },
+  "4095": {
+    "id": 4095,
+    "name": "Guiseley AFC"
   },
   "2350": {
     "id": 2350,
@@ -3826,6 +3834,14 @@
   "341": {
     "id": 341,
     "name": "Lokomotiv Sofia"
+  },
+  "901": {
+    "id": 901,
+    "name": "Cianorte"
+  },
+  "9675": {
+    "id": 9675,
+    "name": "Cianorte Futebol Amador"
   },
   "1834": {
     "id": 1834,

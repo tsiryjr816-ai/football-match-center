@@ -1214,7 +1214,7 @@
       "id": 115,
       "name": "Women's Super League",
       "country": "England",
-      "is_women": false,
+      "is_women": true,
       "is_active": true,
       "current_season": {
         "id": 2414,
@@ -1582,7 +1582,7 @@
       "id": 120,
       "name": "UEFA Women's Champions League",
       "country": "Europe",
-      "is_women": false,
+      "is_women": true,
       "is_active": true,
       "current_season": {
         "id": 2396,
