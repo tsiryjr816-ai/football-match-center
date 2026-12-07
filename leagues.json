@@ -1106,6 +1106,14 @@
             "rounds": 1,
             "start_date": "2026-12-04",
             "end_date": "2026-12-07"
+          },
+          {
+            "stage": "round-3",
+            "stage_name": "Round 3",
+            "matches": 32,
+            "rounds": 1,
+            "start_date": "2027-01-09",
+            "end_date": "2027-01-09"
           }
         ]
       }
