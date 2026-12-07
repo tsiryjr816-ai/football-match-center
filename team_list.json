@@ -239,6 +239,30 @@
     "id": 362,
     "name": "FC Petrolul Ploiești"
   },
+  "802": {
+    "id": 802,
+    "name": "Alianza Lima"
+  },
+  "782": {
+    "id": 782,
+    "name": "Universitario de Deportes"
+  },
+  "803": {
+    "id": 803,
+    "name": "Universidad Católica del Ecuador"
+  },
+  "778": {
+    "id": 778,
+    "name": "LDU"
+  },
+  "752": {
+    "id": 752,
+    "name": "Macará"
+  },
+  "2687": {
+    "id": 2687,
+    "name": "Aucas"
+  },
   "457": {
     "id": 457,
     "name": "USA"
@@ -271,14 +295,6 @@
     "id": 9437,
     "name": "Manta FC"
   },
-  "5100": {
-    "id": 5100,
-    "name": "Mushuc Runa SC"
-  },
-  "740": {
-    "id": 740,
-    "name": "Deportivo Cuenca"
-  },
   "5269": {
     "id": 5269,
     "name": "Delfín"
@@ -286,30 +302,6 @@
   "5271": {
     "id": 5271,
     "name": "Técnico Universitario"
-  },
-  "803": {
-    "id": 803,
-    "name": "Universidad Católica del Ecuador"
-  },
-  "778": {
-    "id": 778,
-    "name": "LDU"
-  },
-  "752": {
-    "id": 752,
-    "name": "Macará"
-  },
-  "2687": {
-    "id": 2687,
-    "name": "Aucas"
-  },
-  "793": {
-    "id": 793,
-    "name": "Independiente del Valle"
-  },
-  "776": {
-    "id": 776,
-    "name": "Barcelona SC Guayaquil"
   },
   "57": {
     "id": 57,
@@ -342,6 +334,14 @@
   "63": {
     "id": 63,
     "name": "AC Milan"
+  },
+  "793": {
+    "id": 793,
+    "name": "Independiente del Valle"
+  },
+  "776": {
+    "id": 776,
+    "name": "Barcelona SC Guayaquil"
   },
   "122": {
     "id": 122,
@@ -1885,7 +1885,7 @@
   },
   "3882": {
     "id": 3882,
-    "name": "Sepsi OSK Sfântu Gheorghe"
+    "name": "ACS Sepsi OSK Sfântu Gheorghe"
   },
   "174": {
     "id": 174,
@@ -3055,6 +3055,14 @@
     "id": 8463,
     "name": "Brisbane Roar"
   },
+  "1957": {
+    "id": 1957,
+    "name": "Gwangju FC"
+  },
+  "5138": {
+    "id": 5138,
+    "name": "Seoul E-Land FC"
+  },
   "1943": {
     "id": 1943,
     "name": "Shimizu S-Pulse"
@@ -3086,6 +3094,22 @@
   "9583": {
     "id": 9583,
     "name": "Club América"
+  },
+  "278": {
+    "id": 278,
+    "name": "Vancouver Whitecaps"
+  },
+  "274": {
+    "id": 274,
+    "name": "St.Louis City"
+  },
+  "5100": {
+    "id": 5100,
+    "name": "Mushuc Runa SC"
+  },
+  "740": {
+    "id": 740,
+    "name": "Deportivo Cuenca"
   },
   "3402": {
     "id": 3402,
@@ -3634,14 +3658,6 @@
   "1802": {
     "id": 1802,
     "name": "Stal Rzeszów"
-  },
-  "5138": {
-    "id": 5138,
-    "name": "Seoul E-Land FC"
-  },
-  "1957": {
-    "id": 1957,
-    "name": "Gwangju FC"
   },
   "1972": {
     "id": 1972,
