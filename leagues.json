@@ -305,10 +305,10 @@
           {
             "stage": "final",
             "stage_name": "Final",
-            "matches": 1,
+            "matches": 2,
             "rounds": 1,
             "start_date": "2026-05-24",
-            "end_date": "2026-05-24"
+            "end_date": "2026-12-12"
           }
         ]
       }
@@ -1110,7 +1110,7 @@
           {
             "stage": "round-3",
             "stage_name": "Round 3",
-            "matches": 32,
+            "matches": 33,
             "rounds": 1,
             "start_date": "2027-01-09",
             "end_date": "2027-01-09"
