@@ -1,5 +1,5 @@
 {
-  "count": 9291,
+  "count": 9133,
   "next": "https://sports.bzzoiro.com/api/v2/teams/?limit=50&offset=50",
   "previous": null,
   "results": [
@@ -9,6 +9,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -17,6 +18,7 @@
       "short_name": "1B",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -25,6 +27,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -33,6 +36,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -41,6 +45,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -49,6 +54,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -57,6 +63,7 @@
       "short_name": "FCB",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -65,6 +72,7 @@
       "short_name": "COL",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -73,6 +81,7 @@
       "short_name": "MAG",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -81,6 +90,7 @@
       "short_name": "SLO",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -89,6 +99,7 @@
       "short_name": "TPR",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -97,14 +108,7 @@
       "short_name": "FCU",
       "country": "",
       "country_code": "",
-      "venue_id": null
-    },
-    {
-      "id": 9552,
-      "name": "1. FSV Mainz 05",
-      "short_name": "",
-      "country": "",
-      "country_code": "",
+      "gender": "",
       "venue_id": null
     },
     {
@@ -113,6 +117,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -121,6 +126,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -129,6 +135,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -137,6 +144,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -145,6 +153,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -153,6 +162,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -161,6 +171,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -169,6 +180,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -177,6 +189,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -185,6 +198,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -193,6 +207,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -201,6 +216,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -209,6 +225,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -217,6 +234,7 @@
       "short_name": "AAB",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -225,6 +243,7 @@
       "short_name": "AA2",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -233,6 +252,7 @@
       "short_name": "FOA",
       "country": "",
       "country_code": "",
+      "gender": "",
       "venue_id": null
     },
     {
@@ -241,6 +261,7 @@
       "short_name": "AAL",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -249,6 +270,7 @@
       "short_name": "ALD",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -257,6 +279,7 @@
       "short_name": "ABM",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -265,6 +288,7 @@
       "short_name": "AMU",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -273,6 +297,7 @@
       "short_name": "AQS",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -281,6 +306,7 @@
       "short_name": "ABU",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -289,6 +315,7 @@
       "short_name": "AQU",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -297,6 +324,7 @@
       "short_name": "AEA",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -305,6 +333,7 @@
       "short_name": "",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -313,6 +342,7 @@
       "short_name": "ABA",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -321,6 +351,7 @@
       "short_name": "AGO",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -329,6 +360,7 @@
       "short_name": "Pinzolo Valrendena",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -337,6 +369,7 @@
       "short_name": "ACI",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -345,6 +378,7 @@
       "short_name": "POR",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -353,6 +387,7 @@
       "short_name": "ASD",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -361,6 +396,7 @@
       "short_name": "ACA",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -369,6 +405,7 @@
       "short_name": "ASS",
       "country": "",
       "country_code": "",
+      "gender": "",
       "venue_id": null
     },
     {
@@ -377,6 +414,7 @@
       "short_name": "ALC",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -385,6 +423,7 @@
       "short_name": "AAU",
       "country": "",
       "country_code": "",
+      "gender": "",
       "venue_id": null
     },
     {
@@ -393,6 +432,7 @@
       "short_name": "ADA",
       "country": "",
       "country_code": "",
+      "gender": "M",
       "venue_id": null
     },
     {
@@ -401,6 +441,16 @@
       "short_name": "CAR",
       "country": "",
       "country_code": "",
+      "gender": "M",
+      "venue_id": null
+    },
+    {
+      "id": 8357,
+      "name": "Adc Proenca A Nova",
+      "short_name": "",
+      "country": "",
+      "country_code": "",
+      "gender": "",
       "venue_id": null
     }
   ]

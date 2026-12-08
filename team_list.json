@@ -943,14 +943,6 @@
     "id": 564,
     "name": "Rivers United"
   },
-  "577": {
-    "id": 577,
-    "name": "Shooting Stars"
-  },
-  "581": {
-    "id": 581,
-    "name": "Niger Tornadoes"
-  },
   "568": {
     "id": 568,
     "name": "Enyimba"
@@ -3478,6 +3470,14 @@
   "428": {
     "id": 428,
     "name": "Raków Częstochowa"
+  },
+  "577": {
+    "id": 577,
+    "name": "Shooting Stars"
+  },
+  "581": {
+    "id": 581,
+    "name": "Niger Tornadoes"
   },
   "8758": {
     "id": 8758,
