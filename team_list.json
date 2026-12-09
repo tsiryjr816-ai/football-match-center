@@ -1759,6 +1759,14 @@
     "id": 4223,
     "name": "1. FC Slovácko"
   },
+  "8326": {
+    "id": 8326,
+    "name": "JD Lajense"
+  },
+  "8290": {
+    "id": 8290,
+    "name": "Imortal Deportivo Clube"
+  },
   "1362": {
     "id": 1362,
     "name": "St. Johnstone"
@@ -1802,14 +1810,6 @@
   "179": {
     "id": 179,
     "name": "SC Telstar"
-  },
-  "8326": {
-    "id": 8326,
-    "name": "JD Lajense"
-  },
-  "8290": {
-    "id": 8290,
-    "name": "Imortal Deportivo Clube"
   },
   "8292": {
     "id": 8292,
@@ -1955,13 +1955,13 @@
     "id": 275,
     "name": "Charlotte FC"
   },
-  "755": {
-    "id": 755,
-    "name": "River Plate"
-  },
   "792": {
     "id": 792,
     "name": "Rosario Central"
+  },
+  "755": {
+    "id": 755,
+    "name": "River Plate"
   },
   "772": {
     "id": 772,
@@ -2394,6 +2394,14 @@
   "1467": {
     "id": 1467,
     "name": "CE Sabadell"
+  },
+  "905": {
+    "id": 905,
+    "name": "ASA"
+  },
+  "5533": {
+    "id": 5533,
+    "name": "Falcon-SE FC"
   },
   "4662": {
     "id": 4662,
