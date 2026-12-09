@@ -115,7 +115,15 @@
       "country": "Africa",
       "is_women": true,
       "is_active": true,
-      "current_season": null
+      "current_season": {
+        "id": 2447,
+        "name": "Africa Cup of Nations, Women 2026",
+        "year": 2026,
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "is_current": true,
+        "stages": []
+      }
     },
     {
       "id": 60,
@@ -183,7 +191,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 252,
+            "matches": 251,
             "rounds": 30,
             "start_date": "2026-08-21",
             "end_date": "2027-05-15"
@@ -352,7 +360,15 @@
       "country": "Asia",
       "is_women": true,
       "is_active": true,
-      "current_season": null
+      "current_season": {
+        "id": 2431,
+        "name": "AFC Asian Cup, Women 2026",
+        "year": 2026,
+        "start_date": "2026-01-01",
+        "end_date": "2026-12-31",
+        "is_current": true,
+        "stages": []
+      }
     },
     {
       "id": 61,
@@ -687,7 +703,7 @@
       "id": 119,
       "name": "Northern Super League",
       "country": "Canada",
-      "is_women": false,
+      "is_women": true,
       "is_active": true,
       "current_season": {
         "id": 2379,
@@ -741,7 +757,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 248,
+            "matches": 247,
             "rounds": 30,
             "start_date": "2026-01-30",
             "end_date": "2026-12-06"
@@ -1151,7 +1167,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 574,
+            "matches": 575,
             "rounds": 46,
             "start_date": "2026-08-15",
             "end_date": "2027-05-08"

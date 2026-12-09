@@ -1,5 +1,5 @@
 {
-  "count": 9133,
+  "count": 9591,
   "next": "https://sports.bzzoiro.com/api/v2/teams/?limit=50&offset=50",
   "previous": null,
   "results": [
@@ -85,6 +85,15 @@
       "venue_id": null
     },
     {
+      "id": 10230,
+      "name": "1. FC Slovácko",
+      "short_name": "SLO",
+      "country": "",
+      "country_code": "",
+      "gender": "",
+      "venue_id": null
+    },
+    {
       "id": 7874,
       "name": "1. FC Slovácko B",
       "short_name": "SLO",
@@ -106,6 +115,15 @@
       "id": 8907,
       "name": "1. FC Union Berlin U19",
       "short_name": "FCU",
+      "country": "",
+      "country_code": "",
+      "gender": "",
+      "venue_id": null
+    },
+    {
+      "id": 10058,
+      "name": "1. FFC Turbine Potsdam",
+      "short_name": "POT",
       "country": "",
       "country_code": "",
       "gender": "",
@@ -283,6 +301,15 @@
       "venue_id": null
     },
     {
+      "id": 10031,
+      "name": "Abu Dhabi Country Club",
+      "short_name": "ABU",
+      "country": "",
+      "country_code": "",
+      "gender": "",
+      "venue_id": null
+    },
+    {
       "id": 2419,
       "name": "Abu Muslim",
       "short_name": "AMU",
@@ -373,6 +400,15 @@
       "venue_id": null
     },
     {
+      "id": 10139,
+      "name": "AC Olimpia Gherla",
+      "short_name": "AOG",
+      "country": "",
+      "country_code": "",
+      "gender": "",
+      "venue_id": null
+    },
+    {
       "id": 2510,
       "name": "AC Port Of Spain",
       "short_name": "POR",
@@ -415,42 +451,6 @@
       "country": "",
       "country_code": "",
       "gender": "M",
-      "venue_id": null
-    },
-    {
-      "id": 9500,
-      "name": "AD Alcorcon U19",
-      "short_name": "AAU",
-      "country": "",
-      "country_code": "",
-      "gender": "",
-      "venue_id": null
-    },
-    {
-      "id": 2742,
-      "name": "Adama City",
-      "short_name": "ADA",
-      "country": "",
-      "country_code": "",
-      "gender": "M",
-      "venue_id": null
-    },
-    {
-      "id": 2476,
-      "name": "AD Cartaya",
-      "short_name": "CAR",
-      "country": "",
-      "country_code": "",
-      "gender": "M",
-      "venue_id": null
-    },
-    {
-      "id": 8357,
-      "name": "Adc Proenca A Nova",
-      "short_name": "",
-      "country": "",
-      "country_code": "",
-      "gender": "",
       "venue_id": null
     }
   ]
