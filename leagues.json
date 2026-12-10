@@ -124,8 +124,8 @@
         "is_current": true,
         "stages": [
           {
-            "stage": "league-phase",
-            "stage_name": "League phase",
+            "stage": "group-stage",
+            "stage_name": "Group stage",
             "matches": 27,
             "rounds": 3,
             "start_date": "2026-07-26",
@@ -410,8 +410,8 @@
         "is_current": true,
         "stages": [
           {
-            "stage": "league-phase",
-            "stage_name": "League phase",
+            "stage": "group-stage",
+            "stage_name": "Group stage",
             "matches": 18,
             "rounds": 3,
             "start_date": "2026-03-01",
