@@ -921,10 +921,10 @@
           {
             "stage": "final",
             "stage_name": "Final",
-            "matches": 2,
+            "matches": 4,
             "rounds": 1,
             "start_date": "2026-06-03",
-            "end_date": "2026-06-08"
+            "end_date": "2026-12-16"
           }
         ]
       }
@@ -986,10 +986,10 @@
           {
             "stage": "final",
             "stage_name": "Final",
-            "matches": 2,
+            "matches": 4,
             "rounds": 1,
             "start_date": "2026-12-04",
-            "end_date": "2026-12-09"
+            "end_date": "2026-12-19"
           }
         ]
       }

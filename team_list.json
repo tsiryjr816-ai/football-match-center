@@ -615,6 +615,14 @@
     "id": 375,
     "name": "Lech Poznań"
   },
+  "771": {
+    "id": 771,
+    "name": "Atlético Bucaramanga"
+  },
+  "797": {
+    "id": 797,
+    "name": "Independiente Santa Fe"
+  },
   "22": {
     "id": 22,
     "name": "Sporting CP"
@@ -815,6 +823,14 @@
     "id": 329,
     "name": "AEK Athens"
   },
+  "619": {
+    "id": 619,
+    "name": "Wiliete SC"
+  },
+  "8758": {
+    "id": 8758,
+    "name": "Interclube Luanda"
+  },
   "4126": {
     "id": 4126,
     "name": "Felgueiras"
@@ -882,6 +898,14 @@
   "1945": {
     "id": 1945,
     "name": "Kashiwa Reysol"
+  },
+  "753": {
+    "id": 753,
+    "name": "América de Cali"
+  },
+  "3891": {
+    "id": 3891,
+    "name": "Once Caldas"
   },
   "1262": {
     "id": 1262,
@@ -1150,14 +1174,6 @@
   "144": {
     "id": 144,
     "name": "FC Viktoria Plzeň"
-  },
-  "577": {
-    "id": 577,
-    "name": "Shooting Stars"
-  },
-  "581": {
-    "id": 581,
-    "name": "Niger Tornadoes"
   },
   "8255": {
     "id": 8255,
@@ -1435,6 +1451,14 @@
     "id": 1410,
     "name": "FK Austria Wien"
   },
+  "5028": {
+    "id": 5028,
+    "name": "SC Maria da Fonte"
+  },
+  "4914": {
+    "id": 4914,
+    "name": "AC Vila Meã"
+  },
   "2076": {
     "id": 2076,
     "name": "Viking FK"
@@ -1534,6 +1558,14 @@
   "23": {
     "id": 23,
     "name": "CD Nacional"
+  },
+  "577": {
+    "id": 577,
+    "name": "Shooting Stars"
+  },
+  "581": {
+    "id": 581,
+    "name": "Niger Tornadoes"
   },
   "8025": {
     "id": 8025,
@@ -1731,14 +1763,6 @@
     "id": 4828,
     "name": "AD Sanjoanense"
   },
-  "5028": {
-    "id": 5028,
-    "name": "SC Maria da Fonte"
-  },
-  "4914": {
-    "id": 4914,
-    "name": "AC Vila Meã"
-  },
   "2845": {
     "id": 2845,
     "name": "SC Braga B"
@@ -1870,10 +1894,6 @@
   "8756": {
     "id": 8756,
     "name": "1º de Maio de Benguela"
-  },
-  "619": {
-    "id": 619,
-    "name": "Wiliete SC"
   },
   "93": {
     "id": 93,
@@ -3666,10 +3686,6 @@
   "428": {
     "id": 428,
     "name": "Raków Częstochowa"
-  },
-  "8758": {
-    "id": 8758,
-    "name": "Interclube Luanda"
   },
   "8754": {
     "id": 8754,
