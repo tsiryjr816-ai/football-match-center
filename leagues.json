@@ -5,7 +5,7 @@
   "results": [
     {
       "id": 30,
-      "name": "Africa Cup of Nations 2025",
+      "name": "Africa Cup of Nations 2023",
       "country": "Africa",
       "is_women": false,
       "is_active": true,
@@ -372,7 +372,7 @@
     },
     {
       "id": 68,
-      "name": "AFC Asian Cup 2027",
+      "name": "AFC Asian Cup 2023",
       "country": "Asia",
       "is_women": false,
       "is_active": true,
@@ -1227,7 +1227,7 @@
             "matches": 33,
             "rounds": 1,
             "start_date": "2027-01-08",
-            "end_date": "2027-01-10"
+            "end_date": "2027-01-11"
           }
         ]
       }
