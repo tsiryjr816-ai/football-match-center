@@ -674,86 +674,13 @@
       "is_women": false,
       "is_active": true,
       "current_season": {
-        "id": 78,
-        "name": "Copa do Brasil 2026",
-        "year": 2026,
-        "start_date": "2026-01-01",
-        "end_date": "2026-12-31",
+        "id": 2455,
+        "name": "Copa do Brasil 2027",
+        "year": 2027,
+        "start_date": "2027-01-01",
+        "end_date": "2027-12-31",
         "is_current": true,
-        "stages": [
-          {
-            "stage": "round-1",
-            "stage_name": "Round 1",
-            "matches": 14,
-            "rounds": 1,
-            "start_date": "2026-02-17",
-            "end_date": "2026-02-20"
-          },
-          {
-            "stage": "round-2",
-            "stage_name": "Round 2",
-            "matches": 44,
-            "rounds": 1,
-            "start_date": "2026-02-24",
-            "end_date": "2026-03-06"
-          },
-          {
-            "stage": "round-3",
-            "stage_name": "Round 3",
-            "matches": 24,
-            "rounds": 1,
-            "start_date": "2026-03-10",
-            "end_date": "2026-03-13"
-          },
-          {
-            "stage": "round-4",
-            "stage_name": "Round 4",
-            "matches": 12,
-            "rounds": 1,
-            "start_date": "2026-03-17",
-            "end_date": "2026-03-19"
-          },
-          {
-            "stage": "round-5",
-            "stage_name": "Round 5",
-            "matches": 32,
-            "rounds": 1,
-            "start_date": "2026-04-21",
-            "end_date": "2026-05-15"
-          },
-          {
-            "stage": "round-of-16",
-            "stage_name": "Round of 16",
-            "matches": 16,
-            "rounds": 1,
-            "start_date": "2026-08-01",
-            "end_date": "2026-08-06"
-          },
-          {
-            "stage": "quarterfinals",
-            "stage_name": "Quarterfinals",
-            "matches": 8,
-            "rounds": 1,
-            "start_date": "2026-08-26",
-            "end_date": "2026-09-03"
-          },
-          {
-            "stage": "semifinals",
-            "stage_name": "Semifinals",
-            "matches": 4,
-            "rounds": 1,
-            "start_date": "2026-11-01",
-            "end_date": "2026-11-08"
-          },
-          {
-            "stage": "final",
-            "stage_name": "Final",
-            "matches": 1,
-            "rounds": 1,
-            "start_date": "2026-12-06",
-            "end_date": "2026-12-06"
-          }
-        ]
+        "stages": []
       }
     },
     {
