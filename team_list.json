@@ -2191,6 +2191,14 @@
     "id": 72,
     "name": "Pisa"
   },
+  "3294": {
+    "id": 3294,
+    "name": "Primeiro de Agosto"
+  },
+  "5021": {
+    "id": 5021,
+    "name": "FC Bravos do Maquis"
+  },
   "5189": {
     "id": 5189,
     "name": "Sagrada Esperança"
@@ -2206,14 +2214,6 @@
   "8760": {
     "id": 8760,
     "name": "Recreativo da Caala"
-  },
-  "5021": {
-    "id": 5021,
-    "name": "FC Bravos do Maquis"
-  },
-  "3294": {
-    "id": 3294,
-    "name": "Primeiro de Agosto"
   },
   "4829": {
     "id": 4829,
@@ -3143,14 +3143,6 @@
     "id": 1436,
     "name": "Salford City"
   },
-  "3516": {
-    "id": 3516,
-    "name": "União de Leiria"
-  },
-  "2415": {
-    "id": 2415,
-    "name": "Abha"
-  },
   "425": {
     "id": 425,
     "name": "Wisła Płock"
@@ -3158,6 +3150,14 @@
   "375": {
     "id": 375,
     "name": "Lech Poznań"
+  },
+  "3516": {
+    "id": 3516,
+    "name": "União de Leiria"
+  },
+  "2415": {
+    "id": 2415,
+    "name": "Abha"
   },
   "771": {
     "id": 771,
@@ -3330,6 +3330,14 @@
   "9574": {
     "id": 9574,
     "name": "Pumas UNAM"
+  },
+  "779": {
+    "id": 779,
+    "name": "Universidad Católica"
+  },
+  "5016": {
+    "id": 5016,
+    "name": "Everton de Viña del Mar"
   },
   "3317": {
     "id": 3317,
