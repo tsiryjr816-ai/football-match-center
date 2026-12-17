@@ -1864,7 +1864,7 @@
           {
             "stage": "round-of-64",
             "stage_name": "Round of 64",
-            "matches": 32,
+            "matches": 33,
             "rounds": 1,
             "start_date": "2026-12-18",
             "end_date": "2026-12-20"

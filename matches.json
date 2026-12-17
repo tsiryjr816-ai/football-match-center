@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:20:27.300433+00:00",
+  "updated_at": "2026-12-17T13:36:05.427104+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-17",
   "date_to": "2026-12-24",
@@ -6815,7 +6815,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -7315,10 +7315,10 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
+        "code": 51,
         "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "wind_speed": 2.9,
+        "temperature_c": 1
       },
       "pitch_condition": null,
       "attendance": null,
@@ -7926,6 +7926,70 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 657417,
+      "league_id": 44,
+      "season_id": 2240,
+      "home_team_id": 99,
+      "home_team": "RC Lens",
+      "away_team_id": 9494,
+      "away_team": "US Reipertswiller",
+      "home_coach_id": 406,
+      "away_coach_id": null,
+      "home_coach": {
+        "id": 406,
+        "name": "Didier Digard",
+        "short_name": "D. Digard",
+        "country": "France",
+        "tactical_profile": "balanced",
+        "preferred_formation": "3-4-2-1",
+        "pressing_intensity": 0.581,
+        "defensive_line": "mid",
+        "top_styles": [
+          "cross_pray",
+          "wing_play"
+        ]
+      },
+      "away_coach": null,
+      "referee_id": null,
+      "venue_id": 97,
+      "event_date": "2026-12-20T20:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 32,
+      "round_name": "Round of 64",
+      "group_name": null,
+      "stage": "round-of-64",
+      "stage_name": "Round of 64",
+      "round_label": "Round of 64",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": null,
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 656598,
       "league_id": 44,
       "season_id": 2240,
@@ -7953,7 +8017,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-20T20:00:00+00:00",
-      "status": "notstarted",
+      "status": "canceled",
       "replaced_by": null,
       "round_number": 32,
       "round_name": "Round of 64",
@@ -12876,7 +12940,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 3190,
       "venue_id": 846,
       "event_date": "2026-12-20T16:15:00+00:00",
       "status": "notstarted",
@@ -20104,7 +20168,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2136,
       "venue_id": 2446,
       "event_date": "2026-12-20T14:00:00+00:00",
       "status": "notstarted",
@@ -30385,7 +30449,7 @@
           "park_the_bus"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2160,
       "venue_id": 2432,
       "event_date": "2026-12-19T18:30:00+00:00",
       "status": "notstarted",
@@ -35216,7 +35280,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2841,
       "venue_id": 741,
       "event_date": "2026-12-19T16:15:00+00:00",
       "status": "notstarted",
@@ -35622,7 +35686,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -44753,7 +44817,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1847,
       "venue_id": 2279,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -44952,7 +45016,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2074,
       "venue_id": 2431,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -45096,7 +45160,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1759,
       "venue_id": 2442,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -45229,7 +45293,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1841,
       "venue_id": 2444,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -45337,7 +45401,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 3029,
       "venue_id": 746,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -53942,7 +54006,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2321,
       "venue_id": 1777,
       "event_date": "2026-12-18T20:15:00+00:00",
       "status": "notstarted",
@@ -56298,7 +56362,7 @@
           "total_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2283,
       "venue_id": 75,
       "event_date": "2026-12-18T19:30:00+00:00",
       "status": "notstarted",
@@ -60105,7 +60169,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -62530,7 +62594,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1848,
       "venue_id": 406,
       "event_date": "2026-12-17T19:00:00+00:00",
       "status": "notstarted",
@@ -63271,7 +63335,7 @@
           "chaos_ball"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1668,
       "venue_id": 1791,
       "event_date": "2026-12-17T17:00:00+00:00",
       "status": "notstarted",
@@ -63835,7 +63899,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "goals",
