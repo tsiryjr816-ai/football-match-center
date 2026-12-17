@@ -1,4 +1,28 @@
 {
+  "2067": {
+    "id": 2067,
+    "name": "Raja Club Athletic"
+  },
+  "2064": {
+    "id": 2064,
+    "name": "Wydad Casablanca"
+  },
+  "196": {
+    "id": 196,
+    "name": "Beşiktaş JK"
+  },
+  "6948": {
+    "id": 6948,
+    "name": "Eskişehirspor"
+  },
+  "1910": {
+    "id": 1910,
+    "name": "Olympique Béja"
+  },
+  "1905": {
+    "id": 1905,
+    "name": "CS Sfaxien"
+  },
   "32": {
     "id": 32,
     "name": "Tondela"
@@ -690,10 +714,6 @@
   "1883": {
     "id": 1883,
     "name": "Aldershot Town"
-  },
-  "196": {
-    "id": 196,
-    "name": "Beşiktaş JK"
   },
   "139": {
     "id": 139,
@@ -3298,113 +3318,5 @@
   "797": {
     "id": 797,
     "name": "Independiente Santa Fe"
-  },
-  "1470": {
-    "id": 1470,
-    "name": "UE Sant Andreu"
-  },
-  "1510": {
-    "id": 1510,
-    "name": "Rayo Majadahonda"
-  },
-  "1396": {
-    "id": 1396,
-    "name": "Mirandés"
-  },
-  "5004": {
-    "id": 5004,
-    "name": "Arosa SC"
-  },
-  "9596": {
-    "id": 9596,
-    "name": "Servette FC Chênois Féminin"
-  },
-  "9592": {
-    "id": 9592,
-    "name": "Juventus"
-  },
-  "9594": {
-    "id": 9594,
-    "name": "Oud-Heverlee Leuven"
-  },
-  "8988": {
-    "id": 8988,
-    "name": "BK Häcken FF"
-  },
-  "9597": {
-    "id": 9597,
-    "name": "FK Austria Wien"
-  },
-  "9590": {
-    "id": 9590,
-    "name": "Inter"
-  },
-  "9591": {
-    "id": 9591,
-    "name": "HB Køge"
-  },
-  "9593": {
-    "id": 9593,
-    "name": "Benfica"
-  },
-  "917": {
-    "id": 917,
-    "name": "Fútbol Club Barcelona"
-  },
-  "9595": {
-    "id": 9595,
-    "name": "AS Roma"
-  },
-  "926": {
-    "id": 926,
-    "name": "Real Madrid"
-  },
-  "420": {
-    "id": 420,
-    "name": "Jagiellonia Białystok"
-  },
-  "434": {
-    "id": 434,
-    "name": "Pogoń Szczecin"
-  },
-  "1826": {
-    "id": 1826,
-    "name": "K. Beerschot V.A."
-  },
-  "912": {
-    "id": 912,
-    "name": "Costa Adeje Tenerife"
-  },
-  "3884": {
-    "id": 3884,
-    "name": "Deportivo Alavés"
-  },
-  "1464": {
-    "id": 1464,
-    "name": "Reus FC Reddis"
-  },
-  "269": {
-    "id": 269,
-    "name": "Al-Fayha"
-  },
-  "267": {
-    "id": 267,
-    "name": "Al-Nassr"
-  },
-  "8758": {
-    "id": 8758,
-    "name": "Interclube Luanda"
-  },
-  "259": {
-    "id": 259,
-    "name": "Neom SC"
-  },
-  "268": {
-    "id": 268,
-    "name": "Al-Fateh"
-  },
-  "261": {
-    "id": 261,
-    "name": "Al-Kholood"
   }
 }
