@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:26:34.554966+00:00",
+  "updated_at": "2026-12-17T06:20:27.300433+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-17",
   "date_to": "2026-12-24",
@@ -400,6 +400,80 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 656676,
+      "league_id": 110,
+      "season_id": 2262,
+      "home_team_id": 197,
+      "home_team": "Trabzonspor",
+      "away_team_id": 8234,
+      "away_team": "Sebat Spor Kulübü",
+      "home_coach_id": 2068,
+      "away_coach_id": 4804,
+      "home_coach": {
+        "id": 2068,
+        "name": "Thomas Reis",
+        "short_name": "T. Reis",
+        "country": "Germany",
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.569,
+        "defensive_line": "high",
+        "top_styles": [
+          "ball_dominant",
+          "tiki_taka"
+        ]
+      },
+      "away_coach": {
+        "id": 4804,
+        "name": "Turgay Karsli",
+        "short_name": "T. Karsli",
+        "country": "Türkiye",
+        "tactical_profile": "",
+        "preferred_formation": "",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
+      },
+      "referee_id": null,
+      "venue_id": 192,
+      "event_date": "2026-12-24T16:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 5,
+      "round_name": "Round 5",
+      "group_name": null,
+      "stage": "round-5",
+      "stage_name": "Round 5",
+      "round_label": "Round 5",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": null,
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 657160,
       "league_id": 47,
       "season_id": 1634,
@@ -586,6 +660,357 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 656686,
+      "league_id": 110,
+      "season_id": 2262,
+      "home_team_id": 3654,
+      "home_team": "Keçiörengücü",
+      "away_team_id": 198,
+      "away_team": "Kocaelispor",
+      "home_coach_id": 4595,
+      "away_coach_id": 475,
+      "home_coach": {
+        "id": 4595,
+        "name": "Osman Zeki Korkmaz",
+        "short_name": "O. Z. Korkmaz",
+        "country": "Türkiye",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-2-3-1",
+        "pressing_intensity": 0.502,
+        "defensive_line": "mid",
+        "top_styles": [
+          "anti_football",
+          "chaos_ball"
+        ]
+      },
+      "away_coach": {
+        "id": 475,
+        "name": "Selçuk İnan",
+        "short_name": "S. Inan",
+        "country": "Türkiye",
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.587,
+        "defensive_line": "mid",
+        "top_styles": [
+          "gegenpressing",
+          "high_press"
+        ]
+      },
+      "referee_id": null,
+      "venue_id": null,
+      "event_date": "2026-12-24T12:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 5,
+      "round_name": "Round 5",
+      "group_name": null,
+      "stage": "round-5",
+      "stage_name": "Round 5",
+      "round_label": "Round 5",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 6,
+        "home_wins": 0,
+        "draws": 1,
+        "away_wins": 5,
+        "home_goals": 3,
+        "away_goals": 12,
+        "avg_total_goals": 2.5,
+        "home_win_rate": 0.0,
+        "away_win_rate": 0.8333333333333334,
+        "recent_matches": [
+          {
+            "away": "Keçiörengücü",
+            "date": "2025-05-11T13:00:00+00:00",
+            "home": "Kocaelispor",
+            "score": "4-1",
+            "event_id": 644254,
+            "away_score": 1,
+            "home_score": 4,
+            "away_team_id": 3654,
+            "home_team_id": 198
+          },
+          {
+            "away": "Kocaelispor",
+            "date": "2025-01-12T10:30:00+00:00",
+            "home": "Keçiörengücü",
+            "score": "0-1",
+            "event_id": 644059,
+            "away_score": 1,
+            "home_score": 0,
+            "away_team_id": 198,
+            "home_team_id": 3654
+          },
+          {
+            "away": "Kocaelispor",
+            "date": "2024-02-25T10:30:00+00:00",
+            "home": "Keçiörengücü",
+            "score": "2-2",
+            "event_id": 644483,
+            "away_score": 2,
+            "home_score": 2,
+            "away_team_id": 198,
+            "home_team_id": 3654
+          },
+          {
+            "away": "Keçiörengücü",
+            "date": "2023-10-01T13:00:00+00:00",
+            "home": "Kocaelispor",
+            "score": "3-0",
+            "event_id": 644320,
+            "away_score": 0,
+            "home_score": 3,
+            "away_team_id": 3654,
+            "home_team_id": 198
+          },
+          {
+            "away": "Keçiörengücü",
+            "date": "2022-03-04T17:00:00+00:00",
+            "home": "Kocaelispor",
+            "score": "1-0",
+            "event_id": 645147,
+            "away_score": 0,
+            "home_score": 1,
+            "away_team_id": 3654,
+            "home_team_id": 198
+          },
+          {
+            "away": "Kocaelispor",
+            "date": "2021-10-17T10:30:00+00:00",
+            "home": "Keçiörengücü",
+            "score": "0-1",
+            "event_id": 644978,
+            "away_score": 1,
+            "home_score": 0,
+            "away_team_id": 198,
+            "home_team_id": 3654
+          }
+        ]
+      },
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
+      "id": 656687,
+      "league_id": 110,
+      "season_id": 2262,
+      "home_team_id": 183,
+      "home_team": "Gaziantep FK",
+      "away_team_id": 7087,
+      "away_team": "Balıkesirspor",
+      "home_coach_id": 223,
+      "away_coach_id": 4822,
+      "home_coach": {
+        "id": 223,
+        "name": "Volkan Demirel",
+        "short_name": "V. Demirel",
+        "country": "Türkiye",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.487,
+        "defensive_line": "mid",
+        "top_styles": [
+          "set_piece",
+          "terrorist_fb"
+        ]
+      },
+      "away_coach": {
+        "id": 4822,
+        "name": "Cem Kavcak",
+        "short_name": "C. Kavcak",
+        "country": "Türkiye",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
+      },
+      "referee_id": null,
+      "venue_id": 179,
+      "event_date": "2026-12-24T10:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 5,
+      "round_name": "Round 5",
+      "group_name": null,
+      "stage": "round-5",
+      "stage_name": "Round 5",
+      "round_label": "Round 5",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 10,
+        "home_wins": 2,
+        "draws": 3,
+        "away_wins": 5,
+        "home_goals": 6,
+        "away_goals": 10,
+        "avg_total_goals": 1.6,
+        "home_win_rate": 0.2,
+        "away_win_rate": 0.5,
+        "recent_matches": [
+          {
+            "away": "Gaziantep FK",
+            "date": "2019-05-05T16:30:00+00:00",
+            "home": "Balıkesirspor",
+            "score": "1-2",
+            "event_id": 646188,
+            "away_score": 2,
+            "home_score": 1,
+            "away_team_id": 183,
+            "home_team_id": 7087
+          },
+          {
+            "away": "Balıkesirspor",
+            "date": "2018-12-10T16:00:00+00:00",
+            "home": "Gaziantep FK",
+            "score": "0-2",
+            "event_id": 646036,
+            "away_score": 2,
+            "home_score": 0,
+            "away_team_id": 7087,
+            "home_team_id": 183
+          },
+          {
+            "away": "Balıkesirspor",
+            "date": "2018-04-28T12:30:00+00:00",
+            "home": "Gaziantep FK",
+            "score": "0-1",
+            "event_id": 646506,
+            "away_score": 1,
+            "home_score": 0,
+            "away_team_id": 7087,
+            "home_team_id": 183
+          },
+          {
+            "away": "Gaziantep FK",
+            "date": "2017-12-15T15:00:00+00:00",
+            "home": "Balıkesirspor",
+            "score": "1-0",
+            "event_id": 646349,
+            "away_score": 0,
+            "home_score": 1,
+            "away_team_id": 183,
+            "home_team_id": 7087
+          },
+          {
+            "away": "Balıkesirspor",
+            "date": "2017-04-20T14:30:00+00:00",
+            "home": "Gaziantep FK",
+            "score": "1-1",
+            "event_id": 646778,
+            "away_score": 1,
+            "home_score": 1,
+            "away_team_id": 7087,
+            "home_team_id": 183
+          },
+          {
+            "away": "Gaziantep FK",
+            "date": "2016-11-19T12:30:00+00:00",
+            "home": "Balıkesirspor",
+            "score": "0-0",
+            "event_id": 646617,
+            "away_score": 0,
+            "home_score": 0,
+            "away_team_id": 183,
+            "home_team_id": 7087
+          },
+          {
+            "away": "Balıkesirspor",
+            "date": "2016-01-17T14:00:00+00:00",
+            "home": "Gaziantep FK",
+            "score": "1-2",
+            "event_id": 646996,
+            "away_score": 2,
+            "home_score": 1,
+            "away_team_id": 7087,
+            "home_team_id": 183
+          },
+          {
+            "away": "Gaziantep FK",
+            "date": "2015-08-16T19:00:00+00:00",
+            "home": "Balıkesirspor",
+            "score": "0-0",
+            "event_id": 646844,
+            "away_score": 0,
+            "home_score": 0,
+            "away_team_id": 183,
+            "home_team_id": 7087
+          },
+          {
+            "away": "Gaziantep FK",
+            "date": "2014-02-16T17:00:00+00:00",
+            "home": "Balıkesirspor",
+            "score": "1-0",
+            "event_id": 647685,
+            "away_score": 0,
+            "home_score": 1,
+            "away_team_id": 183,
+            "home_team_id": 7087
+          },
+          {
+            "away": "Balıkesirspor",
+            "date": "2013-09-22T17:00:00+00:00",
+            "home": "Gaziantep FK",
+            "score": "2-1",
+            "event_id": 647513,
+            "away_score": 1,
+            "home_score": 2,
+            "away_team_id": 7087,
+            "home_team_id": 183
+          }
+        ]
+      },
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 375437,
       "league_id": 88,
       "season_id": 1693,
@@ -656,7 +1081,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 12,
@@ -2788,7 +3213,7 @@
       "away_team_id": 185,
       "away_team": "Gençlerbirliği",
       "home_coach_id": 5103,
-      "away_coach_id": 4242,
+      "away_coach_id": 5721,
       "home_coach": {
         "id": 5103,
         "name": "Mustafa Izgi",
@@ -2804,18 +3229,15 @@
         ]
       },
       "away_coach": {
-        "id": 4242,
-        "name": "Bernd Storck",
-        "short_name": "B. Storck",
-        "country": "Germany",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-1-4-1",
-        "pressing_intensity": 0.717,
-        "defensive_line": "mid",
-        "top_styles": [
-          "gegenpressing",
-          "high_press"
-        ]
+        "id": 5721,
+        "name": "Çağdaş Atan",
+        "short_name": "C. Atan",
+        "country": "Türkiye",
+        "tactical_profile": "",
+        "preferred_formation": "",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
       },
       "referee_id": null,
       "venue_id": null,
@@ -3391,7 +3813,7 @@
       "pitch_condition": null,
       "attendance": null,
       "live_websocket": false,
-      "websocket_plus": false,
+      "websocket_plus": true,
       "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
@@ -4551,12 +4973,12 @@
       "home_team": "Adana 01 FK",
       "away_team_id": 3380,
       "away_team": "Amedspor",
-      "home_coach_id": 4827,
+      "home_coach_id": 5743,
       "away_coach_id": 2040,
       "home_coach": {
-        "id": 4827,
-        "name": "Cafer Elek",
-        "short_name": "C. Elek",
+        "id": 5743,
+        "name": "Cem Şu",
+        "short_name": "C. Şu",
         "country": "Türkiye",
         "tactical_profile": "",
         "preferred_formation": "",
@@ -4891,357 +5313,6 @@
       "previous_leg_event_id": null
     },
     {
-      "id": 656687,
-      "league_id": 110,
-      "season_id": 2262,
-      "home_team_id": 183,
-      "home_team": "Gaziantep FK",
-      "away_team_id": 7087,
-      "away_team": "Balıkesirspor",
-      "home_coach_id": 223,
-      "away_coach_id": 4822,
-      "home_coach": {
-        "id": 223,
-        "name": "Volkan Demirel",
-        "short_name": "V. Demirel",
-        "country": "Türkiye",
-        "tactical_profile": "attacking",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": 0.487,
-        "defensive_line": "mid",
-        "top_styles": [
-          "set_piece",
-          "terrorist_fb"
-        ]
-      },
-      "away_coach": {
-        "id": 4822,
-        "name": "Cem Kavcak",
-        "short_name": "C. Kavcak",
-        "country": "Türkiye",
-        "tactical_profile": "attacking",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": null,
-        "defensive_line": "",
-        "top_styles": []
-      },
-      "referee_id": null,
-      "venue_id": 179,
-      "event_date": "2026-12-22T12:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
-      "round_number": 5,
-      "round_name": "Round 5",
-      "group_name": null,
-      "stage": "round-5",
-      "stage_name": "Round 5",
-      "round_label": "Round 5",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
-      "extra_time_score": null,
-      "is_local_derby": false,
-      "is_neutral_ground": false,
-      "travel_distance_km": null,
-      "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
-      },
-      "pitch_condition": null,
-      "attendance": null,
-      "live_websocket": false,
-      "websocket_plus": false,
-      "realtime_odds": false,
-      "highlights": [],
-      "head_to_head": {
-        "total_matches": 10,
-        "home_wins": 2,
-        "draws": 3,
-        "away_wins": 5,
-        "home_goals": 6,
-        "away_goals": 10,
-        "avg_total_goals": 1.6,
-        "home_win_rate": 0.2,
-        "away_win_rate": 0.5,
-        "recent_matches": [
-          {
-            "away": "Gaziantep FK",
-            "date": "2019-05-05T16:30:00+00:00",
-            "home": "Balıkesirspor",
-            "score": "1-2",
-            "event_id": 646188,
-            "away_score": 2,
-            "home_score": 1,
-            "away_team_id": 183,
-            "home_team_id": 7087
-          },
-          {
-            "away": "Balıkesirspor",
-            "date": "2018-12-10T16:00:00+00:00",
-            "home": "Gaziantep FK",
-            "score": "0-2",
-            "event_id": 646036,
-            "away_score": 2,
-            "home_score": 0,
-            "away_team_id": 7087,
-            "home_team_id": 183
-          },
-          {
-            "away": "Balıkesirspor",
-            "date": "2018-04-28T12:30:00+00:00",
-            "home": "Gaziantep FK",
-            "score": "0-1",
-            "event_id": 646506,
-            "away_score": 1,
-            "home_score": 0,
-            "away_team_id": 7087,
-            "home_team_id": 183
-          },
-          {
-            "away": "Gaziantep FK",
-            "date": "2017-12-15T15:00:00+00:00",
-            "home": "Balıkesirspor",
-            "score": "1-0",
-            "event_id": 646349,
-            "away_score": 0,
-            "home_score": 1,
-            "away_team_id": 183,
-            "home_team_id": 7087
-          },
-          {
-            "away": "Balıkesirspor",
-            "date": "2017-04-20T14:30:00+00:00",
-            "home": "Gaziantep FK",
-            "score": "1-1",
-            "event_id": 646778,
-            "away_score": 1,
-            "home_score": 1,
-            "away_team_id": 7087,
-            "home_team_id": 183
-          },
-          {
-            "away": "Gaziantep FK",
-            "date": "2016-11-19T12:30:00+00:00",
-            "home": "Balıkesirspor",
-            "score": "0-0",
-            "event_id": 646617,
-            "away_score": 0,
-            "home_score": 0,
-            "away_team_id": 183,
-            "home_team_id": 7087
-          },
-          {
-            "away": "Balıkesirspor",
-            "date": "2016-01-17T14:00:00+00:00",
-            "home": "Gaziantep FK",
-            "score": "1-2",
-            "event_id": 646996,
-            "away_score": 2,
-            "home_score": 1,
-            "away_team_id": 7087,
-            "home_team_id": 183
-          },
-          {
-            "away": "Gaziantep FK",
-            "date": "2015-08-16T19:00:00+00:00",
-            "home": "Balıkesirspor",
-            "score": "0-0",
-            "event_id": 646844,
-            "away_score": 0,
-            "home_score": 0,
-            "away_team_id": 183,
-            "home_team_id": 7087
-          },
-          {
-            "away": "Gaziantep FK",
-            "date": "2014-02-16T17:00:00+00:00",
-            "home": "Balıkesirspor",
-            "score": "1-0",
-            "event_id": 647685,
-            "away_score": 0,
-            "home_score": 1,
-            "away_team_id": 183,
-            "home_team_id": 7087
-          },
-          {
-            "away": "Balıkesirspor",
-            "date": "2013-09-22T17:00:00+00:00",
-            "home": "Gaziantep FK",
-            "score": "2-1",
-            "event_id": 647513,
-            "away_score": 1,
-            "home_score": 2,
-            "away_team_id": 7087,
-            "home_team_id": 183
-          }
-        ]
-      },
-      "has_xg": false,
-      "previous_leg_event_id": null
-    },
-    {
-      "id": 656686,
-      "league_id": 110,
-      "season_id": 2262,
-      "home_team_id": 3654,
-      "home_team": "Keçiörengücü",
-      "away_team_id": 198,
-      "away_team": "Kocaelispor",
-      "home_coach_id": 4595,
-      "away_coach_id": 475,
-      "home_coach": {
-        "id": 4595,
-        "name": "Osman Zeki Korkmaz",
-        "short_name": "O. Z. Korkmaz",
-        "country": "Türkiye",
-        "tactical_profile": "attacking",
-        "preferred_formation": "4-2-3-1",
-        "pressing_intensity": 0.502,
-        "defensive_line": "mid",
-        "top_styles": [
-          "anti_football",
-          "chaos_ball"
-        ]
-      },
-      "away_coach": {
-        "id": 475,
-        "name": "Selçuk İnan",
-        "short_name": "S. Inan",
-        "country": "Türkiye",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": 0.587,
-        "defensive_line": "mid",
-        "top_styles": [
-          "gegenpressing",
-          "high_press"
-        ]
-      },
-      "referee_id": null,
-      "venue_id": null,
-      "event_date": "2026-12-22T12:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
-      "round_number": 5,
-      "round_name": "Round 5",
-      "group_name": null,
-      "stage": "round-5",
-      "stage_name": "Round 5",
-      "round_label": "Round 5",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
-      "extra_time_score": null,
-      "is_local_derby": false,
-      "is_neutral_ground": false,
-      "travel_distance_km": null,
-      "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
-      },
-      "pitch_condition": null,
-      "attendance": null,
-      "live_websocket": false,
-      "websocket_plus": false,
-      "realtime_odds": false,
-      "highlights": [],
-      "head_to_head": {
-        "total_matches": 6,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 5,
-        "home_goals": 3,
-        "away_goals": 12,
-        "avg_total_goals": 2.5,
-        "home_win_rate": 0.0,
-        "away_win_rate": 0.8333333333333334,
-        "recent_matches": [
-          {
-            "away": "Keçiörengücü",
-            "date": "2025-05-11T13:00:00+00:00",
-            "home": "Kocaelispor",
-            "score": "4-1",
-            "event_id": 644254,
-            "away_score": 1,
-            "home_score": 4,
-            "away_team_id": 3654,
-            "home_team_id": 198
-          },
-          {
-            "away": "Kocaelispor",
-            "date": "2025-01-12T10:30:00+00:00",
-            "home": "Keçiörengücü",
-            "score": "0-1",
-            "event_id": 644059,
-            "away_score": 1,
-            "home_score": 0,
-            "away_team_id": 198,
-            "home_team_id": 3654
-          },
-          {
-            "away": "Kocaelispor",
-            "date": "2024-02-25T10:30:00+00:00",
-            "home": "Keçiörengücü",
-            "score": "2-2",
-            "event_id": 644483,
-            "away_score": 2,
-            "home_score": 2,
-            "away_team_id": 198,
-            "home_team_id": 3654
-          },
-          {
-            "away": "Keçiörengücü",
-            "date": "2023-10-01T13:00:00+00:00",
-            "home": "Kocaelispor",
-            "score": "3-0",
-            "event_id": 644320,
-            "away_score": 0,
-            "home_score": 3,
-            "away_team_id": 3654,
-            "home_team_id": 198
-          },
-          {
-            "away": "Keçiörengücü",
-            "date": "2022-03-04T17:00:00+00:00",
-            "home": "Kocaelispor",
-            "score": "1-0",
-            "event_id": 645147,
-            "away_score": 0,
-            "home_score": 1,
-            "away_team_id": 3654,
-            "home_team_id": 198
-          },
-          {
-            "away": "Kocaelispor",
-            "date": "2021-10-17T10:30:00+00:00",
-            "home": "Keçiörengücü",
-            "score": "0-1",
-            "event_id": 644978,
-            "away_score": 1,
-            "home_score": 0,
-            "away_team_id": 198,
-            "home_team_id": 3654
-          }
-        ]
-      },
-      "has_xg": false,
-      "previous_leg_event_id": null
-    },
-    {
       "id": 656679,
       "league_id": 110,
       "season_id": 2262,
@@ -5360,80 +5431,6 @@
           }
         ]
       },
-      "has_xg": false,
-      "previous_leg_event_id": null
-    },
-    {
-      "id": 656676,
-      "league_id": 110,
-      "season_id": 2262,
-      "home_team_id": 197,
-      "home_team": "Trabzonspor",
-      "away_team_id": 8234,
-      "away_team": "Sebat Spor Kulübü",
-      "home_coach_id": 2068,
-      "away_coach_id": 4804,
-      "home_coach": {
-        "id": 2068,
-        "name": "Thomas Reis",
-        "short_name": "T. Reis",
-        "country": "Germany",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": 0.569,
-        "defensive_line": "high",
-        "top_styles": [
-          "ball_dominant",
-          "tiki_taka"
-        ]
-      },
-      "away_coach": {
-        "id": 4804,
-        "name": "Turgay Karsli",
-        "short_name": "T. Karsli",
-        "country": "Türkiye",
-        "tactical_profile": "",
-        "preferred_formation": "",
-        "pressing_intensity": null,
-        "defensive_line": "",
-        "top_styles": []
-      },
-      "referee_id": null,
-      "venue_id": 192,
-      "event_date": "2026-12-22T12:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
-      "round_number": 5,
-      "round_name": "Round 5",
-      "group_name": null,
-      "stage": "round-5",
-      "stage_name": "Round 5",
-      "round_label": "Round 5",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
-      "extra_time_score": null,
-      "is_local_derby": false,
-      "is_neutral_ground": false,
-      "travel_distance_km": null,
-      "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
-      },
-      "pitch_condition": null,
-      "attendance": null,
-      "live_websocket": false,
-      "websocket_plus": false,
-      "realtime_odds": false,
-      "highlights": [],
-      "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
     },
@@ -7257,6 +7254,106 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 657415,
+      "league_id": 54,
+      "season_id": 1230,
+      "home_team_id": 2075,
+      "home_team": "HamKam",
+      "away_team_id": 2720,
+      "away_team": "Kongsvinger",
+      "home_coach_id": 1495,
+      "away_coach_id": 2430,
+      "home_coach": {
+        "id": 1495,
+        "name": "Thomas Myhre",
+        "short_name": "T. Myhre",
+        "country": "Norway",
+        "tactical_profile": "balanced",
+        "preferred_formation": "5-3-2",
+        "pressing_intensity": 0.249,
+        "defensive_line": "mid",
+        "top_styles": [
+          "cross_pray",
+          "chaos_ball"
+        ]
+      },
+      "away_coach": {
+        "id": 2430,
+        "name": "Johan Vennberg",
+        "short_name": "J. Vennberg",
+        "country": "Sweden",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.349,
+        "defensive_line": "high",
+        "top_styles": [
+          "total_football",
+          "ball_dominant"
+        ]
+      },
+      "referee_id": null,
+      "venue_id": 1279,
+      "event_date": "2026-12-21T15:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 29,
+      "round_name": "Final",
+      "group_name": null,
+      "stage": "final",
+      "stage_name": "Final",
+      "round_label": "Final",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 1,
+        "home_wins": 1,
+        "draws": 0,
+        "away_wins": 0,
+        "home_goals": 2,
+        "away_goals": 0,
+        "avg_total_goals": 2.0,
+        "home_win_rate": 1.0,
+        "away_win_rate": 0.0,
+        "recent_matches": [
+          {
+            "away": "HamKam",
+            "date": "2026-02-06T10:00:00+00:00",
+            "home": "Kongsvinger",
+            "score": "0-2",
+            "event_id": 218085,
+            "away_score": 2,
+            "home_score": 0,
+            "away_team_id": 2075,
+            "home_team_id": 2720
+          }
+        ]
+      },
+      "has_xg": false,
+      "previous_leg_event_id": 657414
+    },
+    {
       "id": 604672,
       "league_id": 28,
       "season_id": 1901,
@@ -7546,7 +7643,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -8306,7 +8403,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2345,
       "venue_id": 70,
       "event_date": "2026-12-20T19:45:00+00:00",
       "status": "notstarted",
@@ -11096,7 +11193,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1764,
       "venue_id": 59,
       "event_date": "2026-12-20T17:00:00+00:00",
       "status": "notstarted",
@@ -11665,7 +11762,7 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3164,
       "venue_id": null,
       "event_date": "2026-12-20T16:30:00+00:00",
       "status": "notstarted",
@@ -11776,7 +11873,7 @@
           "territory"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3183,
       "venue_id": null,
       "event_date": "2026-12-20T16:30:00+00:00",
       "status": "notstarted",
@@ -11909,7 +12006,7 @@
           "positional"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3139,
       "venue_id": null,
       "event_date": "2026-12-20T16:30:00+00:00",
       "status": "notstarted",
@@ -11986,7 +12083,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3121,
       "venue_id": null,
       "event_date": "2026-12-20T16:30:00+00:00",
       "status": "notstarted",
@@ -13149,7 +13246,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -19901,7 +19998,7 @@
       "away_team_id": 9539,
       "away_team": "Crystal Palace",
       "home_coach_id": 5165,
-      "away_coach_id": 5363,
+      "away_coach_id": 5166,
       "home_coach": {
         "id": 5165,
         "name": "Gareth Taylor",
@@ -19917,13 +20014,13 @@
         ]
       },
       "away_coach": {
-        "id": 5363,
+        "id": 5166,
         "name": "Josanne Potter",
         "short_name": "J. Potter",
         "country": "England",
         "tactical_profile": "balanced",
         "preferred_formation": "4-2-3-1",
-        "pressing_intensity": 0.571,
+        "pressing_intensity": 0.574,
         "defensive_line": "mid",
         "top_styles": [
           "park_the_bus",
@@ -20511,7 +20608,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2318,
       "venue_id": 750,
       "event_date": "2026-12-20T14:00:00+00:00",
       "status": "notstarted",
@@ -20688,7 +20785,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2073,
       "venue_id": 76,
       "event_date": "2026-12-20T14:00:00+00:00",
       "status": "notstarted",
@@ -20923,16 +21020,27 @@
       "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
-        "total_matches": 14,
+        "total_matches": 15,
         "home_wins": 6,
         "draws": 3,
-        "away_wins": 5,
+        "away_wins": 6,
         "home_goals": 22,
-        "away_goals": 22,
-        "avg_total_goals": 3.142857142857143,
-        "home_win_rate": 0.42857142857142855,
-        "away_win_rate": 0.35714285714285715,
+        "away_goals": 23,
+        "avg_total_goals": 3.0,
+        "home_win_rate": 0.4,
+        "away_win_rate": 0.4,
         "recent_matches": [
+          {
+            "away": "Sunderland",
+            "date": "2026-12-16T19:30:00+00:00",
+            "home": "Crystal Palace",
+            "score": "1-0",
+            "event_id": 649360,
+            "away_score": 0,
+            "home_score": 1,
+            "away_team_id": 7,
+            "home_team_id": 14
+          },
           {
             "away": "Crystal Palace",
             "date": "2026-01-17T15:00:00+00:00",
@@ -21031,17 +21139,6 @@
             "home_score": 0,
             "away_team_id": 14,
             "home_team_id": 7
-          },
-          {
-            "away": "Sunderland",
-            "date": "2013-08-31T16:30:00+00:00",
-            "home": "Crystal Palace",
-            "score": "3-1",
-            "event_id": 415853,
-            "away_score": 1,
-            "home_score": 3,
-            "away_team_id": 7,
-            "home_team_id": 14
           }
         ]
       },
@@ -22226,7 +22323,7 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3170,
       "venue_id": null,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -22303,7 +22400,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3136,
       "venue_id": 739,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -22502,7 +22599,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2881,
       "venue_id": null,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -22613,7 +22710,7 @@
           "inverted_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3155,
       "venue_id": null,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -22812,7 +22909,7 @@
           "low_counter"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3158,
       "venue_id": null,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -22967,7 +23064,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3100,
       "venue_id": null,
       "event_date": "2026-12-20T13:30:00+00:00",
       "status": "notstarted",
@@ -24728,7 +24825,7 @@
       "away_team_id": 1259,
       "away_team": "Málaga CF",
       "home_coach_id": 817,
-      "away_coach_id": 4613,
+      "away_coach_id": 5730,
       "home_coach": {
         "id": 817,
         "name": "Benat San Jose",
@@ -24744,9 +24841,9 @@
         ]
       },
       "away_coach": {
-        "id": 4613,
-        "name": "Francisco Javier Lopez Bravo",
-        "short_name": "F.J.L.Bravo",
+        "id": 5730,
+        "name": "Paco Lopez",
+        "short_name": "P. Lopez",
         "country": "Spain",
         "tactical_profile": "",
         "preferred_formation": "",
@@ -25152,7 +25249,7 @@
           "chaos_ball"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2196,
       "venue_id": 754,
       "event_date": "2026-12-20T12:30:00+00:00",
       "status": "notstarted",
@@ -25351,7 +25448,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2540,
       "venue_id": 760,
       "event_date": "2026-12-20T12:30:00+00:00",
       "status": "notstarted",
@@ -25550,7 +25647,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2898,
       "venue_id": 2712,
       "event_date": "2026-12-20T12:30:00+00:00",
       "status": "notstarted",
@@ -25919,7 +26016,7 @@
       "away_team_id": 9540,
       "away_team": "Everton",
       "home_coach_id": 5168,
-      "away_coach_id": 5362,
+      "away_coach_id": 5167,
       "home_coach": {
         "id": 5168,
         "name": "Andree Alexander Jeglertz",
@@ -25935,13 +26032,13 @@
         ]
       },
       "away_coach": {
-        "id": 5362,
+        "id": 5167,
         "name": "Scott Phelan",
         "short_name": "S. Phelan",
         "country": "England",
-        "tactical_profile": "defensive",
-        "preferred_formation": "4-2-3-1",
-        "pressing_intensity": 0.759,
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-4-2",
+        "pressing_intensity": 0.734,
         "defensive_line": "high",
         "top_styles": [
           "gegenpressing",
@@ -25996,7 +26093,7 @@
       "away_team_id": 9536,
       "away_team": "Arsenal",
       "home_coach_id": 5164,
-      "away_coach_id": 5396,
+      "away_coach_id": 5705,
       "home_coach": {
         "id": 5164,
         "name": "Karen Hills",
@@ -26012,18 +26109,15 @@
         ]
       },
       "away_coach": {
-        "id": 5396,
-        "name": "Melissa Clarke-Reed",
-        "short_name": "M. Clarke-Reed",
+        "id": 5705,
+        "name": "Melissa Phillips",
+        "short_name": "M. Phillips",
         "country": "USA",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-2-3-1",
-        "pressing_intensity": 0.72,
-        "defensive_line": "mid",
-        "top_styles": [
-          "wing_play",
-          "cross_pray"
-        ]
+        "tactical_profile": "",
+        "preferred_formation": "",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
       },
       "referee_id": null,
       "venue_id": null,
@@ -26500,7 +26594,7 @@
           "park_the_bus"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3160,
       "venue_id": null,
       "event_date": "2026-12-20T11:30:00+00:00",
       "status": "notstarted",
@@ -26577,7 +26671,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3109,
       "venue_id": null,
       "event_date": "2026-12-20T11:30:00+00:00",
       "status": "notstarted",
@@ -26688,7 +26782,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3145,
       "venue_id": null,
       "event_date": "2026-12-20T11:30:00+00:00",
       "status": "notstarted",
@@ -26765,7 +26859,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2250,
       "venue_id": 68,
       "event_date": "2026-12-20T11:30:00+00:00",
       "status": "notstarted",
@@ -27760,16 +27854,27 @@
       "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
-        "total_matches": 14,
+        "total_matches": 15,
         "home_wins": 2,
         "draws": 8,
-        "away_wins": 4,
+        "away_wins": 5,
         "home_goals": 14,
-        "away_goals": 17,
-        "avg_total_goals": 2.2142857142857144,
-        "home_win_rate": 0.14285714285714285,
-        "away_win_rate": 0.2857142857142857,
+        "away_goals": 18,
+        "avg_total_goals": 2.1333333333333333,
+        "home_win_rate": 0.13333333333333333,
+        "away_win_rate": 0.3333333333333333,
         "recent_matches": [
+          {
+            "away": "Once Caldas",
+            "date": "2026-12-16T00:30:00+00:00",
+            "home": "América de Cali",
+            "score": "1-0",
+            "event_id": 657148,
+            "away_score": 0,
+            "home_score": 1,
+            "away_team_id": 3891,
+            "home_team_id": 753
+          },
           {
             "away": "América de Cali",
             "date": "2026-08-06T01:30:00+00:00",
@@ -27868,17 +27973,6 @@
             "home_score": 1,
             "away_team_id": 753,
             "home_team_id": 3891
-          },
-          {
-            "away": "Once Caldas",
-            "date": "2019-08-14T23:00:00+00:00",
-            "home": "América de Cali",
-            "score": "0-0",
-            "event_id": 287117,
-            "away_score": 0,
-            "home_score": 0,
-            "away_team_id": 3891,
-            "home_team_id": 753
           }
         ]
       },
@@ -28155,6 +28249,106 @@
       "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
+      "id": 656095,
+      "league_id": 117,
+      "season_id": 2381,
+      "home_team_id": 9562,
+      "home_team": "Olympique de Marseille",
+      "away_team_id": 9556,
+      "away_team": "Montpellier FC",
+      "home_coach_id": 5192,
+      "away_coach_id": 5186,
+      "home_coach": {
+        "id": 5192,
+        "name": "Nicolas Chabot",
+        "short_name": "N. Chabot",
+        "country": "France",
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.578,
+        "defensive_line": "low",
+        "top_styles": [
+          "chaos_football",
+          "counter"
+        ]
+      },
+      "away_coach": {
+        "id": 5186,
+        "name": "Patrice Lair",
+        "short_name": "P. Lair",
+        "country": "France",
+        "tactical_profile": "balanced",
+        "preferred_formation": "5-4-1",
+        "pressing_intensity": 0.439,
+        "defensive_line": "high",
+        "top_styles": [
+          "terrorist_fb",
+          "chaos_ball"
+        ]
+      },
+      "referee_id": 3560,
+      "venue_id": 1708,
+      "event_date": "2026-12-19T20:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 12,
+      "round_name": "",
+      "group_name": null,
+      "stage": "regular-season",
+      "stage_name": "Regular season",
+      "round_label": "Regular season · Matchday 12",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": true,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 1,
+        "home_wins": 0,
+        "draws": 1,
+        "away_wins": 0,
+        "home_goals": 0,
+        "away_goals": 0,
+        "avg_total_goals": 0.0,
+        "home_win_rate": 0.0,
+        "away_win_rate": 0.0,
+        "recent_matches": [
+          {
+            "away": "Olympique de Marseille",
+            "date": "2026-09-19T19:00:00+00:00",
+            "home": "Montpellier FC",
+            "score": "0-0",
+            "event_id": 656042,
+            "away_score": 0,
+            "home_score": 0,
+            "away_team_id": 9562,
+            "home_team_id": 9556
+          }
+        ]
+      },
       "has_xg": false,
       "previous_leg_event_id": null
     },
@@ -29310,7 +29504,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2144,
       "venue_id": 65,
       "event_date": "2026-12-19T19:45:00+00:00",
       "status": "notstarted",
@@ -29509,7 +29703,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2543,
       "venue_id": 1066,
       "event_date": "2026-12-19T19:30:00+00:00",
       "status": "notstarted",
@@ -30069,7 +30263,7 @@
       "pitch_condition": null,
       "attendance": null,
       "live_websocket": false,
-      "websocket_plus": false,
+      "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
@@ -34116,7 +34310,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2352,
       "venue_id": 63,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -34315,7 +34509,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3166,
       "venue_id": null,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -34392,7 +34586,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3127,
       "venue_id": 738,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -34525,7 +34719,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3172,
       "venue_id": 745,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -34702,7 +34896,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3140,
       "venue_id": null,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -34779,7 +34973,7 @@
           "territory"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3148,
       "venue_id": null,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -34945,7 +35139,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3142,
       "venue_id": null,
       "event_date": "2026-12-19T16:30:00+00:00",
       "status": "notstarted",
@@ -35428,7 +35622,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -40112,7 +40306,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -40586,7 +40780,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 5,
@@ -45850,7 +46044,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2274,
       "venue_id": 61,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -46049,7 +46243,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3131,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -46226,7 +46420,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3181,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -46303,7 +46497,7 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3165,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -46458,7 +46652,7 @@
           "total_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3159,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -46569,7 +46763,7 @@
           "total_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3123,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -46746,7 +46940,7 @@
           "inverted_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3122,
       "venue_id": null,
       "event_date": "2026-12-19T13:30:00+00:00",
       "status": "notstarted",
@@ -47844,18 +48038,21 @@
       "home_team": "Brighton",
       "away_team_id": 8627,
       "away_team": "Chelsea FC",
-      "home_coach_id": 5395,
+      "home_coach_id": 216,
       "away_coach_id": 5159,
       "home_coach": {
-        "id": 5395,
-        "name": "Aníbal Ruiz",
+        "id": 216,
+        "name": "Arturo Ruiz",
         "short_name": "A. Ruiz",
-        "country": "Uruguay",
-        "tactical_profile": "",
-        "preferred_formation": "",
-        "pressing_intensity": null,
-        "defensive_line": "",
-        "top_styles": []
+        "country": "Spain",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-4-2",
+        "pressing_intensity": 0.576,
+        "defensive_line": "mid",
+        "top_styles": [
+          "wing_play",
+          "cross_pray"
+        ]
       },
       "away_coach": {
         "id": 5159,
@@ -50384,7 +50581,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2555,
       "venue_id": 80,
       "event_date": "2026-12-19T12:00:00+00:00",
       "status": "notstarted",
@@ -50583,7 +50780,7 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2556,
       "venue_id": 1636,
       "event_date": "2026-12-19T12:00:00+00:00",
       "status": "notstarted",
@@ -50782,7 +50979,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2552,
       "venue_id": 89,
       "event_date": "2026-12-19T12:00:00+00:00",
       "status": "notstarted",
@@ -51213,7 +51410,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -53478,7 +53675,7 @@
       "pitch_condition": null,
       "attendance": null,
       "live_websocket": false,
-      "websocket_plus": false,
+      "websocket_plus": true,
       "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
@@ -53546,7 +53743,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1774,
       "venue_id": 266,
       "event_date": "2026-12-19T02:00:00+00:00",
       "status": "notstarted",
@@ -53776,7 +53973,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
       "highlights": [],
@@ -54049,111 +54246,11 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
-      "has_xg": false,
-      "previous_leg_event_id": null
-    },
-    {
-      "id": 656095,
-      "league_id": 117,
-      "season_id": 2381,
-      "home_team_id": 9562,
-      "home_team": "Olympique de Marseille",
-      "away_team_id": 9556,
-      "away_team": "Montpellier FC",
-      "home_coach_id": 5192,
-      "away_coach_id": 5186,
-      "home_coach": {
-        "id": 5192,
-        "name": "Nicolas Chabot",
-        "short_name": "N. Chabot",
-        "country": "France",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": 0.578,
-        "defensive_line": "low",
-        "top_styles": [
-          "chaos_football",
-          "counter"
-        ]
-      },
-      "away_coach": {
-        "id": 5186,
-        "name": "Patrice Lair",
-        "short_name": "P. Lair",
-        "country": "France",
-        "tactical_profile": "balanced",
-        "preferred_formation": "5-4-1",
-        "pressing_intensity": 0.439,
-        "defensive_line": "high",
-        "top_styles": [
-          "terrorist_fb",
-          "chaos_ball"
-        ]
-      },
-      "referee_id": 3560,
-      "venue_id": 1708,
-      "event_date": "2026-12-18T20:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
-      "round_number": 12,
-      "round_name": "",
-      "group_name": null,
-      "stage": "regular-season",
-      "stage_name": "Regular season",
-      "round_label": "Regular season · Matchday 12",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
-      "extra_time_score": null,
-      "is_local_derby": false,
-      "is_neutral_ground": false,
-      "travel_distance_km": null,
-      "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
-      },
-      "pitch_condition": null,
-      "attendance": null,
-      "live_websocket": false,
-      "websocket_plus": true,
-      "realtime_odds": false,
-      "highlights": [],
-      "head_to_head": {
-        "total_matches": 1,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 0,
-        "home_goals": 0,
-        "away_goals": 0,
-        "avg_total_goals": 0.0,
-        "home_win_rate": 0.0,
-        "away_win_rate": 0.0,
-        "recent_matches": [
-          {
-            "away": "Olympique de Marseille",
-            "date": "2026-09-19T19:00:00+00:00",
-            "home": "Montpellier FC",
-            "score": "0-0",
-            "event_id": 656042,
-            "away_score": 0,
-            "home_score": 0,
-            "away_team_id": 9562,
-            "home_team_id": 9556
-          }
-        ]
-      },
       "has_xg": false,
       "previous_leg_event_id": null
     },
@@ -54217,7 +54314,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 102,
       "weather": {
         "code": 51,
         "description": null,
@@ -54226,7 +54323,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54412,7 +54509,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54503,7 +54600,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 410,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -54512,7 +54609,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54689,16 +54786,16 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 448,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 3,
+        "description": "rain",
+        "wind_speed": 8.5,
+        "temperature_c": 11
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54762,7 +54859,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54832,14 +54929,14 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 1,
+        "description": "clear",
+        "wind_speed": 9.2,
+        "temperature_c": 7
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -54916,7 +55013,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
       "highlights": [],
@@ -55049,9 +55146,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 43,
       "weather": {
         "code": null,
         "description": null,
@@ -55060,7 +55157,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55248,9 +55345,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 43,
       "weather": {
         "code": 80,
         "description": null,
@@ -55259,7 +55356,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55427,7 +55524,7 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2341,
       "venue_id": 60,
       "event_date": "2026-12-18T19:45:00+00:00",
       "status": "notstarted",
@@ -55449,7 +55546,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 934,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -55458,7 +55555,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55657,7 +55754,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55725,7 +55822,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 179,
       "weather": {
         "code": null,
         "description": null,
@@ -55734,7 +55831,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55845,7 +55942,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -55956,7 +56053,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56024,7 +56121,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 143,
       "weather": {
         "code": null,
         "description": null,
@@ -56033,7 +56130,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56223,7 +56320,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 80,
       "weather": {
         "code": 3,
         "description": "rain",
@@ -56232,7 +56329,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56422,7 +56519,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 586,
       "weather": {
         "code": 2,
         "description": "cloudy",
@@ -56431,7 +56528,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56619,9 +56716,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 6,
       "weather": {
         "code": null,
         "description": null,
@@ -56630,7 +56727,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56721,7 +56818,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 71,
       "weather": {
         "code": null,
         "description": null,
@@ -56730,7 +56827,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -56821,7 +56918,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 120,
       "weather": {
         "code": null,
         "description": null,
@@ -56830,7 +56927,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57020,7 +57117,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 101,
       "weather": {
         "code": null,
         "description": null,
@@ -57029,7 +57126,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57120,7 +57217,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 124,
       "weather": {
         "code": null,
         "description": null,
@@ -57129,7 +57226,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57220,7 +57317,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 131,
       "weather": {
         "code": null,
         "description": null,
@@ -57229,7 +57326,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57340,9 +57437,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 46,
       "weather": {
         "code": null,
         "description": null,
@@ -57351,7 +57448,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57462,9 +57559,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 49,
       "weather": {
         "code": null,
         "description": null,
@@ -57473,7 +57570,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57805,7 +57902,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
       "highlights": [],
@@ -57873,7 +57970,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 160,
       "weather": {
         "code": null,
         "description": null,
@@ -57882,7 +57979,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -57950,7 +58047,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 106,
       "weather": {
         "code": 55,
         "description": null,
@@ -57959,7 +58056,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58070,7 +58167,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58161,16 +58258,16 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 244,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 3,
+        "description": "rain",
+        "wind_speed": 2.6,
+        "temperature_c": 7
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58216,7 +58313,7 @@
           "chaos_ball"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2542,
       "venue_id": 1064,
       "event_date": "2026-12-18T17:30:00+00:00",
       "status": "notstarted",
@@ -58238,7 +58335,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 405,
       "weather": {
         "code": 2,
         "description": "cloudy",
@@ -58247,7 +58344,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58316,7 +58413,7 @@
           "chaos_ball"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2521,
       "venue_id": 752,
       "event_date": "2026-12-18T17:30:00+00:00",
       "status": "notstarted",
@@ -58338,7 +58435,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 384,
       "weather": {
         "code": 3,
         "description": "rain",
@@ -58347,7 +58444,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58504,7 +58601,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1763,
       "venue_id": 742,
       "event_date": "2026-12-18T17:30:00+00:00",
       "status": "notstarted",
@@ -58526,7 +58623,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 79,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -58535,7 +58632,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58692,7 +58789,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 287,
       "weather": {
         "code": 3,
         "description": "rain",
@@ -58701,7 +58798,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58800,16 +58897,16 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 582,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 1,
+        "description": "clear",
+        "wind_speed": 4.7,
+        "temperature_c": 11
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -58911,7 +59008,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 464,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -58920,7 +59017,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -59110,7 +59207,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 92,
       "weather": {
         "code": 53,
         "description": null,
@@ -59119,7 +59216,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -59263,9 +59360,9 @@
       "away_score_ht": null,
       "penalty_shootout": null,
       "extra_time_score": null,
-      "is_local_derby": false,
+      "is_local_derby": true,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 7,
       "weather": {
         "code": 1,
         "description": "clear",
@@ -59274,7 +59371,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -59464,7 +59561,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 1143,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -59473,7 +59570,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -59814,7 +59911,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 152,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -59823,7 +59920,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -60074,7 +60171,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 405,
       "weather": {
         "code": 3,
         "description": "rain",
@@ -60083,7 +60180,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -60151,7 +60248,7 @@
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
-      "travel_distance_km": null,
+      "travel_distance_km": 3288,
       "weather": {
         "code": 0,
         "description": "unknown",
@@ -60160,7 +60257,7 @@
       },
       "pitch_condition": null,
       "attendance": null,
-      "live_websocket": false,
+      "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
       "highlights": [],
@@ -63137,6 +63234,106 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 657414,
+      "league_id": 54,
+      "season_id": 1230,
+      "home_team_id": 2720,
+      "home_team": "Kongsvinger",
+      "away_team_id": 2075,
+      "away_team": "HamKam",
+      "home_coach_id": 2430,
+      "away_coach_id": 1495,
+      "home_coach": {
+        "id": 2430,
+        "name": "Johan Vennberg",
+        "short_name": "J. Vennberg",
+        "country": "Sweden",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.349,
+        "defensive_line": "high",
+        "top_styles": [
+          "total_football",
+          "ball_dominant"
+        ]
+      },
+      "away_coach": {
+        "id": 1495,
+        "name": "Thomas Myhre",
+        "short_name": "T. Myhre",
+        "country": "Norway",
+        "tactical_profile": "balanced",
+        "preferred_formation": "5-3-2",
+        "pressing_intensity": 0.249,
+        "defensive_line": "mid",
+        "top_styles": [
+          "cross_pray",
+          "chaos_ball"
+        ]
+      },
+      "referee_id": null,
+      "venue_id": 1791,
+      "event_date": "2026-12-17T17:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 29,
+      "round_name": "Final",
+      "group_name": null,
+      "stage": "final",
+      "stage_name": "Final",
+      "round_label": "Final",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": true,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 1,
+        "home_wins": 0,
+        "draws": 0,
+        "away_wins": 1,
+        "home_goals": 0,
+        "away_goals": 2,
+        "avg_total_goals": 2.0,
+        "home_win_rate": 0.0,
+        "away_win_rate": 1.0,
+        "recent_matches": [
+          {
+            "away": "HamKam",
+            "date": "2026-02-06T10:00:00+00:00",
+            "home": "Kongsvinger",
+            "score": "0-2",
+            "event_id": 218085,
+            "away_score": 2,
+            "home_score": 0,
+            "away_team_id": 2075,
+            "home_team_id": 2720
+          }
+        ]
+      },
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 654231,
       "league_id": 17,
       "season_id": 1631,
@@ -63525,7 +63722,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 3247,
       "venue_id": 1209,
       "event_date": "2026-12-17T14:00:00+00:00",
       "status": "notstarted",
@@ -63605,7 +63802,7 @@
       "referee_id": 2794,
       "venue_id": 573,
       "event_date": "2026-12-17T00:30:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 29,
       "round_name": "Final",
@@ -63613,30 +63810,48 @@
       "stage": "final",
       "stage_name": "Final",
       "round_label": "Final",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
+      "period": "PEN",
+      "current_minute": 123,
+      "period_started_at": "2026-12-17T01:34:26Z",
+      "home_score": 1,
+      "away_score": 3,
+      "home_score_ht": 1,
+      "away_score_ht": 0,
+      "penalty_shootout": {
+        "home": 3,
+        "away": 4
+      },
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 297,
       "weather": {
-        "code": 51,
-        "description": null,
+        "code": 1,
+        "description": "clear",
         "wind_speed": 6.8,
         "temperature_c": 26
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "goals",
+          "title": "Bucaramanga 1 - 0 Santa Fe — 44' Fabry Castro",
+          "url": "https://www.youtube.com/watch?v=xdgGD_HCH0s",
+          "thumbnail": "https://i.ytimg.com/vi/xdgGD_HCH0s/hqdefault.jpg",
+          "published_at": "2026-12-17T01:26:29+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Bucaramanga - Santa Fe — 24' Red Card Freddy Hinestroza",
+          "url": "https://www.youtube.com/watch?v=7yQObCDmlS0",
+          "thumbnail": "https://i.ytimg.com/vi/7yQObCDmlS0/hqdefault.jpg",
+          "published_at": "2026-12-17T01:10:36+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 19,
         "home_wins": 6,
@@ -63760,7 +63975,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": 657146
     }
   ]
