@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:12:07.306883+00:00",
+  "updated_at": "2026-12-18T13:51:14.248615+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-18",
   "date_to": "2026-12-25",
@@ -4347,7 +4347,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2116,
       "venue_id": 22,
       "event_date": "2026-12-22T20:45:00+00:00",
       "status": "notstarted",
@@ -4745,7 +4745,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2186,
       "venue_id": 31,
       "event_date": "2026-12-22T18:45:00+00:00",
       "status": "notstarted",
@@ -6049,7 +6049,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2170,
       "venue_id": 27,
       "event_date": "2026-12-21T20:45:00+00:00",
       "status": "notstarted",
@@ -6666,7 +6666,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -6787,7 +6787,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1594,
       "venue_id": 38,
       "event_date": "2026-12-21T18:45:00+00:00",
       "status": "notstarted",
@@ -8241,7 +8241,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2339,
       "venue_id": 28,
       "event_date": "2026-12-20T20:30:00+00:00",
       "status": "notstarted",
@@ -9618,7 +9618,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1814,
       "venue_id": 232,
       "event_date": "2026-12-20T18:15:00+00:00",
       "status": "notstarted",
@@ -10102,7 +10102,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 2851,
       "venue_id": 34,
       "event_date": "2026-12-20T18:00:00+00:00",
       "status": "notstarted",
@@ -10530,7 +10530,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1614,
       "venue_id": 313,
       "event_date": "2026-12-20T17:30:00+00:00",
       "status": "notstarted",
@@ -11437,7 +11437,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2123,
       "venue_id": 114,
       "event_date": "2026-12-20T17:30:00+00:00",
       "status": "notstarted",
@@ -12823,7 +12823,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1598,
       "venue_id": 316,
       "event_date": "2026-12-20T16:30:00+00:00",
       "status": "notstarted",
@@ -13713,7 +13713,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -13787,7 +13787,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -14837,7 +14837,7 @@
           "park_the_bus"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2380,
       "venue_id": 147,
       "event_date": "2026-12-20T15:30:00+00:00",
       "status": "notstarted",
@@ -15036,7 +15036,7 @@
           "park_the_bus"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1634,
       "venue_id": 23,
       "event_date": "2026-12-20T15:30:00+00:00",
       "status": "notstarted",
@@ -19368,7 +19368,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2309,
       "venue_id": 116,
       "event_date": "2026-12-20T15:00:00+00:00",
       "status": "notstarted",
@@ -19766,7 +19766,7 @@
           "low_counter"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2340,
       "venue_id": 235,
       "event_date": "2026-12-20T15:00:00+00:00",
       "status": "notstarted",
@@ -26387,7 +26387,7 @@
           "positional"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1817,
       "venue_id": 230,
       "event_date": "2026-12-20T12:30:00+00:00",
       "status": "notstarted",
@@ -28558,7 +28558,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2344,
       "venue_id": 25,
       "event_date": "2026-12-19T20:30:00+00:00",
       "status": "notstarted",
@@ -29672,7 +29672,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1818,
       "venue_id": 234,
       "event_date": "2026-12-19T19:45:00+00:00",
       "status": "notstarted",
@@ -29868,7 +29868,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 2101,
       "venue_id": 1056,
       "event_date": "2026-12-19T19:45:00+00:00",
       "status": "notstarted",
@@ -30277,7 +30277,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2254,
       "venue_id": 135,
       "event_date": "2026-12-19T19:30:00+00:00",
       "status": "notstarted",
@@ -31025,7 +31025,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1878,
       "venue_id": 147,
       "event_date": "2026-12-19T18:00:00+00:00",
       "status": "notstarted",
@@ -31202,7 +31202,7 @@
           "inverted_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2391,
       "venue_id": 30,
       "event_date": "2026-12-19T18:00:00+00:00",
       "status": "notstarted",
@@ -31996,7 +31996,7 @@
           "set_piece"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2157,
       "venue_id": 311,
       "event_date": "2026-12-19T17:30:00+00:00",
       "status": "notstarted",
@@ -33014,7 +33014,7 @@
           "low_counter"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1647,
       "venue_id": 121,
       "event_date": "2026-12-19T17:15:00+00:00",
       "status": "notstarted",
@@ -33363,7 +33363,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -34151,7 +34151,7 @@
           "gegenpressing"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2184,
       "venue_id": 242,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -34350,7 +34350,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2147,
       "venue_id": 237,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -40844,7 +40844,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 11,
@@ -41329,7 +41329,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1651,
       "venue_id": 309,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -41528,7 +41528,7 @@
           "chaos_ball"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1910,
       "venue_id": 201,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -41639,7 +41639,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1893,
       "venue_id": 200,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -41838,7 +41838,7 @@
           "park_the_bus"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1906,
       "venue_id": 204,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -42037,7 +42037,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1750,
       "venue_id": 202,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -42236,7 +42236,7 @@
           "no_midfield"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2327,
       "venue_id": 208,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -42391,7 +42391,7 @@
           "set_piece"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2351,
       "venue_id": 10,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -42561,7 +42561,7 @@
       "away_team_id": 237,
       "away_team": "KV Mechelen",
       "home_coach_id": 5391,
-      "away_coach_id": 474,
+      "away_coach_id": 5753,
       "home_coach": {
         "id": 5391,
         "name": "Sascha Kotysch",
@@ -42574,20 +42574,17 @@
         "top_styles": []
       },
       "away_coach": {
-        "id": 474,
-        "name": "Frederik Vanderbiest",
-        "short_name": "F. Vanderbiest",
-        "country": "Belgium",
-        "tactical_profile": "balanced",
-        "preferred_formation": "3-4-1-2",
-        "pressing_intensity": 0.565,
-        "defensive_line": "mid",
-        "top_styles": [
-          "ball_dominant",
-          "tiki_taka"
-        ]
+        "id": 5753,
+        "name": "Bernd Hollerbach",
+        "short_name": "B. Hollerbach",
+        "country": "Germany",
+        "tactical_profile": "",
+        "preferred_formation": "",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 2122,
       "venue_id": 1565,
       "event_date": "2026-12-19T15:00:00+00:00",
       "status": "notstarted",
@@ -49789,7 +49786,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2395,
       "venue_id": 197,
       "event_date": "2026-12-19T12:30:00+00:00",
       "status": "notstarted",
@@ -49966,7 +49963,7 @@
           "set_piece"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1904,
       "venue_id": 203,
       "event_date": "2026-12-19T12:30:00+00:00",
       "status": "notstarted",
@@ -50165,7 +50162,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1749,
       "venue_id": 205,
       "event_date": "2026-12-19T12:30:00+00:00",
       "status": "notstarted",
@@ -50361,7 +50358,7 @@
           "overload_isolate"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2360,
       "venue_id": 212,
       "event_date": "2026-12-19T12:30:00+00:00",
       "status": "notstarted",
@@ -50560,7 +50557,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2459,
       "venue_id": 194,
       "event_date": "2026-12-19T12:30:00+00:00",
       "status": "notstarted",
@@ -54830,7 +54827,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1908,
       "venue_id": 209,
       "event_date": "2026-12-18T20:00:00+00:00",
       "status": "notstarted",
@@ -55863,7 +55860,7 @@
           "low_block"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1846,
       "venue_id": 225,
       "event_date": "2026-12-18T19:45:00+00:00",
       "status": "notstarted",
@@ -60687,10 +60684,10 @@
           "tiki_taka"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2440,
       "venue_id": 254,
       "event_date": "2026-12-18T13:00:00+00:00",
-      "status": "notstarted",
+      "status": "halftime",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -60698,13 +60695,13 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "HT",
+      "current_minute": 45,
+      "period_started_at": "2026-12-18T13:00:38Z",
+      "home_score": 0,
+      "away_score": 3,
+      "home_score_ht": 0,
+      "away_score_ht": 3,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
@@ -60767,7 +60764,7 @@
       "referee_id": null,
       "venue_id": 1446,
       "event_date": "2026-12-18T08:40:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 9,
       "round_name": "",
@@ -60775,30 +60772,38 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 9",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-18T09:43:52Z",
+      "home_score": 2,
+      "away_score": 1,
+      "home_score_ht": 0,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 3288,
       "weather": {
-        "code": 0,
-        "description": "unknown",
+        "code": 1,
+        "description": "clear",
         "wind_speed": 21.7,
         "temperature_c": 24
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Sydney FC 2 - 1 Perth Glory — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=tggFzQx8Xt0",
+          "thumbnail": "https://i.ytimg.com/vi/tggFzQx8Xt0/hqdefault.jpg",
+          "published_at": "2026-12-18T11:34:42+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
