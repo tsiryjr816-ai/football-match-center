@@ -1,4 +1,28 @@
 {
+  "2065": {
+    "id": 2065,
+    "name": "Kawkab Athletic Club Marrakech"
+  },
+  "2066": {
+    "id": 2066,
+    "name": "Fath Union Sport"
+  },
+  "1902": {
+    "id": 1902,
+    "name": "CA Bizertin"
+  },
+  "1912": {
+    "id": 1912,
+    "name": "PS Sakiet Eddaïer"
+  },
+  "1911": {
+    "id": 1911,
+    "name": "Stade Tunisien"
+  },
+  "1907": {
+    "id": 1907,
+    "name": "JS Omrane"
+  },
   "2067": {
     "id": 2067,
     "name": "Raja Club Athletic"
@@ -490,10 +514,6 @@
   "2072": {
     "id": 2072,
     "name": "Renaissance Zemamra"
-  },
-  "2065": {
-    "id": 2065,
-    "name": "Kawkab Athletic Club Marrakech"
   },
   "2213": {
     "id": 2213,
@@ -1351,17 +1371,9 @@
     "id": 178,
     "name": "FC Twente"
   },
-  "1907": {
-    "id": 1907,
-    "name": "JS Omrane"
-  },
   "4985": {
     "id": 4985,
     "name": "ES Hammam-Sousse"
-  },
-  "1912": {
-    "id": 1912,
-    "name": "PS Sakiet Eddaïer"
   },
   "1909": {
     "id": 1909,
@@ -1378,10 +1390,6 @@
   "1908": {
     "id": 1908,
     "name": "Etoile Sportive Du Sahel"
-  },
-  "1911": {
-    "id": 1911,
-    "name": "Stade Tunisien"
   },
   "9548": {
     "id": 9548,
@@ -2551,10 +2559,6 @@
     "id": 1901,
     "name": "ES Métlaoui"
   },
-  "1902": {
-    "id": 1902,
-    "name": "CA Bizertin"
-  },
   "9545": {
     "id": 9545,
     "name": "1. FC Nürnberg"
@@ -2866,10 +2870,6 @@
   "26": {
     "id": 26,
     "name": "AVS - Futebol SAD"
-  },
-  "2066": {
-    "id": 2066,
-    "name": "Fath Union Sport"
   },
   "2069": {
     "id": 2069,
@@ -3214,117 +3214,5 @@
   "3176": {
     "id": 3176,
     "name": "Perth Glory"
-  },
-  "1468": {
-    "id": 1468,
-    "name": "Real Ávila CF"
-  },
-  "124": {
-    "id": 124,
-    "name": "FC København"
-  },
-  "401": {
-    "id": 401,
-    "name": "KF Egnatia"
-  },
-  "119": {
-    "id": 119,
-    "name": "Pafos FC"
-  },
-  "141": {
-    "id": 141,
-    "name": "SK Brann"
-  },
-  "398": {
-    "id": 398,
-    "name": "Inter Club d'Escaldes"
-  },
-  "2372": {
-    "id": 2372,
-    "name": "AGF"
-  },
-  "3575": {
-    "id": 3575,
-    "name": "FK Kauno Žalgiris"
-  },
-  "4078": {
-    "id": 4078,
-    "name": "FK Jablonec"
-  },
-  "395": {
-    "id": 395,
-    "name": "FC Iberia 1999"
-  },
-  "131": {
-    "id": 131,
-    "name": "FK Crvena zvezda"
-  },
-  "2313": {
-    "id": 2313,
-    "name": "FK Borac Banja Luka"
-  },
-  "2838": {
-    "id": 2838,
-    "name": "Riga FC"
-  },
-  "126": {
-    "id": 126,
-    "name": "FC Kairat Almaty"
-  },
-  "1332": {
-    "id": 1332,
-    "name": "FC Nordsjælland"
-  },
-  "377": {
-    "id": 377,
-    "name": "Kuopion Palloseura"
-  },
-  "127": {
-    "id": 127,
-    "name": "FC Midtjylland"
-  },
-  "2343": {
-    "id": 2343,
-    "name": "HNK Hajduk Split"
-  },
-  "345": {
-    "id": 345,
-    "name": "CSKA Sofia"
-  },
-  "441": {
-    "id": 441,
-    "name": "Mjällby AIF"
-  },
-  "382": {
-    "id": 382,
-    "name": "Lincoln Red Imps"
-  },
-  "1448": {
-    "id": 1448,
-    "name": "Crewe Alexandra"
-  },
-  "1436": {
-    "id": 1436,
-    "name": "Salford City"
-  },
-  "425": {
-    "id": 425,
-    "name": "Wisła Płock"
-  },
-  "375": {
-    "id": 375,
-    "name": "Lech Poznań"
-  },
-  "2415": {
-    "id": 2415,
-    "name": "Abha"
-  },
-  "771": {
-    "id": 771,
-    "name": "Atlético Bucaramanga"
-  },
-  "797": {
-    "id": 797,
-    "name": "Independiente Santa Fe"
   }
 }
