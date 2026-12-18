@@ -47,6 +47,14 @@
     "id": 8234,
     "name": "Sebat Spor Kulübü"
   },
+  "190": {
+    "id": 190,
+    "name": "Göztepe"
+  },
+  "3295": {
+    "id": 3295,
+    "name": "Çorum FK"
+  },
   "1910": {
     "id": 1910,
     "name": "Olympique Béja"
@@ -302,14 +310,6 @@
   "1906": {
     "id": 1906,
     "name": "ES Zarzis"
-  },
-  "190": {
-    "id": 190,
-    "name": "Göztepe"
-  },
-  "3295": {
-    "id": 3295,
-    "name": "Çorum FK"
   },
   "192": {
     "id": 192,
@@ -1586,14 +1586,6 @@
   "114": {
     "id": 114,
     "name": "Paris Saint-Germain"
-  },
-  "9562": {
-    "id": 9562,
-    "name": "Olympique de Marseille"
-  },
-  "9556": {
-    "id": 9556,
-    "name": "Montpellier FC"
   },
   "9555": {
     "id": 9555,
@@ -2882,6 +2874,14 @@
   "1300": {
     "id": 1300,
     "name": "Saint-Étienne"
+  },
+  "9562": {
+    "id": 9562,
+    "name": "Olympique de Marseille"
+  },
+  "9556": {
+    "id": 9556,
+    "name": "Montpellier FC"
   },
   "217": {
     "id": 217,

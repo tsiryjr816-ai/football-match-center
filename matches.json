@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:39:25.741745+00:00",
+  "updated_at": "2026-12-18T07:12:07.306883+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-18",
   "date_to": "2026-12-25",
@@ -818,6 +818,128 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 657427,
+      "league_id": 110,
+      "season_id": 2262,
+      "home_team_id": 190,
+      "home_team": "Göztepe",
+      "away_team_id": 3295,
+      "away_team": "Çorum FK",
+      "home_coach_id": 224,
+      "away_coach_id": 261,
+      "home_coach": {
+        "id": 224,
+        "name": "Stanimir Stoilov",
+        "short_name": "S. Stoilov",
+        "country": "Bulgaria",
+        "tactical_profile": "balanced",
+        "preferred_formation": "3-4-1-2",
+        "pressing_intensity": 0.56,
+        "defensive_line": "mid",
+        "top_styles": [
+          "anti_football",
+          "man_press"
+        ]
+      },
+      "away_coach": {
+        "id": 261,
+        "name": "Burak Yilmaz",
+        "short_name": "B. Yilmaz",
+        "country": "Türkiye",
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-1-4-1",
+        "pressing_intensity": 0.646,
+        "defensive_line": "mid",
+        "top_styles": [
+          "cross_pray",
+          "wing_play"
+        ]
+      },
+      "referee_id": null,
+      "venue_id": 186,
+      "event_date": "2026-12-24T14:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 5,
+      "round_name": "Round 5",
+      "group_name": null,
+      "stage": "round-5",
+      "stage_name": "Round 5",
+      "round_label": "Round 5",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 3,
+        "home_wins": 1,
+        "draws": 1,
+        "away_wins": 1,
+        "home_goals": 4,
+        "away_goals": 3,
+        "avg_total_goals": 2.3333333333333335,
+        "home_win_rate": 0.3333333333333333,
+        "away_win_rate": 0.3333333333333333,
+        "recent_matches": [
+          {
+            "away": "Çorum FK",
+            "date": "2026-10-25T16:00:00+00:00",
+            "home": "Göztepe",
+            "score": "2-0",
+            "event_id": 216029,
+            "away_score": 0,
+            "home_score": 2,
+            "away_team_id": 3295,
+            "home_team_id": 190
+          },
+          {
+            "away": "Göztepe",
+            "date": "2024-01-27T13:00:00+00:00",
+            "home": "Çorum FK",
+            "score": "1-1",
+            "event_id": 644444,
+            "away_score": 1,
+            "home_score": 1,
+            "away_team_id": 190,
+            "home_team_id": 3295
+          },
+          {
+            "away": "Çorum FK",
+            "date": "2023-08-26T18:45:00+00:00",
+            "home": "Göztepe",
+            "score": "1-2",
+            "event_id": 644282,
+            "away_score": 2,
+            "home_score": 1,
+            "away_team_id": 3295,
+            "home_team_id": 190
+          }
+        ]
+      },
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 657160,
       "league_id": 47,
       "season_id": 1634,
@@ -1392,7 +1514,7 @@
           "man_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2827,
       "venue_id": 32,
       "event_date": "2026-12-23T20:15:00+00:00",
       "status": "notstarted",
@@ -2044,7 +2166,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2247,
       "venue_id": 776,
       "event_date": "2026-12-23T18:00:00+00:00",
       "status": "notstarted",
@@ -4720,7 +4842,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 2365,
       "venue_id": 1549,
       "event_date": "2026-12-22T18:00:00+00:00",
       "status": "notstarted",
@@ -4875,7 +4997,7 @@
           "gegenpressing"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2433,
       "venue_id": 1783,
       "event_date": "2026-12-22T18:00:00+00:00",
       "status": "notstarted",
@@ -5697,8 +5819,8 @@
       "referee_id": null,
       "venue_id": 186,
       "event_date": "2026-12-22T12:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
+      "status": "postponed",
+      "replaced_by": 657427,
       "round_number": 5,
       "round_name": "Round 5",
       "group_name": null,
@@ -7052,7 +7174,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3540,
       "venue_id": 2435,
       "event_date": "2026-12-21T17:00:00+00:00",
       "status": "notstarted",
@@ -7667,20 +7789,31 @@
       "pitch_condition": null,
       "attendance": null,
       "live_websocket": false,
-      "websocket_plus": false,
+      "websocket_plus": true,
       "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
-        "total_matches": 1,
+        "total_matches": 2,
         "home_wins": 1,
-        "draws": 0,
+        "draws": 1,
         "away_wins": 0,
-        "home_goals": 2,
-        "away_goals": 0,
+        "home_goals": 3,
+        "away_goals": 1,
         "avg_total_goals": 2.0,
-        "home_win_rate": 1.0,
+        "home_win_rate": 0.5,
         "away_win_rate": 0.0,
         "recent_matches": [
+          {
+            "away": "HamKam",
+            "date": "2026-12-17T17:00:00+00:00",
+            "home": "Kongsvinger",
+            "score": "1-1",
+            "event_id": 657414,
+            "away_score": 1,
+            "home_score": 1,
+            "away_team_id": 2075,
+            "home_team_id": 2720
+          },
           {
             "away": "HamKam",
             "date": "2026-02-06T10:00:00+00:00",
@@ -9795,7 +9928,7 @@
           "wing_play"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2171,
       "venue_id": 1304,
       "event_date": "2026-12-20T18:00:00+00:00",
       "status": "notstarted",
@@ -10320,7 +10453,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3536,
       "venue_id": null,
       "event_date": "2026-12-20T17:30:00+00:00",
       "status": "notstarted",
@@ -13654,7 +13787,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -13751,7 +13884,7 @@
         "id": 3043,
         "name": "Robert Elliot",
         "short_name": "R. Elliot",
-        "country": "England",
+        "country": "Germany",
         "tactical_profile": "balanced",
         "preferred_formation": "4-2-3-1",
         "pressing_intensity": 0.264,
@@ -15500,7 +15633,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3548,
       "venue_id": 3250,
       "event_date": "2026-12-20T15:00:00+00:00",
       "status": "notstarted",
@@ -18399,18 +18532,21 @@
       "home_team": "AD Os Limianos",
       "away_team_id": 5028,
       "away_team": "SC Maria da Fonte",
-      "home_coach_id": 5742,
+      "home_coach_id": 4504,
       "away_coach_id": 5284,
       "home_coach": {
-        "id": 5742,
-        "name": "Rui Carvalhal",
-        "short_name": "R. Carvalhal",
+        "id": 4504,
+        "name": "Rui Manuel Fernandes Antunes",
+        "short_name": "R. M. F. Antunes",
         "country": "Portugal",
-        "tactical_profile": "",
-        "preferred_formation": "",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-4-2",
         "pressing_intensity": null,
-        "defensive_line": "",
-        "top_styles": []
+        "defensive_line": "mid",
+        "top_styles": [
+          "park_the_bus",
+          "anti_football"
+        ]
       },
       "away_coach": {
         "id": 5284,
@@ -18523,7 +18659,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 11,
@@ -18722,7 +18858,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 16,
@@ -18921,7 +19057,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 5,
@@ -20814,7 +20950,7 @@
           "anti_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1638,
       "venue_id": 1781,
       "event_date": "2026-12-20T14:00:00+00:00",
       "status": "notstarted",
@@ -24496,7 +24632,7 @@
           "ball_dominant"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3543,
       "venue_id": 1642,
       "event_date": "2026-12-20T13:00:00+00:00",
       "status": "notstarted",
@@ -27662,7 +27798,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2243,
       "venue_id": 780,
       "event_date": "2026-12-20T11:00:00+00:00",
       "status": "notstarted",
@@ -28256,7 +28392,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 15,
@@ -28658,106 +28794,6 @@
       "previous_leg_event_id": null
     },
     {
-      "id": 656095,
-      "league_id": 117,
-      "season_id": 2381,
-      "home_team_id": 9562,
-      "home_team": "Olympique de Marseille",
-      "away_team_id": 9556,
-      "away_team": "Montpellier FC",
-      "home_coach_id": 5192,
-      "away_coach_id": 5186,
-      "home_coach": {
-        "id": 5192,
-        "name": "Nicolas Chabot",
-        "short_name": "N. Chabot",
-        "country": "France",
-        "tactical_profile": "balanced",
-        "preferred_formation": "4-3-3",
-        "pressing_intensity": 0.578,
-        "defensive_line": "low",
-        "top_styles": [
-          "chaos_football",
-          "counter"
-        ]
-      },
-      "away_coach": {
-        "id": 5186,
-        "name": "Patrice Lair",
-        "short_name": "P. Lair",
-        "country": "France",
-        "tactical_profile": "balanced",
-        "preferred_formation": "5-4-1",
-        "pressing_intensity": 0.439,
-        "defensive_line": "high",
-        "top_styles": [
-          "terrorist_fb",
-          "chaos_ball"
-        ]
-      },
-      "referee_id": 3560,
-      "venue_id": 1708,
-      "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "notstarted",
-      "replaced_by": null,
-      "round_number": 12,
-      "round_name": "",
-      "group_name": null,
-      "stage": "regular-season",
-      "stage_name": "Regular season",
-      "round_label": "Regular season · Matchday 12",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
-      "penalty_shootout": null,
-      "extra_time_score": null,
-      "is_local_derby": false,
-      "is_neutral_ground": false,
-      "travel_distance_km": null,
-      "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
-      },
-      "pitch_condition": null,
-      "attendance": null,
-      "live_websocket": false,
-      "websocket_plus": true,
-      "realtime_odds": true,
-      "highlights": [],
-      "head_to_head": {
-        "total_matches": 1,
-        "home_wins": 0,
-        "draws": 1,
-        "away_wins": 0,
-        "home_goals": 0,
-        "away_goals": 0,
-        "avg_total_goals": 0.0,
-        "home_win_rate": 0.0,
-        "away_win_rate": 0.0,
-        "recent_matches": [
-          {
-            "away": "Olympique de Marseille",
-            "date": "2026-09-19T19:00:00+00:00",
-            "home": "Montpellier FC",
-            "score": "0-0",
-            "event_id": 656042,
-            "away_score": 0,
-            "home_score": 0,
-            "away_team_id": 9562,
-            "home_team_id": 9556
-          }
-        ]
-      },
-      "has_xg": false,
-      "previous_leg_event_id": null
-    },
-    {
       "id": 656094,
       "league_id": 117,
       "season_id": 2381,
@@ -28795,7 +28831,7 @@
           "chaos_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3559,
       "venue_id": 98,
       "event_date": "2026-12-19T20:00:00+00:00",
       "status": "notstarted",
@@ -31447,7 +31483,7 @@
       "away_team_id": 1881,
       "away_team": "Gateshead",
       "home_coach_id": 3527,
-      "away_coach_id": 5353,
+      "away_coach_id": 5733,
       "home_coach": {
         "id": 3527,
         "name": "Adam Hinshelwood",
@@ -31463,18 +31499,15 @@
         ]
       },
       "away_coach": {
-        "id": 5353,
-        "name": "Alun Armstrong",
-        "short_name": "A. Armstrong",
-        "country": "England",
-        "tactical_profile": "attacking",
-        "preferred_formation": "3-4-2-1",
-        "pressing_intensity": 0.278,
-        "defensive_line": "high",
-        "top_styles": [
-          "total_football",
-          "ball_dominant"
-        ]
+        "id": 5733,
+        "name": "Liam Bridcutt",
+        "short_name": "L. Bridcutt",
+        "country": "Scotland",
+        "tactical_profile": "",
+        "preferred_formation": "",
+        "pressing_intensity": null,
+        "defensive_line": "",
+        "top_styles": []
       },
       "referee_id": null,
       "venue_id": 2998,
@@ -33576,7 +33609,7 @@
           "high_press"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3558,
       "venue_id": null,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -33676,7 +33709,7 @@
           "chaos_football"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3557,
       "venue_id": null,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -33776,7 +33809,7 @@
           "set_piece"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3554,
       "venue_id": null,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -33876,7 +33909,7 @@
           "moments_fc"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3561,
       "venue_id": 100,
       "event_date": "2026-12-19T17:00:00+00:00",
       "status": "notstarted",
@@ -44184,10 +44217,10 @@
       "is_neutral_ground": false,
       "travel_distance_km": 331,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 1,
+        "description": "clear",
+        "wind_speed": 22.6,
+        "temperature_c": 11
       },
       "pitch_condition": null,
       "attendance": null,
@@ -46150,7 +46183,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2823,
       "venue_id": 1780,
       "event_date": "2026-12-19T14:00:00+00:00",
       "status": "notstarted",
@@ -47621,7 +47654,7 @@
           "moments_fc"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3542,
       "venue_id": 752,
       "event_date": "2026-12-19T13:00:00+00:00",
       "status": "notstarted",
@@ -51705,7 +51738,7 @@
           "gegenpressing"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2897,
       "venue_id": 3248,
       "event_date": "2026-12-19T11:00:00+00:00",
       "status": "notstarted",
@@ -52581,10 +52614,10 @@
       "is_neutral_ground": false,
       "travel_distance_km": 733,
       "weather": {
-        "code": null,
+        "code": 51,
         "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "wind_speed": 12.0,
+        "temperature_c": 24
       },
       "pitch_condition": null,
       "attendance": null,
@@ -54081,7 +54114,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -54154,11 +54187,11 @@
       "status": "notstarted",
       "replaced_by": null,
       "round_number": null,
-      "round_name": "MLS Cup",
+      "round_name": "",
       "group_name": null,
-      "stage": "mls-cup",
-      "stage_name": "MLS Cup",
-      "round_label": "MLS Cup",
+      "stage": "league-phase",
+      "stage_name": "League phase",
+      "round_label": "League phase",
       "period": "",
       "current_minute": null,
       "period_started_at": null,
@@ -54656,6 +54689,106 @@
       "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
+      "id": 656095,
+      "league_id": 117,
+      "season_id": 2381,
+      "home_team_id": 9562,
+      "home_team": "Olympique de Marseille",
+      "away_team_id": 9556,
+      "away_team": "Montpellier FC",
+      "home_coach_id": 5192,
+      "away_coach_id": 5186,
+      "home_coach": {
+        "id": 5192,
+        "name": "Nicolas Chabot",
+        "short_name": "N. Chabot",
+        "country": "France",
+        "tactical_profile": "balanced",
+        "preferred_formation": "4-3-3",
+        "pressing_intensity": 0.578,
+        "defensive_line": "low",
+        "top_styles": [
+          "chaos_football",
+          "counter"
+        ]
+      },
+      "away_coach": {
+        "id": 5186,
+        "name": "Patrice Lair",
+        "short_name": "P. Lair",
+        "country": "France",
+        "tactical_profile": "balanced",
+        "preferred_formation": "5-4-1",
+        "pressing_intensity": 0.439,
+        "defensive_line": "high",
+        "top_styles": [
+          "terrorist_fb",
+          "chaos_ball"
+        ]
+      },
+      "referee_id": 3560,
+      "venue_id": 1708,
+      "event_date": "2026-12-18T20:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 12,
+      "round_name": "",
+      "group_name": null,
+      "stage": "regular-season",
+      "stage_name": "Regular season",
+      "round_label": "Regular season · Matchday 12",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": true,
+      "realtime_odds": true,
+      "highlights": [],
+      "head_to_head": {
+        "total_matches": 1,
+        "home_wins": 0,
+        "draws": 1,
+        "away_wins": 0,
+        "home_goals": 0,
+        "away_goals": 0,
+        "avg_total_goals": 0.0,
+        "home_win_rate": 0.0,
+        "away_win_rate": 0.0,
+        "recent_matches": [
+          {
+            "away": "Olympique de Marseille",
+            "date": "2026-09-19T19:00:00+00:00",
+            "home": "Montpellier FC",
+            "score": "0-0",
+            "event_id": 656042,
+            "away_score": 0,
+            "home_score": 0,
+            "away_team_id": 9562,
+            "home_team_id": 9556
+          }
+        ]
+      },
       "has_xg": false,
       "previous_leg_event_id": null
     },
@@ -55531,7 +55664,7 @@
           "gegenpressing"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2882,
       "venue_id": 863,
       "event_date": "2026-12-18T19:45:00+00:00",
       "status": "notstarted",
@@ -58641,7 +58774,7 @@
           "gegenpressing"
         ]
       },
-      "referee_id": null,
+      "referee_id": 3538,
       "venue_id": 3247,
       "event_date": "2026-12-18T17:30:00+00:00",
       "status": "notstarted",
