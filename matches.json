@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:24:45.978315+00:00",
+  "updated_at": "2026-12-19T23:15:16.652044+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-19",
   "date_to": "2026-12-26",
@@ -407,7 +407,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 12,
@@ -600,7 +600,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -1252,7 +1252,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 18,
@@ -1451,7 +1451,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 13,
@@ -2059,7 +2059,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 5,
@@ -2766,7 +2766,7 @@
         "id": 3043,
         "name": "Robert Elliot",
         "short_name": "R. Elliot",
-        "country": "Germany",
+        "country": "England",
         "tactical_profile": "balanced",
         "preferred_formation": "4-2-3-1",
         "pressing_intensity": 0.264,
@@ -2809,7 +2809,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -21389,7 +21389,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -22503,7 +22503,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -26813,7 +26813,7 @@
         "id": 3043,
         "name": "Robert Elliot",
         "short_name": "R. Elliot",
-        "country": "Germany",
+        "country": "England",
         "tactical_profile": "balanced",
         "preferred_formation": "4-2-3-1",
         "pressing_intensity": 0.264,
@@ -29845,7 +29845,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -29922,7 +29922,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30063,7 +30063,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30114,7 +30114,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30242,7 +30242,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30306,7 +30306,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30755,7 +30755,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30832,7 +30832,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -30896,7 +30896,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -31050,7 +31050,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -41285,7 +41285,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-19T23:00:00+00:00",
-      "status": "notstarted",
+      "status": "1st_half",
       "replaced_by": null,
       "round_number": 29,
       "round_name": "Final",
@@ -41293,13 +41293,13 @@
       "stage": "final",
       "stage_name": "Final",
       "round_label": "Final",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "1T",
+      "current_minute": 13,
+      "period_started_at": "2026-12-19T23:00:11Z",
+      "home_score": 0,
+      "away_score": 0,
+      "home_score_ht": 0,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
@@ -41555,7 +41555,7 @@
       "referee_id": 2344,
       "venue_id": 25,
       "event_date": "2026-12-19T20:30:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -41563,30 +41563,45 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 93,
+      "period_started_at": "2026-12-19T21:40:16Z",
+      "home_score": 1,
+      "away_score": 1,
+      "home_score_ht": 1,
+      "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 258,
       "weather": {
-        "code": 80,
-        "description": null,
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 1.1,
         "temperature_c": 8
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "goals",
+          "title": "Arouca 1 - 1 Casa Pia — 14' Ivan Barbero, Penalty",
+          "url": "https://www.youtube.com/watch?v=fF-nOf4MNXE",
+          "thumbnail": "https://i.ytimg.com/vi/fF-nOf4MNXE/hqdefault.jpg",
+          "published_at": "2026-12-19T21:25:40+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Arouca 0 - 1 Casa Pia — 4' Jérémy Livolant, Penalty",
+          "url": "https://www.youtube.com/watch?v=Y-hK2ssczkM",
+          "thumbnail": "https://i.ytimg.com/vi/Y-hK2ssczkM/hqdefault.jpg",
+          "published_at": "2026-12-19T21:10:29+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 10,
         "home_wins": 2,
@@ -41710,7 +41725,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -41751,7 +41766,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 32,
       "round_name": "Round of 64",
@@ -41759,13 +41774,13 @@
       "stage": "round-of-64",
       "stage_name": "Round of 64",
       "round_label": "Round of 64",
-      "period": "1T",
-      "current_minute": 24,
-      "period_started_at": "2026-12-19T20:00:06Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T21:02:35Z",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 6,
       "home_score_ht": 0,
-      "away_score_ht": 1,
+      "away_score_ht": 2,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
@@ -41828,7 +41843,7 @@
       "referee_id": 3559,
       "venue_id": 98,
       "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 12,
       "round_name": "",
@@ -41836,12 +41851,12 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 12",
-      "period": "1T",
-      "current_minute": 23,
-      "period_started_at": "2026-12-19T20:00:34Z",
-      "home_score": 1,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T21:06:10Z",
+      "home_score": 5,
       "away_score": 0,
-      "home_score_ht": 1,
+      "home_score_ht": 4,
       "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
@@ -41928,7 +41943,7 @@
       "referee_id": 1610,
       "venue_id": 44,
       "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 17,
       "round_name": "",
@@ -41936,10 +41951,10 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
-      "period": "1T",
-      "current_minute": 19,
-      "period_started_at": "2026-12-19T20:04:40Z",
-      "home_score": 2,
+      "period": "FT",
+      "current_minute": 95,
+      "period_started_at": "2026-12-19T21:12:13Z",
+      "home_score": 3,
       "away_score": 0,
       "home_score_ht": 2,
       "away_score_ht": 0,
@@ -41954,12 +41969,20 @@
         "wind_speed": 5.4,
         "temperature_c": 12
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Barcelona 3 - 0 Real Sociedad — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=y4r-IIDVqWY",
+          "thumbnail": "https://i.ytimg.com/vi/y4r-IIDVqWY/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:14:09+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 113,
         "home_wins": 64,
@@ -42127,7 +42150,7 @@
       "referee_id": 1811,
       "venue_id": 731,
       "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 19,
       "round_name": "",
@@ -42135,10 +42158,10 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 19",
-      "period": "1T",
-      "current_minute": 23,
-      "period_started_at": "2026-12-19T20:01:09Z",
-      "home_score": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T21:05:57Z",
+      "home_score": 1,
       "away_score": 3,
       "home_score_ht": 0,
       "away_score_ht": 3,
@@ -42153,12 +42176,20 @@
         "wind_speed": 9.6,
         "temperature_c": 15
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Almería 1 - 3 Valladolid — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=aQiPpOpWptg",
+          "thumbnail": "https://i.ytimg.com/vi/aQiPpOpWptg/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:20:50+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 22,
         "home_wins": 5,
@@ -42326,7 +42357,7 @@
       "referee_id": 1656,
       "venue_id": 140,
       "event_date": "2026-12-19T20:00:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 17,
       "round_name": "",
@@ -42334,9 +42365,9 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
-      "period": "1T",
-      "current_minute": 21,
-      "period_started_at": "2026-12-19T20:03:07Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T21:06:50Z",
       "home_score": 0,
       "away_score": 0,
       "home_score_ht": 0,
@@ -42347,12 +42378,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": 112,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 20.1,
         "temperature_c": 7
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -42525,7 +42556,7 @@
       "referee_id": 1935,
       "venue_id": 2996,
       "event_date": "2026-12-19T19:45:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 23,
       "round_name": "",
@@ -42533,9 +42564,9 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 23",
-      "period": "1T",
-      "current_minute": 37,
-      "period_started_at": "2026-12-19T19:46:42Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T21:40:39Z",
       "home_score": 1,
       "away_score": 1,
       "home_score_ht": 1,
@@ -42546,12 +42577,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 1,
+        "description": "clear",
         "wind_speed": 27.2,
         "temperature_c": 13
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
@@ -42669,7 +42700,7 @@
       "referee_id": 1818,
       "venue_id": 234,
       "event_date": "2026-12-19T19:45:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -42677,12 +42708,12 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "1T",
-      "current_minute": 39,
-      "period_started_at": "2026-12-19T19:45:12Z",
-      "home_score": 0,
-      "away_score": 1,
-      "home_score_ht": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T20:48:30Z",
+      "home_score": 2,
+      "away_score": 3,
+      "home_score_ht": 1,
       "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
@@ -42690,12 +42721,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": 101,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 19.5,
         "temperature_c": 6
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -42865,7 +42896,7 @@
       "referee_id": 2101,
       "venue_id": 1056,
       "event_date": "2026-12-19T19:45:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -42873,25 +42904,25 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "1T",
-      "current_minute": 39,
-      "period_started_at": "2026-12-19T19:45:07Z",
-      "home_score": 1,
-      "away_score": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T20:47:59Z",
+      "home_score": 3,
+      "away_score": 3,
       "home_score_ht": 1,
-      "away_score_ht": 0,
+      "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 20.9,
         "temperature_c": 6
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -42942,7 +42973,7 @@
       "referee_id": 2144,
       "venue_id": 65,
       "event_date": "2026-12-19T19:45:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -42950,30 +42981,38 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "1T",
-      "current_minute": 38,
-      "period_started_at": "2026-12-19T19:45:45Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T20:50:00Z",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 3,
       "home_score_ht": 0,
-      "away_score_ht": 1,
+      "away_score_ht": 2,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 526,
       "weather": {
-        "code": 0,
-        "description": "unknown",
+        "code": 3,
+        "description": "rain",
         "wind_speed": 7.4,
         "temperature_c": 9
       },
-      "pitch_condition": null,
+      "pitch_condition": 2,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Roma 0 - 3 Juventus — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=Ra8aiwdMw6A",
+          "thumbnail": "https://i.ytimg.com/vi/Ra8aiwdMw6A/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:24:55+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 124,
         "home_wins": 27,
@@ -43141,7 +43180,7 @@
       "referee_id": 2543,
       "venue_id": 1066,
       "event_date": "2026-12-19T19:30:00+00:00",
-      "status": "halftime",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -43149,11 +43188,11 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "HT",
-      "current_minute": 45,
-      "period_started_at": "2026-12-19T19:30:28Z",
-      "home_score": 0,
-      "away_score": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-19T20:35:51Z",
+      "home_score": 2,
+      "away_score": 3,
       "home_score_ht": 0,
       "away_score_ht": 0,
       "penalty_shootout": null,
@@ -43162,12 +43201,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": 314,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 17.5,
         "temperature_c": 7
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -43283,7 +43322,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 18",
       "period": "1T",
-      "current_minute": 50,
+      "current_minute": 175,
       "period_started_at": "2026-12-19T19:33:43Z",
       "home_score": 1,
       "away_score": 0,
@@ -43473,7 +43512,7 @@
       "referee_id": null,
       "venue_id": 472,
       "event_date": "2026-12-19T19:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 3,
       "round_name": "",
@@ -43481,8 +43520,8 @@
       "stage": "group-stage",
       "stage_name": "Group stage",
       "round_label": "Group C · Matchday 3",
-      "period": "2T",
-      "current_minute": 65,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-19T20:04:05Z",
       "home_score": 1,
       "away_score": 0,
@@ -43504,7 +43543,15 @@
       "live_websocket": false,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "RS Berkane 1 - 0 Simba — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=FIefvghC7Nc",
+          "thumbnail": "https://i.ytimg.com/vi/FIefvghC7Nc/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:24:38+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -43550,7 +43597,7 @@
       "referee_id": null,
       "venue_id": 788,
       "event_date": "2026-12-19T19:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 20,
       "round_name": "",
@@ -43558,8 +43605,8 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 20",
-      "period": "2T",
-      "current_minute": 66,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-19T20:02:17Z",
       "home_score": 0,
       "away_score": 1,
@@ -43571,17 +43618,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
-        "description": null,
+        "code": 1,
+        "description": "clear",
         "wind_speed": null,
         "temperature_c": null
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Almere 0 - 1 Vitesse — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=boB2dIZ2s6s",
+          "thumbnail": "https://i.ytimg.com/vi/boB2dIZ2s6s/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:59:29+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 3,
         "home_wins": 2,
@@ -43669,7 +43724,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-19T19:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 3,
       "round_name": "",
@@ -43677,10 +43732,10 @@
       "stage": "group-stage",
       "stage_name": "Group stage",
       "round_label": "Group D · Matchday 3",
-      "period": "2T",
-      "current_minute": 64,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-19T20:04:19Z",
-      "home_score": 3,
+      "home_score": 4,
       "away_score": 0,
       "home_score_ht": 1,
       "away_score_ht": 0,
@@ -43700,7 +43755,15 @@
       "live_websocket": false,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "MAS 4 - 0 Horoya — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=IYXpgQ60ywQ",
+          "thumbnail": "https://i.ytimg.com/vi/IYXpgQ60ywQ/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:44:14+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -43746,7 +43809,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-19T19:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -43754,11 +43817,11 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "2T",
-      "current_minute": 64,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-19T20:05:11Z",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "home_score_ht": 0,
       "away_score_ht": 0,
       "penalty_shootout": null,
@@ -43767,12 +43830,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
-        "description": null,
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": null,
         "temperature_c": null
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -43823,7 +43886,7 @@
       "referee_id": 2160,
       "venue_id": 2432,
       "event_date": "2026-12-19T18:30:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 18,
       "round_name": "",
@@ -43831,8 +43894,8 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 18",
-      "period": "2T",
-      "current_minute": 91,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-19T19:37:35Z",
       "home_score": 0,
       "away_score": 2,
@@ -43844,17 +43907,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": 293,
       "weather": {
-        "code": 0,
-        "description": "unknown",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 4.3,
         "temperature_c": 7
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Ascoli 0 - 2 Modena — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=gpF3ibusT6E",
+          "thumbnail": "https://i.ytimg.com/vi/gpF3ibusT6E/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:30:46+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 16,
         "home_wins": 4,
@@ -44208,7 +44279,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 93,
       "period_started_at": "2026-12-19T19:11:10Z",
       "home_score": 0,
       "away_score": 1,
@@ -44230,7 +44301,15 @@
       "live_websocket": false,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Alverca 0 - 1 Gil Vicente — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=xWudj4I5HO0",
+          "thumbnail": "https://i.ytimg.com/vi/xWudj4I5HO0/hqdefault.jpg",
+          "published_at": "2026-12-19T20:23:28+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 2,
         "home_wins": 0,
@@ -44266,7 +44345,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -44537,7 +44616,15 @@
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Worthing 1 - 0 Gateshead — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=MMyE6B6dzEY",
+          "thumbnail": "https://i.ytimg.com/vi/MMyE6B6dzEY/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:15:11+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 1,
@@ -45201,7 +45288,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 93,
       "period_started_at": "2026-12-19T18:39:13Z",
       "home_score": 1,
       "away_score": 3,
@@ -45853,7 +45940,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 96,
       "period_started_at": "2026-12-19T18:31:47Z",
       "home_score": 2,
       "away_score": 1,
@@ -46007,7 +46094,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -46807,7 +46894,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "RC Lens 3 - 5 Paris — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=Lsd-Y8XjT68",
+          "thumbnail": "https://i.ytimg.com/vi/Lsd-Y8XjT68/maxresdefault.jpg",
+          "published_at": "2026-12-19T22:49:22+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 0,
@@ -46907,7 +47002,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Nantes 2 - 0 Saint Malo — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=uZxiz738B4g",
+          "thumbnail": "https://i.ytimg.com/vi/uZxiz738B4g/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:57:03+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 1,
@@ -47007,7 +47110,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Le Havre AC 0 - 0 Toulouse — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=4Y-nbnimobM",
+          "thumbnail": "https://i.ytimg.com/vi/4Y-nbnimobM/maxresdefault.jpg",
+          "published_at": "2026-12-19T21:38:01+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 1,
@@ -48061,7 +48172,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Vado 1 - 1 Pineto — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=nKIHjHZCsqY",
+          "thumbnail": "https://i.ytimg.com/vi/nKIHjHZCsqY/maxresdefault.jpg",
+          "published_at": "2026-12-19T21:07:19+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -48138,7 +48257,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Livorno 1 - 0 Gubbio — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=T0pqCMj8RQg",
+          "thumbnail": "https://i.ytimg.com/vi/T0pqCMj8RQg/maxresdefault.jpg",
+          "published_at": "2026-12-19T21:06:15+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 4,
         "home_wins": 2,
@@ -48271,7 +48398,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Pescara 1 - 1 Latina — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=5a2jl6rdXkc",
+          "thumbnail": "https://i.ytimg.com/vi/5a2jl6rdXkc/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:58:14+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 8,
         "home_wins": 3,
@@ -48448,7 +48583,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Campobasso 1 - 0 Reggiana — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=aIHoVF6DfVk",
+          "thumbnail": "https://i.ytimg.com/vi/aIHoVF6DfVk/maxresdefault.jpg",
+          "published_at": "2026-12-19T21:19:01+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -48525,7 +48668,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Casertana 3 - 1 Crotone — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=ERXBAl9LjK0",
+          "thumbnail": "https://i.ytimg.com/vi/ERXBAl9LjK0/maxresdefault.jpg",
+          "published_at": "2026-12-19T21:17:39+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 7,
         "home_wins": 3,
@@ -49250,7 +49401,15 @@
       "live_websocket": false,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Club Africain 0 - 1 MC Alger — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=X5KD5VV0wxU",
+          "thumbnail": "https://i.ytimg.com/vi/X5KD5VV0wxU/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:33:42+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -49896,7 +50055,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 93,
       "period_started_at": "2026-12-19T16:21:48Z",
       "home_score": 0,
       "away_score": 2,
@@ -50050,7 +50209,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -52101,7 +52260,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Accrington 3 - 1 Chesterfield — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=Tl1Cd0633UE",
+          "thumbnail": "https://i.ytimg.com/vi/Tl1Cd0633UE/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:30:36+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 16,
         "home_wins": 7,
@@ -56900,7 +57067,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 95,
       "period_started_at": "2026-12-19T16:07:55Z",
       "home_score": 2,
       "away_score": 1,
@@ -57054,7 +57221,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -57107,7 +57274,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 98,
       "period_started_at": "2026-12-19T16:08:28Z",
       "home_score": 3,
       "away_score": 0,
@@ -57261,7 +57428,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -57314,7 +57481,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 95,
       "period_started_at": "2026-12-19T16:02:16Z",
       "home_score": 1,
       "away_score": 1,
@@ -57424,7 +57591,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -58625,7 +58792,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -58832,7 +58999,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -58984,7 +59151,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -59125,7 +59292,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -59241,7 +59408,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -59657,7 +59824,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -59757,7 +59924,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "goals",
@@ -59992,7 +60159,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -60199,7 +60366,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -60384,7 +60551,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -60469,7 +60636,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -60632,7 +60799,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -60751,7 +60918,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 8,
@@ -60928,7 +61095,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -61013,7 +61180,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 26,
@@ -61212,7 +61379,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -61289,7 +61456,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -61408,7 +61575,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -61549,7 +61716,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -61669,7 +61836,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 93,
       "period_started_at": "2026-12-19T14:06:26Z",
       "home_score": 4,
       "away_score": 0,
@@ -61690,7 +61857,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "key",
@@ -61823,7 +61990,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -61897,7 +62064,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -62104,7 +62271,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -62189,7 +62356,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -62274,8 +62441,16 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
-      "highlights": [],
+      "realtime_odds": false,
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Woking 4 - 2 Eastleigh — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=tqsmNde8gZ0",
+          "thumbnail": "https://i.ytimg.com/vi/tqsmNde8gZ0/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:28:58+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 24,
         "home_wins": 7,
@@ -62473,7 +62648,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -62592,7 +62767,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -62700,8 +62875,16 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
-      "highlights": [],
+      "realtime_odds": false,
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Boston 1 - 3 Yeovil — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=uzxR9n7yYYs",
+          "thumbnail": "https://i.ytimg.com/vi/uzxR9n7yYYs/maxresdefault.jpg",
+          "published_at": "2026-12-19T20:23:14+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 5,
         "home_wins": 2,
@@ -62841,7 +63024,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -63048,7 +63231,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -63233,7 +63416,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 17,
@@ -63432,7 +63615,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -63617,7 +63800,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 22,
@@ -63816,7 +63999,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -64020,7 +64203,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -64227,7 +64410,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -64413,7 +64596,7 @@
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
       "period": "FT",
-      "current_minute": 90,
+      "current_minute": 96,
       "period_started_at": "2026-12-19T13:35:15Z",
       "home_score": 1,
       "away_score": 4,
@@ -64434,7 +64617,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -64567,7 +64750,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -64641,7 +64824,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 12,
@@ -64834,7 +65017,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -64911,7 +65094,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 21,
@@ -65110,7 +65293,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -65317,7 +65500,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 11,
@@ -65516,7 +65699,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
