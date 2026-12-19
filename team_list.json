@@ -855,6 +855,14 @@
     "id": 3380,
     "name": "Amedspor"
   },
+  "321": {
+    "id": 321,
+    "name": "Tigres UANL"
+  },
+  "306": {
+    "id": 306,
+    "name": "FC Juárez"
+  },
   "187": {
     "id": 187,
     "name": "Kasımpaşa"
@@ -923,6 +931,14 @@
     "id": 361,
     "name": "SC Oțelul Galați"
   },
+  "2075": {
+    "id": 2075,
+    "name": "HamKam"
+  },
+  "2720": {
+    "id": 2720,
+    "name": "Kongsvinger"
+  },
   "8025": {
     "id": 8025,
     "name": "VfL Wolfsburg"
@@ -946,14 +962,6 @@
   "264": {
     "id": 264,
     "name": "Al-Shabab"
-  },
-  "2075": {
-    "id": 2075,
-    "name": "HamKam"
-  },
-  "2720": {
-    "id": 2720,
-    "name": "Kongsvinger"
   },
   "8256": {
     "id": 8256,
