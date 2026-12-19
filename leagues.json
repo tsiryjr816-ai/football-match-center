@@ -1680,6 +1680,14 @@
             "rounds": 6,
             "start_date": "2026-09-22",
             "end_date": "2026-12-16"
+          },
+          {
+            "stage": "playoff-round",
+            "stage_name": "Playoff round",
+            "matches": 8,
+            "rounds": 1,
+            "start_date": "2027-02-03",
+            "end_date": "2027-02-11"
           }
         ]
       }
@@ -1946,7 +1954,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 312,
+            "matches": 313,
             "rounds": 34,
             "start_date": "2026-08-08",
             "end_date": "2027-05-22"
