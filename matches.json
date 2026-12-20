@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T01:57:48.339841+00:00",
+  "updated_at": "2026-12-20T07:38:59.721394+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-20",
   "date_to": "2026-12-27",
@@ -21972,16 +21972,27 @@
       "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
-        "total_matches": 1,
-        "home_wins": 0,
+        "total_matches": 2,
+        "home_wins": 1,
         "draws": 0,
         "away_wins": 1,
-        "home_goals": 3,
-        "away_goals": 4,
-        "avg_total_goals": 7.0,
-        "home_win_rate": 0.0,
-        "away_win_rate": 1.0,
+        "home_goals": 7,
+        "away_goals": 6,
+        "avg_total_goals": 6.5,
+        "home_win_rate": 0.5,
+        "away_win_rate": 0.5,
         "recent_matches": [
+          {
+            "away": "Club América",
+            "date": "2026-12-19T02:00:00+00:00",
+            "home": "Monterrey",
+            "score": "2-4",
+            "event_id": 657411,
+            "away_score": 4,
+            "home_score": 2,
+            "away_team_id": 9583,
+            "home_team_id": 9573
+          },
           {
             "away": "Club América",
             "date": "2026-10-03T03:00:00+00:00",
@@ -25194,10 +25205,10 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
-        "description": null,
-        "wind_speed": null,
-        "temperature_c": null
+        "code": 3,
+        "description": "rain",
+        "wind_speed": 7.3,
+        "temperature_c": 6
       },
       "pitch_condition": null,
       "attendance": null,
@@ -26463,7 +26474,7 @@
           "positional"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1951,
       "venue_id": 727,
       "event_date": "2026-12-20T20:00:00+00:00",
       "status": "notstarted",
@@ -28624,7 +28635,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1779,
       "venue_id": 50,
       "event_date": "2026-12-20T17:30:00+00:00",
       "status": "notstarted",
@@ -28823,7 +28834,7 @@
           "cross_pray"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1781,
       "venue_id": 45,
       "event_date": "2026-12-20T17:30:00+00:00",
       "status": "notstarted",
@@ -33130,7 +33141,7 @@
           "false_9"
         ]
       },
-      "referee_id": null,
+      "referee_id": 1783,
       "venue_id": 49,
       "event_date": "2026-12-20T15:15:00+00:00",
       "status": "notstarted",
@@ -34677,6 +34688,83 @@
       "previous_leg_event_id": null
     },
     {
+      "id": 603617,
+      "league_id": 95,
+      "season_id": 1986,
+      "home_team_id": 8321,
+      "home_team": "AD Ovarense",
+      "away_team_id": 4922,
+      "away_team": "AD Machico",
+      "home_coach_id": 3907,
+      "away_coach_id": 3056,
+      "home_coach": {
+        "id": 3907,
+        "name": "Hélder Castro",
+        "short_name": "H. Castro",
+        "country": "Portugal",
+        "tactical_profile": "attacking",
+        "preferred_formation": "4-2-3-1",
+        "pressing_intensity": 0.287,
+        "defensive_line": "low",
+        "top_styles": [
+          "tiki_taka",
+          "low_block"
+        ]
+      },
+      "away_coach": {
+        "id": 3056,
+        "name": "António Manuel da Silva Oliveira",
+        "short_name": "A. M. d. S. Oliveira",
+        "country": "Portugal",
+        "tactical_profile": "defensive",
+        "preferred_formation": "5-4-1",
+        "pressing_intensity": 0.241,
+        "defensive_line": "high",
+        "top_styles": [
+          "total_football",
+          "no_midfield"
+        ]
+      },
+      "referee_id": null,
+      "venue_id": null,
+      "event_date": "2026-12-20T15:00:00+00:00",
+      "status": "notstarted",
+      "replaced_by": null,
+      "round_number": 25,
+      "round_name": "",
+      "group_name": "Group B",
+      "stage": "group-stage",
+      "stage_name": "Group stage",
+      "round_label": "Group B · Matchday 25",
+      "period": "",
+      "current_minute": null,
+      "period_started_at": null,
+      "home_score": null,
+      "away_score": null,
+      "home_score_ht": null,
+      "away_score_ht": null,
+      "penalty_shootout": null,
+      "extra_time_score": null,
+      "is_local_derby": false,
+      "is_neutral_ground": false,
+      "travel_distance_km": null,
+      "weather": {
+        "code": null,
+        "description": null,
+        "wind_speed": null,
+        "temperature_c": null
+      },
+      "pitch_condition": null,
+      "attendance": null,
+      "live_websocket": false,
+      "websocket_plus": false,
+      "realtime_odds": false,
+      "highlights": [],
+      "head_to_head": null,
+      "has_xg": false,
+      "previous_leg_event_id": null
+    },
+    {
       "id": 603269,
       "league_id": 95,
       "season_id": 1986,
@@ -35644,7 +35732,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -35987,7 +36075,7 @@
       "venue_id": null,
       "event_date": "2026-12-20T15:00:00+00:00",
       "status": "postponed",
-      "replaced_by": null,
+      "replaced_by": 657450,
       "round_number": 12,
       "round_name": "",
       "group_name": "Group B",
@@ -43281,7 +43369,7 @@
         "defensive_line": "",
         "top_styles": []
       },
-      "referee_id": null,
+      "referee_id": 1784,
       "venue_id": 40,
       "event_date": "2026-12-20T13:00:00+00:00",
       "status": "notstarted",
