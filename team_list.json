@@ -1559,14 +1559,6 @@
     "id": 2554,
     "name": "KSC Lokeren"
   },
-  "8321": {
-    "id": 8321,
-    "name": "AD Ovarense"
-  },
-  "4922": {
-    "id": 4922,
-    "name": "AD Machico"
-  },
   "8718": {
     "id": 8718,
     "name": "Santa Clara Azores B"
@@ -1710,6 +1702,14 @@
   "8434": {
     "id": 8434,
     "name": "UD Sousense"
+  },
+  "4922": {
+    "id": 4922,
+    "name": "AD Machico"
+  },
+  "8321": {
+    "id": 8321,
+    "name": "AD Ovarense"
   },
   "4816": {
     "id": 4816,
