@@ -1886,6 +1886,14 @@
             "end_date": "2026-12-20"
           },
           {
+            "stage": "round-of-32",
+            "stage_name": "Round of 32",
+            "matches": 14,
+            "rounds": 1,
+            "start_date": "2027-01-09",
+            "end_date": "2027-01-09"
+          },
+          {
             "stage": "quarterfinals",
             "stage_name": "Quarterfinals",
             "matches": 4,
