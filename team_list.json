@@ -1,4 +1,108 @@
 {
+  "35": {
+    "id": 35,
+    "name": "FC Porto"
+  },
+  "23": {
+    "id": 23,
+    "name": "CD Nacional"
+  },
+  "24": {
+    "id": 24,
+    "name": "Gil Vicente"
+  },
+  "25": {
+    "id": 25,
+    "name": "FC Arouca"
+  },
+  "1311": {
+    "id": 1311,
+    "name": "CS Marítimo"
+  },
+  "31": {
+    "id": 31,
+    "name": "Sporting Braga"
+  },
+  "5399": {
+    "id": 5399,
+    "name": "Worthing FC"
+  },
+  "1883": {
+    "id": 1883,
+    "name": "Aldershot Town"
+  },
+  "4058": {
+    "id": 4058,
+    "name": "Woking"
+  },
+  "1255": {
+    "id": 1255,
+    "name": "Yeovil Town"
+  },
+  "1875": {
+    "id": 1875,
+    "name": "Tamworth"
+  },
+  "5632": {
+    "id": 5632,
+    "name": "Kidderminster Harriers"
+  },
+  "1879": {
+    "id": 1879,
+    "name": "Sutton United"
+  },
+  "1885": {
+    "id": 1885,
+    "name": "Southend United"
+  },
+  "4722": {
+    "id": 4722,
+    "name": "Hornchurch"
+  },
+  "1868": {
+    "id": 1868,
+    "name": "Boreham Wood"
+  },
+  "1889": {
+    "id": 1889,
+    "name": "FC Halifax Town"
+  },
+  "1252": {
+    "id": 1252,
+    "name": "Scunthorpe United"
+  },
+  "1882": {
+    "id": 1882,
+    "name": "Carlisle United"
+  },
+  "2778": {
+    "id": 2778,
+    "name": "Hartlepool United"
+  },
+  "1896": {
+    "id": 1896,
+    "name": "Altrincham FC"
+  },
+  "1428": {
+    "id": 1428,
+    "name": "Barrow AFC"
+  },
+  "4103": {
+    "id": 4103,
+    "name": "AFC Fylde"
+  },
+  "1881": {
+    "id": 1881,
+    "name": "Gateshead"
+  },
+  "2342": {
+    "id": 2342,
+    "name": "Sydney FC"
+  },
+  "7811": {
+    "id": 7811,
+    "name": "Macarthur FC"
+  },
   "1316": {
     "id": 1316,
     "name": "SC Farense"
@@ -327,49 +431,13 @@
     "id": 2072,
     "name": "Renaissance Zemamra"
   },
-  "1255": {
-    "id": 1255,
-    "name": "Yeovil Town"
-  },
-  "1879": {
-    "id": 1879,
-    "name": "Sutton United"
-  },
-  "1885": {
-    "id": 1885,
-    "name": "Southend United"
-  },
-  "4722": {
-    "id": 4722,
-    "name": "Hornchurch"
-  },
   "4744": {
     "id": 4744,
     "name": "Solihull Moors"
   },
-  "1875": {
-    "id": 1875,
-    "name": "Tamworth"
-  },
-  "1252": {
-    "id": 1252,
-    "name": "Scunthorpe United"
-  },
-  "1896": {
-    "id": 1896,
-    "name": "Altrincham FC"
-  },
-  "5632": {
-    "id": 5632,
-    "name": "Kidderminster Harriers"
-  },
   "1893": {
     "id": 1893,
     "name": "Forest Green Rovers"
-  },
-  "2778": {
-    "id": 2778,
-    "name": "Hartlepool United"
   },
   "3876": {
     "id": 3876,
@@ -379,33 +447,9 @@
     "id": 1431,
     "name": "Harrogate Town"
   },
-  "1889": {
-    "id": 1889,
-    "name": "FC Halifax Town"
-  },
-  "1881": {
-    "id": 1881,
-    "name": "Gateshead"
-  },
-  "1882": {
-    "id": 1882,
-    "name": "Carlisle United"
-  },
-  "1868": {
-    "id": 1868,
-    "name": "Boreham Wood"
-  },
   "1878": {
     "id": 1878,
     "name": "Wealdstone"
-  },
-  "1428": {
-    "id": 1428,
-    "name": "Barrow AFC"
-  },
-  "4103": {
-    "id": 4103,
-    "name": "AFC Fylde"
   },
   "1419": {
     "id": 1419,
@@ -779,18 +823,6 @@
     "id": 1872,
     "name": "Eastleigh"
   },
-  "5399": {
-    "id": 5399,
-    "name": "Worthing FC"
-  },
-  "1883": {
-    "id": 1883,
-    "name": "Aldershot Town"
-  },
-  "4058": {
-    "id": 4058,
-    "name": "Woking"
-  },
   "219": {
     "id": 219,
     "name": "Sheffield United"
@@ -1019,10 +1051,6 @@
     "id": 33,
     "name": "Estoril Praia"
   },
-  "31": {
-    "id": 31,
-    "name": "Sporting Braga"
-  },
   "3402": {
     "id": 3402,
     "name": "Académico Viseu FC"
@@ -1086,10 +1114,6 @@
   "27": {
     "id": 27,
     "name": "Famalicão"
-  },
-  "35": {
-    "id": 35,
-    "name": "FC Porto"
   },
   "51": {
     "id": 51,
@@ -1186,949 +1210,5 @@
   "1351": {
     "id": 1351,
     "name": "Pendikspor"
-  },
-  "7811": {
-    "id": 7811,
-    "name": "Macarthur FC"
-  },
-  "36": {
-    "id": 36,
-    "name": "Vitória SC"
-  },
-  "99": {
-    "id": 99,
-    "name": "RC Lens"
-  },
-  "9494": {
-    "id": 9494,
-    "name": "US Reipertswiller"
-  },
-  "1260": {
-    "id": 1260,
-    "name": "Deportivo de A Coruña"
-  },
-  "57": {
-    "id": 57,
-    "name": "Real Madrid"
-  },
-  "1398": {
-    "id": 1398,
-    "name": "CD Castellón"
-  },
-  "1261": {
-    "id": 1261,
-    "name": "Granada"
-  },
-  "71": {
-    "id": 71,
-    "name": "Atalanta"
-  },
-  "62": {
-    "id": 62,
-    "name": "SSC Napoli"
-  },
-  "115": {
-    "id": 115,
-    "name": "PSV Eindhoven"
-  },
-  "177": {
-    "id": 177,
-    "name": "PEC Zwolle"
-  },
-  "1290": {
-    "id": 1290,
-    "name": "FC Schalke 04"
-  },
-  "95": {
-    "id": 95,
-    "name": "Borussia M'gladbach"
-  },
-  "3735": {
-    "id": 3735,
-    "name": "Koninklijke Lierse Sportkring"
-  },
-  "3729": {
-    "id": 3729,
-    "name": "Jong KRC Genk U23"
-  },
-  "1312": {
-    "id": 1312,
-    "name": "Feirense"
-  },
-  "1311": {
-    "id": 1311,
-    "name": "CS Marítimo"
-  },
-  "368": {
-    "id": 368,
-    "name": "FC Dinamo București"
-  },
-  "357": {
-    "id": 357,
-    "name": "FC Rapid București"
-  },
-  "9552": {
-    "id": 9552,
-    "name": "1. FSV Mainz 05"
-  },
-  "9549": {
-    "id": 9549,
-    "name": "Bayer Leverkusen"
-  },
-  "327": {
-    "id": 327,
-    "name": "Aris Thessaloniki"
-  },
-  "50": {
-    "id": 50,
-    "name": "Getafe"
-  },
-  "46": {
-    "id": 46,
-    "name": "Levante UD"
-  },
-  "45": {
-    "id": 45,
-    "name": "Deportivo Alavés"
-  },
-  "55": {
-    "id": 55,
-    "name": "Elche"
-  },
-  "1267": {
-    "id": 1267,
-    "name": "Sporting Gijón"
-  },
-  "1268": {
-    "id": 1268,
-    "name": "Leganés"
-  },
-  "1460": {
-    "id": 1460,
-    "name": "FC Andorra"
-  },
-  "1270": {
-    "id": 1270,
-    "name": "Cádiz"
-  },
-  "5649": {
-    "id": 5649,
-    "name": "Sporting Lagos FC"
-  },
-  "577": {
-    "id": 577,
-    "name": "Shooting Stars"
-  },
-  "59": {
-    "id": 59,
-    "name": "Genoa"
-  },
-  "75": {
-    "id": 75,
-    "name": "Udinese"
-  },
-  "9459": {
-    "id": 9459,
-    "name": "US Pays de Saint-Omer"
-  },
-  "1691": {
-    "id": 1691,
-    "name": "Racing Besançon"
-  },
-  "1756": {
-    "id": 1756,
-    "name": "FC Fleury"
-  },
-  "1639": {
-    "id": 1639,
-    "name": "US Concarneau"
-  },
-  "5303": {
-    "id": 5303,
-    "name": "FC Bressuire"
-  },
-  "6226": {
-    "id": 6226,
-    "name": "Genêts Anglet"
-  },
-  "6387": {
-    "id": 6387,
-    "name": "US Marseille Endoume Catalans"
-  },
-  "1641": {
-    "id": 1641,
-    "name": "Bourg-en-Bresse"
-  },
-  "9272": {
-    "id": 9272,
-    "name": "Riviera FC"
-  },
-  "101": {
-    "id": 101,
-    "name": "AS Monaco"
-  },
-  "6663": {
-    "id": 6663,
-    "name": "Guidonia Montecelio 1937 FC"
-  },
-  "3886": {
-    "id": 3886,
-    "name": "Ravenna FC"
-  },
-  "5045": {
-    "id": 5045,
-    "name": "Giugliano Calcio 1928"
-  },
-  "4809": {
-    "id": 4809,
-    "name": "Cavese 1919"
-  },
-  "7276": {
-    "id": 7276,
-    "name": "Treviso FBC 1993"
-  },
-  "1278": {
-    "id": 1278,
-    "name": "AC Carpi"
-  },
-  "4991": {
-    "id": 4991,
-    "name": "Calcio Lecco 1912"
-  },
-  "6194": {
-    "id": 6194,
-    "name": "AC Renate"
-  },
-  "332": {
-    "id": 332,
-    "name": "OFI Crete"
-  },
-  "3427": {
-    "id": 3427,
-    "name": "PS Kalamata"
-  },
-  "83": {
-    "id": 83,
-    "name": "1. FC Union Berlin"
-  },
-  "86": {
-    "id": 86,
-    "name": "TSG Hoffenheim"
-  },
-  "599": {
-    "id": 599,
-    "name": "Colombe FC"
-  },
-  "608": {
-    "id": 608,
-    "name": "Orlando Pirates"
-  },
-  "612": {
-    "id": 612,
-    "name": "FC Nouadhibou"
-  },
-  "8142": {
-    "id": 8142,
-    "name": "Muğlaspor"
-  },
-  "139": {
-    "id": 139,
-    "name": "Go Ahead Eagles"
-  },
-  "122": {
-    "id": 122,
-    "name": "AFC Ajax"
-  },
-  "251": {
-    "id": 251,
-    "name": "Servette FC"
-  },
-  "148": {
-    "id": 148,
-    "name": "BSC Young Boys"
-  },
-  "255": {
-    "id": 255,
-    "name": "FC Thun"
-  },
-  "247": {
-    "id": 247,
-    "name": "FC Sion"
-  },
-  "149": {
-    "id": 149,
-    "name": "Panathinaikos FC"
-  },
-  "3781": {
-    "id": 3781,
-    "name": "POT Iraklis"
-  },
-  "23": {
-    "id": 23,
-    "name": "CD Nacional"
-  },
-  "29": {
-    "id": 29,
-    "name": "Moreirense"
-  },
-  "49": {
-    "id": 49,
-    "name": "Celta Vigo"
-  },
-  "54": {
-    "id": 54,
-    "name": "Atlético Madrid"
-  },
-  "1388": {
-    "id": 1388,
-    "name": "CD Tenerife"
-  },
-  "42": {
-    "id": 42,
-    "name": "Real Oviedo"
-  },
-  "9550": {
-    "id": 9550,
-    "name": "Hamburger SV"
-  },
-  "9543": {
-    "id": 9543,
-    "name": "FC Bayern München"
-  },
-  "581": {
-    "id": 581,
-    "name": "Niger Tornadoes"
-  },
-  "5648": {
-    "id": 5648,
-    "name": "Doma United FC"
-  },
-  "565": {
-    "id": 565,
-    "name": "Abia Warriors"
-  },
-  "574": {
-    "id": 574,
-    "name": "Warri Wolves FC"
-  },
-  "575": {
-    "id": 575,
-    "name": "Kwara United"
-  },
-  "8255": {
-    "id": 8255,
-    "name": "Inter Lagos FC"
-  },
-  "567": {
-    "id": 567,
-    "name": "Barau FC"
-  },
-  "573": {
-    "id": 573,
-    "name": "Katsina United"
-  },
-  "570": {
-    "id": 570,
-    "name": "Bendel Insurance FC"
-  },
-  "580": {
-    "id": 580,
-    "name": "Plateau United"
-  },
-  "571": {
-    "id": 571,
-    "name": "Enugu Rangers International"
-  },
-  "566": {
-    "id": 566,
-    "name": "Kano Pillars"
-  },
-  "564": {
-    "id": 564,
-    "name": "Rivers United"
-  },
-  "568": {
-    "id": 568,
-    "name": "Enyimba"
-  },
-  "4123": {
-    "id": 4123,
-    "name": "Koninklijke Sporting Hasselt"
-  },
-  "2554": {
-    "id": 2554,
-    "name": "KSC Lokeren"
-  },
-  "8718": {
-    "id": 8718,
-    "name": "Santa Clara Azores B"
-  },
-  "8326": {
-    "id": 8326,
-    "name": "JD Lajense"
-  },
-  "8392": {
-    "id": 8392,
-    "name": "SC Mineiro Aljustrelense"
-  },
-  "3248": {
-    "id": 3248,
-    "name": "Real SC"
-  },
-  "8390": {
-    "id": 8390,
-    "name": "Juventude SC"
-  },
-  "3899": {
-    "id": 3899,
-    "name": "SU Sintrense"
-  },
-  "8290": {
-    "id": 8290,
-    "name": "Imortal Deportivo Clube"
-  },
-  "5867": {
-    "id": 5867,
-    "name": "Vitória de Setúbal"
-  },
-  "8722": {
-    "id": 8722,
-    "name": "GD Portel"
-  },
-  "3239": {
-    "id": 3239,
-    "name": "1º Dezembro"
-  },
-  "8394": {
-    "id": 8394,
-    "name": "GD Alcochetense"
-  },
-  "8328": {
-    "id": 8328,
-    "name": "GD Lagoa"
-  },
-  "8307": {
-    "id": 8307,
-    "name": "FC Serpa"
-  },
-  "4820": {
-    "id": 4820,
-    "name": "Amora FC"
-  },
-  "3246": {
-    "id": 3246,
-    "name": "Oliveira Hospital"
-  },
-  "8334": {
-    "id": 8334,
-    "name": "União Desportiva da Serra"
-  },
-  "8287": {
-    "id": 8287,
-    "name": "Mortágua"
-  },
-  "5022": {
-    "id": 5022,
-    "name": "CF Marialvas"
-  },
-  "8720": {
-    "id": 8720,
-    "name": "FC Alverca B"
-  },
-  "8312": {
-    "id": 8312,
-    "name": "Gd Nazarenos"
-  },
-  "8299": {
-    "id": 8299,
-    "name": "Benfica Castelo Branco"
-  },
-  "8721": {
-    "id": 8721,
-    "name": "AD Fazendense"
-  },
-  "4026": {
-    "id": 4026,
-    "name": "Associação Naval 1893"
-  },
-  "8345": {
-    "id": 8345,
-    "name": "Sertanense"
-  },
-  "8719": {
-    "id": 8719,
-    "name": "AD Nogueirense"
-  },
-  "3241": {
-    "id": 3241,
-    "name": "CD Fátima"
-  },
-  "8224": {
-    "id": 8224,
-    "name": "Guarda FC"
-  },
-  "7069": {
-    "id": 7069,
-    "name": "SC Beira-Mar"
-  },
-  "8344": {
-    "id": 8344,
-    "name": "Florgrade FC"
-  },
-  "8374": {
-    "id": 8374,
-    "name": "Sport Comércio e Salgueiros"
-  },
-  "4834": {
-    "id": 4834,
-    "name": "CF União de Lamas"
-  },
-  "8304": {
-    "id": 8304,
-    "name": "FC Alpendorada"
-  },
-  "5002": {
-    "id": 5002,
-    "name": "CD Cinfães"
-  },
-  "8292": {
-    "id": 8292,
-    "name": "AD Castro Daire"
-  },
-  "4828": {
-    "id": 4828,
-    "name": "AD Sanjoanense"
-  },
-  "8434": {
-    "id": 8434,
-    "name": "UD Sousense"
-  },
-  "4922": {
-    "id": 4922,
-    "name": "AD Machico"
-  },
-  "8321": {
-    "id": 8321,
-    "name": "AD Ovarense"
-  },
-  "4816": {
-    "id": 4816,
-    "name": "AD Camacha"
-  },
-  "8653": {
-    "id": 8653,
-    "name": "Estrela Calheta FC"
-  },
-  "8306": {
-    "id": 8306,
-    "name": "Rebordosa AC"
-  },
-  "5865": {
-    "id": 5865,
-    "name": "CDC Montalegre"
-  },
-  "8340": {
-    "id": 8340,
-    "name": "FC Vinhais"
-  },
-  "8296": {
-    "id": 8296,
-    "name": "Grupo Desportivo de Bragança"
-  },
-  "8297": {
-    "id": 8297,
-    "name": "CD Celoricense"
-  },
-  "8652": {
-    "id": 8652,
-    "name": "FC Maia Lidador"
-  },
-  "8350": {
-    "id": 8350,
-    "name": "Brito SC"
-  },
-  "2845": {
-    "id": 2845,
-    "name": "SC Braga B"
-  },
-  "8651": {
-    "id": 8651,
-    "name": "AD Ponte da Barca"
-  },
-  "3653": {
-    "id": 3653,
-    "name": "Chaves B"
-  },
-  "8333": {
-    "id": 8333,
-    "name": "AD Os Limianos"
-  },
-  "5028": {
-    "id": 5028,
-    "name": "SC Maria da Fonte"
-  },
-  "4832": {
-    "id": 4832,
-    "name": "UD Oliveirense"
-  },
-  "4124": {
-    "id": 4124,
-    "name": "Atletico CP"
-  },
-  "4822": {
-    "id": 4822,
-    "name": "SC Covilhã"
-  },
-  "3512": {
-    "id": 3512,
-    "name": "CD Mafra"
-  },
-  "4675": {
-    "id": 4675,
-    "name": "USC Paredes"
-  },
-  "3648": {
-    "id": 3648,
-    "name": "Varzim SC"
-  },
-  "1315": {
-    "id": 1315,
-    "name": "Paços de Ferreira"
-  },
-  "4830": {
-    "id": 4830,
-    "name": "SC Vianense"
-  },
-  "4827": {
-    "id": 4827,
-    "name": "AD Fafe"
-  },
-  "4029": {
-    "id": 4029,
-    "name": "Leça FC"
-  },
-  "326": {
-    "id": 326,
-    "name": "GFS Panetolikos"
-  },
-  "358": {
-    "id": 358,
-    "name": "UTA Arad"
-  },
-  "355": {
-    "id": 355,
-    "name": "FC Universitatea Cluj"
-  },
-  "8624": {
-    "id": 8624,
-    "name": "Manchester United"
-  },
-  "9537": {
-    "id": 9537,
-    "name": "Tottenham FC"
-  },
-  "8756": {
-    "id": 8756,
-    "name": "1º de Maio de Benguela"
-  },
-  "8755": {
-    "id": 8755,
-    "name": "Desportivo da Huíla"
-  },
-  "89": {
-    "id": 89,
-    "name": "SC Freiburg"
-  },
-  "84": {
-    "id": 84,
-    "name": "VfB Stuttgart"
-  },
-  "8628": {
-    "id": 8628,
-    "name": "West Ham"
-  },
-  "9541": {
-    "id": 9541,
-    "name": "Birmingham City W.F.C."
-  },
-  "8629": {
-    "id": 8629,
-    "name": "Liverpool FC"
-  },
-  "9539": {
-    "id": 9539,
-    "name": "Crystal Palace"
-  },
-  "8757": {
-    "id": 8757,
-    "name": "CD São Salvador"
-  },
-  "6834": {
-    "id": 6834,
-    "name": "Kabuscorp SCP"
-  },
-  "8753": {
-    "id": 8753,
-    "name": "CD Lunda Sul"
-  },
-  "6729": {
-    "id": 6729,
-    "name": "Recreativo do Libolo"
-  },
-  "3334": {
-    "id": 3334,
-    "name": "Leixões SC"
-  },
-  "1285": {
-    "id": 1285,
-    "name": "Venezia"
-  },
-  "1286": {
-    "id": 1286,
-    "name": "Monza"
-  },
-  "78": {
-    "id": 78,
-    "name": "Torino"
-  },
-  "67": {
-    "id": 67,
-    "name": "Cagliari"
-  },
-  "3583": {
-    "id": 3583,
-    "name": "Valenciennes"
-  },
-  "106": {
-    "id": 106,
-    "name": "LOSC Lille"
-  },
-  "108": {
-    "id": 108,
-    "name": "Paris FC"
-  },
-  "1618": {
-    "id": 1618,
-    "name": "Sochaux"
-  },
-  "100": {
-    "id": 100,
-    "name": "Olympique Lyonnais"
-  },
-  "1620": {
-    "id": 1620,
-    "name": "Nancy"
-  },
-  "1754": {
-    "id": 1754,
-    "name": "Sable Sur Sarthe"
-  },
-  "97": {
-    "id": 97,
-    "name": "Stade Rennais"
-  },
-  "9244": {
-    "id": 9244,
-    "name": "US Castanet"
-  },
-  "98": {
-    "id": 98,
-    "name": "Olympique de Marseille"
-  },
-  "5765": {
-    "id": 5765,
-    "name": "AC Perugia Calcio"
-  },
-  "3959": {
-    "id": 3959,
-    "name": "Atalanta U23"
-  },
-  "1274": {
-    "id": 1274,
-    "name": "Catania FC"
-  },
-  "5545": {
-    "id": 5545,
-    "name": "Calcio Foggia 1920"
-  },
-  "3888": {
-    "id": 3888,
-    "name": "Union Brescia"
-  },
-  "4988": {
-    "id": 4988,
-    "name": "FC Lumezzane"
-  },
-  "4679": {
-    "id": 4679,
-    "name": "FC Pro Vercelli 1892"
-  },
-  "4807": {
-    "id": 4807,
-    "name": "UC AlbinoLeffe"
-  },
-  "4806": {
-    "id": 4806,
-    "name": "AS Giana Erminio"
-  },
-  "3747": {
-    "id": 3747,
-    "name": "Arzignano Valchiampo"
-  },
-  "4754": {
-    "id": 4754,
-    "name": "US Folgore Caratese"
-  },
-  "4735": {
-    "id": 4735,
-    "name": "CPR Ospitaletto"
-  },
-  "1324": {
-    "id": 1324,
-    "name": "SC Cambuur"
-  },
-  "181": {
-    "id": 181,
-    "name": "FC Groningen"
-  },
-  "138": {
-    "id": 138,
-    "name": "Feyenoord"
-  },
-  "178": {
-    "id": 178,
-    "name": "FC Twente"
-  },
-  "9548": {
-    "id": 9548,
-    "name": "RB Leipzig"
-  },
-  "9546": {
-    "id": 9546,
-    "name": "TSG Hoffenheim"
-  },
-  "2347": {
-    "id": 2347,
-    "name": "Iğdır FK"
-  },
-  "8141": {
-    "id": 8141,
-    "name": "Vanspor FK"
-  },
-  "1365": {
-    "id": 1365,
-    "name": "FC Vaduz"
-  },
-  "254": {
-    "id": 254,
-    "name": "FC Lugano"
-  },
-  "40": {
-    "id": 40,
-    "name": "Rayo Vallecano"
-  },
-  "1259": {
-    "id": 1259,
-    "name": "Málaga CF"
-  },
-  "1395": {
-    "id": 1395,
-    "name": "Albacete Balompié"
-  },
-  "43": {
-    "id": 43,
-    "name": "Mallorca"
-  },
-  "1289": {
-    "id": 1289,
-    "name": "Hannover 96"
-  },
-  "1288": {
-    "id": 1288,
-    "name": "1. FC Kaiserslautern"
-  },
-  "1295": {
-    "id": 1295,
-    "name": "Darmstadt 98"
-  },
-  "1292": {
-    "id": 1292,
-    "name": "SpVgg Greuther Fürth"
-  },
-  "81": {
-    "id": 81,
-    "name": "1. FC Heidenheim"
-  },
-  "1830": {
-    "id": 1830,
-    "name": "Eintracht Braunschweig"
-  },
-  "8630": {
-    "id": 8630,
-    "name": "Manchester City"
-  },
-  "9540": {
-    "id": 9540,
-    "name": "Everton"
-  },
-  "9538": {
-    "id": 9538,
-    "name": "Charlton Athletic WFC"
-  },
-  "9536": {
-    "id": 9536,
-    "name": "Arsenal"
-  },
-  "3955": {
-    "id": 3955,
-    "name": "Inter U23"
-  },
-  "6191": {
-    "id": 6191,
-    "name": "Casarano Calcio"
-  },
-  "4715": {
-    "id": 4715,
-    "name": "Dolomiti Bellunesi"
-  },
-  "7580": {
-    "id": 7580,
-    "name": "US Pergolettese 1932"
-  },
-  "9066": {
-    "id": 9066,
-    "name": "Calcio Desenzano"
-  },
-  "4739": {
-    "id": 4739,
-    "name": "AS Cittadella"
-  },
-  "68": {
-    "id": 68,
-    "name": "Fiorentina"
-  },
-  "66": {
-    "id": 66,
-    "name": "Bologna"
-  },
-  "171": {
-    "id": 171,
-    "name": "NEC Nijmegen"
-  },
-  "1319": {
-    "id": 1319,
-    "name": "ADO Den Haag"
-  },
-  "1317": {
-    "id": 1317,
-    "name": "Vizela"
-  },
-  "3517": {
-    "id": 3517,
-    "name": "Penafiel"
-  },
-  "1350": {
-    "id": 1350,
-    "name": "İstanbulspor"
   }
 }
