@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:48:26.187711+00:00",
+  "updated_at": "2026-12-22T22:40:50.555877+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-22",
   "date_to": "2026-12-29",
@@ -274,7 +274,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 49,
@@ -672,7 +672,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 15,
@@ -871,7 +871,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 26,
@@ -3585,7 +3585,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 20,
@@ -3784,7 +3784,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 4,
@@ -3917,7 +3917,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 9,
@@ -4105,7 +4105,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 3,
@@ -4227,7 +4227,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 10,
@@ -4426,7 +4426,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -4537,7 +4537,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 5,
@@ -4681,7 +4681,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -4758,7 +4758,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 8,
@@ -4935,7 +4935,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 17,
@@ -5333,7 +5333,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 19,
@@ -5529,7 +5529,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 14,
@@ -5728,7 +5728,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 30,
@@ -5927,7 +5927,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 15,
@@ -6126,7 +6126,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 11,
@@ -6325,7 +6325,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 32,
@@ -6524,7 +6524,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 20,
@@ -6723,7 +6723,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -6834,7 +6834,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 18,
@@ -7763,7 +7763,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -7863,7 +7863,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 4,
@@ -11070,7 +11070,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 10,
@@ -11863,7 +11863,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -11963,7 +11963,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 12,
@@ -12159,7 +12159,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -14028,7 +14028,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -29482,7 +29482,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 14,
@@ -33042,7 +33042,7 @@
       "referee_id": 2116,
       "venue_id": 22,
       "event_date": "2026-12-22T20:45:00+00:00",
-      "status": "notstarted",
+      "status": "2nd_half",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -33050,13 +33050,13 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "2T",
+      "current_minute": 83,
+      "period_started_at": "2026-12-22T22:01:47Z",
+      "home_score": 3,
+      "away_score": 1,
+      "home_score_ht": 0,
+      "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": true,
@@ -33241,7 +33241,7 @@
       "referee_id": null,
       "venue_id": 877,
       "event_date": "2026-12-22T19:45:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 8,
       "round_name": "",
@@ -33249,25 +33249,25 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 8",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-22T20:46:11Z",
+      "home_score": 1,
+      "away_score": 1,
+      "home_score_ht": 1,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 194,
       "weather": {
-        "code": null,
-        "description": null,
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": null,
         "temperature_c": null
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -33396,7 +33396,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -33440,7 +33440,7 @@
       "referee_id": 2186,
       "venue_id": 31,
       "event_date": "2026-12-22T18:45:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -33448,30 +33448,38 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-22T19:47:38Z",
+      "home_score": 3,
+      "away_score": 2,
+      "home_score_ht": 1,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 12.2,
         "temperature_c": 12
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "goals",
+          "title": "Braga 1 - 0 Académico Viseu — 44' Gabriel Silva",
+          "url": "https://www.youtube.com/watch?v=N0o0fdDqjeI&pp=0gcJCfQIAYcqIYzv",
+          "thumbnail": "https://i.ytimg.com/vi/N0o0fdDqjeI/hqdefault.jpg",
+          "published_at": "2026-12-22T19:51:54+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 1,
@@ -33496,7 +33504,7 @@
           }
         ]
       },
-      "has_xg": false,
+      "has_xg": true,
       "previous_leg_event_id": null
     },
     {
@@ -33692,7 +33700,7 @@
       "referee_id": 2433,
       "venue_id": 1783,
       "event_date": "2026-12-22T18:00:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 15,
       "round_name": "",
@@ -33700,25 +33708,25 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 15",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-22T20:04:32Z",
+      "home_score": 1,
+      "away_score": 2,
+      "home_score_ht": 0,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 262,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 1,
+        "description": "clear",
         "wind_speed": 20.2,
         "temperature_c": 13
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
@@ -33888,7 +33896,7 @@
       "referee_id": 3072,
       "venue_id": 132,
       "event_date": "2026-12-22T17:30:00+00:00",
-      "status": "1st_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 5,
       "round_name": "Round 5",
@@ -33896,13 +33904,13 @@
       "stage": "round-5",
       "stage_name": "Round 5",
       "round_label": "Round 5",
-      "period": "1T",
-      "current_minute": 17,
-      "period_started_at": "2026-12-22T17:31:00Z",
-      "home_score": 1,
-      "away_score": 0,
-      "home_score_ht": 1,
-      "away_score_ht": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-22T18:35:00Z",
+      "home_score": 6,
+      "away_score": 1,
+      "home_score_ht": 3,
+      "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
@@ -33914,12 +33922,62 @@
         "wind_speed": 9.6,
         "temperature_c": 14
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 6 - 1 24 Erzincanspor — 68' Romelu Lukaku",
+          "url": "https://www.youtube.com/watch?v=KTWTcOG4CKM",
+          "thumbnail": "https://i.ytimg.com/vi/KTWTcOG4CKM/hqdefault.jpg",
+          "published_at": "2026-12-22T19:13:44+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 5 - 1 24 Erzincanspor — 57' İrfan Can Kahveci",
+          "url": "https://www.youtube.com/watch?v=Y2NBTLb2kzw",
+          "thumbnail": "https://i.ytimg.com/vi/Y2NBTLb2kzw/hqdefault.jpg",
+          "published_at": "2026-12-22T19:04:56+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 4 - 1 24 Erzincanspor — 48' Dorgeles Nene",
+          "url": "https://www.youtube.com/watch?v=sI7wp9oHdvA",
+          "thumbnail": "https://i.ytimg.com/vi/sI7wp9oHdvA/hqdefault.jpg",
+          "published_at": "2026-12-22T18:49:39+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 3 - 1 24 Erzincanspor — 40' Kerem Aktürkoğlu",
+          "url": "https://www.youtube.com/watch?v=v8W5txOGV00",
+          "thumbnail": "https://i.ytimg.com/vi/v8W5txOGV00/hqdefault.jpg",
+          "published_at": "2026-12-22T18:24:50+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 1 - 1 24 Erzincanspor — 25' Atabey Çiçek",
+          "url": "https://www.youtube.com/watch?v=6ty3YRX8VRU",
+          "thumbnail": "https://i.ytimg.com/vi/6ty3YRX8VRU/hqdefault.jpg",
+          "published_at": "2026-12-22T18:17:01+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 2 - 1 24 Erzincanspor — 31' Dorgeles Nene",
+          "url": "https://www.youtube.com/watch?v=0IQ6K1LN__s",
+          "thumbnail": "https://i.ytimg.com/vi/0IQ6K1LN__s/hqdefault.jpg",
+          "published_at": "2026-12-22T18:16:53+00:00"
+        },
+        {
+          "kind": "goals",
+          "title": "Fenerbahçe 1 - 0 24 Erzincanspor — 6' Dorgeles Nene",
+          "url": "https://www.youtube.com/watch?v=3Sj2m4Dj3W8",
+          "thumbnail": "https://i.ytimg.com/vi/3Sj2m4Dj3W8/hqdefault.jpg",
+          "published_at": "2026-12-22T17:57:35+00:00"
+        }
+      ],
       "head_to_head": null,
       "has_xg": false,
       "previous_leg_event_id": null
@@ -34312,7 +34370,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 15,
@@ -34501,14 +34559,14 @@
       "weather": {
         "code": 2,
         "description": "cloudy",
-        "wind_speed": null,
-        "temperature_c": null
+        "wind_speed": 14.0,
+        "temperature_c": 16
       },
       "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "goals",
@@ -34607,7 +34665,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 17,
@@ -34925,7 +34983,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "goals",
