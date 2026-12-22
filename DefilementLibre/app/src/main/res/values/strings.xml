@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Défilement Libre</string>
+    <string name="service_desc">Fait défiler l\'application choisie toutes les 4 secondes et affiche un panneau Pause / Stop.</string>
+</resources>

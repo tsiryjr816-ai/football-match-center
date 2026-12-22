@@ -1,0 +1,15 @@
+DÉFILEMENT LIBRE
+
+Obtenir l'APK (au choix)
+A) Android Studio : Open > ce dossier, puis Build > Build APK(s).
+B) GitHub : déposez le contenu du dossier dans un dépôt (avec .github),
+   ouvrez Actions > APK, puis téléchargez "DefilementLibre-apk".
+
+Utilisation
+1. Installez l'APK.
+2. ACTIVER ACCESSIBILITÉ > Défilement Libre > Activer.
+   Si Android 13+ bloque : Paramètres > Applications > Défilement Libre >
+   menu à trois points > Autoriser les paramètres restreints.
+3. Choisissez l'application, puis START.
+4. Glissez le texte du panneau pour le déplacer. PAUSE pour regarder plus
+   longtemps, STOP pour arrêter. Le like reste manuel.
