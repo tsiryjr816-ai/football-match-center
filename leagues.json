@@ -5,7 +5,7 @@
   "results": [
     {
       "id": 30,
-      "name": "Africa Cup of Nations 2025",
+      "name": "Africa Cup of Nations 2023",
       "country": "Africa",
       "is_women": false,
       "is_active": true,
@@ -232,7 +232,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 253,
+            "matches": 254,
             "rounds": 30,
             "start_date": "2026-08-21",
             "end_date": "2027-05-15"
@@ -372,7 +372,7 @@
     },
     {
       "id": 68,
-      "name": "AFC Asian Cup 2027",
+      "name": "AFC Asian Cup 2023",
       "country": "Asia",
       "is_women": false,
       "is_active": true,
@@ -757,7 +757,7 @@
           {
             "stage": "league-phase",
             "stage_name": "League phase",
-            "matches": 247,
+            "matches": 248,
             "rounds": 30,
             "start_date": "2026-01-30",
             "end_date": "2026-12-06"
@@ -1651,7 +1651,7 @@
           {
             "stage": "preliminary",
             "stage_name": "Preliminary",
-            "matches": 65,
+            "matches": 66,
             "rounds": 1,
             "start_date": "2026-07-22",
             "end_date": "2026-09-02"
@@ -1863,7 +1863,7 @@
           {
             "stage": "round-8",
             "stage_name": "Round 8",
-            "matches": 46,
+            "matches": 47,
             "rounds": 1,
             "start_date": "2026-11-27",
             "end_date": "2026-11-29"
@@ -1871,7 +1871,7 @@
           {
             "stage": "round-of-64",
             "stage_name": "Round of 64",
-            "matches": 32,
+            "matches": 33,
             "rounds": 1,
             "start_date": "2026-12-18",
             "end_date": "2026-12-20"
