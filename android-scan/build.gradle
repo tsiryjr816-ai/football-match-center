@@ -1,0 +1,12 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+    namespace 'com.example.scanphone'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.example.scanphone'
+        minSdk 23
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+}
