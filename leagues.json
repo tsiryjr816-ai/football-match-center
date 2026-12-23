@@ -5,7 +5,7 @@
   "results": [
     {
       "id": 30,
-      "name": "Africa Cup of Nations 2023",
+      "name": "Africa Cup of Nations 2025",
       "country": "Africa",
       "is_women": false,
       "is_active": true,
@@ -232,7 +232,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 254,
+            "matches": 253,
             "rounds": 30,
             "start_date": "2026-08-21",
             "end_date": "2027-05-15"
@@ -372,7 +372,7 @@
     },
     {
       "id": 68,
-      "name": "AFC Asian Cup 2023",
+      "name": "AFC Asian Cup 2027",
       "country": "Asia",
       "is_women": false,
       "is_active": true,
@@ -616,22 +616,13 @@
       "is_women": false,
       "is_active": true,
       "current_season": {
-        "id": 28,
-        "name": "Brasileiro Serie A 2026",
-        "year": 2026,
-        "start_date": "2026-01-01",
-        "end_date": "2026-12-31",
+        "id": 2463,
+        "name": "Brasileiro Serie A 2027",
+        "year": 2027,
+        "start_date": "2027-01-01",
+        "end_date": "2027-12-31",
         "is_current": true,
-        "stages": [
-          {
-            "stage": "regular-season",
-            "stage_name": "Regular season",
-            "matches": 389,
-            "rounds": 38,
-            "start_date": "2026-01-28",
-            "end_date": "2026-12-03"
-          }
-        ]
+        "stages": []
       }
     },
     {
@@ -766,7 +757,7 @@
           {
             "stage": "league-phase",
             "stage_name": "League phase",
-            "matches": 248,
+            "matches": 247,
             "rounds": 30,
             "start_date": "2026-01-30",
             "end_date": "2026-12-06"
@@ -1069,10 +1060,10 @@
           {
             "stage": "semifinals",
             "stage_name": "Semifinals",
-            "matches": 4,
+            "matches": 5,
             "rounds": 1,
             "start_date": "2027-01-12",
-            "end_date": "2027-02-02"
+            "end_date": "2027-02-04"
           }
         ]
       }
@@ -1660,7 +1651,7 @@
           {
             "stage": "preliminary",
             "stage_name": "Preliminary",
-            "matches": 66,
+            "matches": 65,
             "rounds": 1,
             "start_date": "2026-07-22",
             "end_date": "2026-09-02"
@@ -1872,7 +1863,7 @@
           {
             "stage": "round-8",
             "stage_name": "Round 8",
-            "matches": 47,
+            "matches": 46,
             "rounds": 1,
             "start_date": "2026-11-27",
             "end_date": "2026-11-29"
@@ -1880,7 +1871,7 @@
           {
             "stage": "round-of-64",
             "stage_name": "Round of 64",
-            "matches": 33,
+            "matches": 32,
             "rounds": 1,
             "start_date": "2026-12-18",
             "end_date": "2026-12-20"
