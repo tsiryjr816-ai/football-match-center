@@ -1,0 +1,24 @@
+name: APK Bouton Retour
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['android-back/**', '.github/workflows/back-apk.yml']
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '17' }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: '8.9' }
+      - run: gradle -p android-back assembleDebug
+      - name: Publier l'APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp android-back/app/build/outputs/apk/debug/app-debug.apk BoutonRetour.apk
+          gh release create "boutonretour-${{ github.run_number }}" BoutonRetour.apk --title "Bouton Retour ${{ github.run_number }}" --notes "APK de test"

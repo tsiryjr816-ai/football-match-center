@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="description">Affiche un bouton Retour flottant sur l\'application choisie. Ce service regarde seulement quelle application est ouverte et envoie la commande Retour.</string>
+</resources>
