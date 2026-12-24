@@ -977,22 +977,13 @@
       "is_women": false,
       "is_active": true,
       "current_season": {
-        "id": 2317,
-        "name": "LigaPro Primera A 2026",
-        "year": 2026,
-        "start_date": "2026-01-01",
-        "end_date": "2026-12-31",
+        "id": 2464,
+        "name": "LigaPro Primera A 2027",
+        "year": 2027,
+        "start_date": "2027-01-01",
+        "end_date": "2027-12-31",
         "is_current": true,
-        "stages": [
-          {
-            "stage": "regular-season",
-            "stage_name": "Regular season",
-            "matches": 322,
-            "rounds": 30,
-            "start_date": "2026-02-21",
-            "end_date": "2026-12-13"
-          }
-        ]
+        "stages": []
       }
     },
     {

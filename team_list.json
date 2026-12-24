@@ -1,4 +1,44 @@
 {
+  "271": {
+    "id": 271,
+    "name": "Al-Ittihad"
+  },
+  "266": {
+    "id": 266,
+    "name": "Al-Taawoun"
+  },
+  "261": {
+    "id": 261,
+    "name": "Al-Kholood"
+  },
+  "257": {
+    "id": 257,
+    "name": "Al-Hazem"
+  },
+  "260": {
+    "id": 260,
+    "name": "Al-Ettifaq"
+  },
+  "269": {
+    "id": 269,
+    "name": "Al-Fayha"
+  },
+  "4126": {
+    "id": 4126,
+    "name": "Felgueiras"
+  },
+  "34": {
+    "id": 34,
+    "name": "CF Estrela Amadora"
+  },
+  "7813": {
+    "id": 7813,
+    "name": "Central Coast Mariners"
+  },
+  "2341": {
+    "id": 2341,
+    "name": "Melbourne City"
+  },
   "2910": {
     "id": 2910,
     "name": "Lusitânia Lourosa"
@@ -807,6 +847,14 @@
     "id": 1313,
     "name": "Portimonense SAD"
   },
+  "10300": {
+    "id": 10300,
+    "name": "Sport Recife U20"
+  },
+  "892": {
+    "id": 892,
+    "name": "Maguary"
+  },
   "1271": {
     "id": 1271,
     "name": "Sampdoria"
@@ -830,10 +878,6 @@
   "2060": {
     "id": 2060,
     "name": "Hassania d'Agadir"
-  },
-  "4126": {
-    "id": 4126,
-    "name": "Felgueiras"
   },
   "4028": {
     "id": 4028,
@@ -862,10 +906,6 @@
   "28": {
     "id": 28,
     "name": "Santa Clara"
-  },
-  "34": {
-    "id": 34,
-    "name": "CF Estrela Amadora"
   },
   "146": {
     "id": 146,
@@ -958,14 +998,6 @@
   "7810": {
     "id": 7810,
     "name": "Adelaide United"
-  },
-  "7813": {
-    "id": 7813,
-    "name": "Central Coast Mariners"
-  },
-  "2341": {
-    "id": 2341,
-    "name": "Melbourne City"
   },
   "2388": {
     "id": 2388,
@@ -1094,125 +1126,5 @@
   "307": {
     "id": 307,
     "name": "Club América"
-  },
-  "908": {
-    "id": 908,
-    "name": "Serra Branca EC"
-  },
-  "892": {
-    "id": 892,
-    "name": "Maguary"
-  },
-  "849": {
-    "id": 849,
-    "name": "Botafogo-PB"
-  },
-  "10295": {
-    "id": 10295,
-    "name": "Quinho FC"
-  },
-  "118": {
-    "id": 118,
-    "name": "Olympiacos FC"
-  },
-  "329": {
-    "id": 329,
-    "name": "AEK Athens"
-  },
-  "125": {
-    "id": 125,
-    "name": "Galatasaray"
-  },
-  "9182": {
-    "id": 9182,
-    "name": "Muş Spor Kulübü"
-  },
-  "188": {
-    "id": 188,
-    "name": "Alanyaspor"
-  },
-  "9341": {
-    "id": 9341,
-    "name": "1461 Trabzon"
-  },
-  "619": {
-    "id": 619,
-    "name": "Wiliete SC"
-  },
-  "597": {
-    "id": 597,
-    "name": "Atlético Petróleos de Luanda"
-  },
-  "193": {
-    "id": 193,
-    "name": "Fatih Karagümrük"
-  },
-  "189": {
-    "id": 189,
-    "name": "Çaykur Rizespor"
-  },
-  "1346": {
-    "id": 1346,
-    "name": "Erzurumspor FK"
-  },
-  "186": {
-    "id": 186,
-    "name": "Antalyaspor"
-  },
-  "3271": {
-    "id": 3271,
-    "name": "Sivasspor"
-  },
-  "184": {
-    "id": 184,
-    "name": "Samsunspor"
-  },
-  "1972": {
-    "id": 1972,
-    "name": "Yokohama FC"
-  },
-  "1928": {
-    "id": 1928,
-    "name": "Yokohama F. Marinos"
-  },
-  "1943": {
-    "id": 1943,
-    "name": "Shimizu S-Pulse"
-  },
-  "1937": {
-    "id": 1937,
-    "name": "Kashima Antlers"
-  },
-  "8128": {
-    "id": 8128,
-    "name": "Bandırmaspor"
-  },
-  "185": {
-    "id": 185,
-    "name": "Gençlerbirliği"
-  },
-  "1933": {
-    "id": 1933,
-    "name": "Sanfrecce Hiroshima"
-  },
-  "1939": {
-    "id": 1939,
-    "name": "Gamba Osaka"
-  },
-  "1929": {
-    "id": 1929,
-    "name": "Machida Zelvia"
-  },
-  "1945": {
-    "id": 1945,
-    "name": "Kashiwa Reysol"
-  },
-  "9583": {
-    "id": 9583,
-    "name": "Club América"
-  },
-  "9573": {
-    "id": 9573,
-    "name": "Monterrey"
   }
 }
