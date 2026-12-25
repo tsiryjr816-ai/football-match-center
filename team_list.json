@@ -519,14 +519,6 @@
     "id": 5649,
     "name": "Sporting Lagos FC"
   },
-  "8255": {
-    "id": 8255,
-    "name": "Inter Lagos FC"
-  },
-  "581": {
-    "id": 581,
-    "name": "Niger Tornadoes"
-  },
   "574": {
     "id": 574,
     "name": "Warri Wolves FC"
@@ -574,22 +566,6 @@
   "571": {
     "id": 571,
     "name": "Enugu Rangers International"
-  },
-  "568": {
-    "id": 568,
-    "name": "Enyimba"
-  },
-  "575": {
-    "id": 575,
-    "name": "Kwara United"
-  },
-  "566": {
-    "id": 566,
-    "name": "Kano Pillars"
-  },
-  "564": {
-    "id": 564,
-    "name": "Rivers United"
   },
   "4408": {
     "id": 4408,
@@ -798,6 +774,30 @@
   "31": {
     "id": 31,
     "name": "Sporting Braga"
+  },
+  "8255": {
+    "id": 8255,
+    "name": "Inter Lagos FC"
+  },
+  "581": {
+    "id": 581,
+    "name": "Niger Tornadoes"
+  },
+  "568": {
+    "id": 568,
+    "name": "Enyimba"
+  },
+  "575": {
+    "id": 575,
+    "name": "Kwara United"
+  },
+  "566": {
+    "id": 566,
+    "name": "Kano Pillars"
+  },
+  "564": {
+    "id": 564,
+    "name": "Rivers United"
   },
   "5399": {
     "id": 5399,
@@ -1030,6 +1030,22 @@
   "2213": {
     "id": 2213,
     "name": "Torreense"
+  },
+  "1937": {
+    "id": 1937,
+    "name": "Kashima Antlers"
+  },
+  "1972": {
+    "id": 1972,
+    "name": "Yokohama FC"
+  },
+  "1945": {
+    "id": 1945,
+    "name": "Kashiwa Reysol"
+  },
+  "1939": {
+    "id": 1939,
+    "name": "Gamba Osaka"
   },
   "2070": {
     "id": 2070,

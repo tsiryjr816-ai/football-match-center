@@ -1829,10 +1829,10 @@
           {
             "stage": "round-of-32",
             "stage_name": "Round of 32",
-            "matches": 16,
+            "matches": 17,
             "rounds": 1,
-            "start_date": "2027-01-09",
-            "end_date": "2027-01-09"
+            "start_date": "2027-01-08",
+            "end_date": "2027-01-10"
           },
           {
             "stage": "quarterfinals",
