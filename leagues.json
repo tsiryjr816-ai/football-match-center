@@ -805,54 +805,13 @@
       "is_women": false,
       "is_active": true,
       "current_season": {
-        "id": 1570,
-        "name": "Liga DIMAYOR 2026",
-        "year": 2026,
-        "start_date": "2026-01-01",
-        "end_date": "2026-12-31",
+        "id": 2468,
+        "name": "Liga DIMAYOR 2027",
+        "year": 2027,
+        "start_date": "2027-01-01",
+        "end_date": "2027-12-31",
         "is_current": true,
-        "stages": [
-          {
-            "stage": "league-phase",
-            "stage_name": "League phase",
-            "matches": 424,
-            "rounds": 19,
-            "start_date": "2026-01-16",
-            "end_date": "2026-11-14"
-          },
-          {
-            "stage": "group-stage",
-            "stage_name": "Group stage",
-            "matches": 53,
-            "rounds": 13,
-            "start_date": "2026-01-18",
-            "end_date": "2026-12-10"
-          },
-          {
-            "stage": "quarterfinals",
-            "stage_name": "Quarterfinals",
-            "matches": 8,
-            "rounds": 1,
-            "start_date": "2026-05-09",
-            "end_date": "2026-05-14"
-          },
-          {
-            "stage": "semifinals",
-            "stage_name": "Semifinals",
-            "matches": 4,
-            "rounds": 1,
-            "start_date": "2026-05-16",
-            "end_date": "2026-05-24"
-          },
-          {
-            "stage": "final",
-            "stage_name": "Final",
-            "matches": 4,
-            "rounds": 1,
-            "start_date": "2026-06-03",
-            "end_date": "2026-12-17"
-          }
-        ]
+        "stages": []
       }
     },
     {
