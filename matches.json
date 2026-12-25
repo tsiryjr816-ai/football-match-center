@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:33:12.858908+00:00",
+  "updated_at": "2026-12-25T20:52:08.481868+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-25",
   "date_to": "2027-01-01",
@@ -473,7 +473,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 30,
@@ -2449,7 +2449,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -2549,7 +2549,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 9,
@@ -2737,7 +2737,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 24,
@@ -2936,7 +2936,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 7,
@@ -3102,7 +3102,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 5,
@@ -3246,7 +3246,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -3323,7 +3323,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 22,
@@ -3522,7 +3522,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 3,
@@ -3644,7 +3644,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 13,
@@ -3843,7 +3843,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 3,
@@ -3965,7 +3965,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 36,
@@ -4164,7 +4164,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 20,
@@ -4363,7 +4363,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 7,
@@ -4529,7 +4529,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 12,
@@ -4728,7 +4728,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 1,
@@ -4828,7 +4828,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 28,
@@ -5027,7 +5027,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 34,
@@ -5226,7 +5226,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 6,
@@ -5381,7 +5381,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 17,
@@ -5580,7 +5580,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -5887,7 +5887,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": true,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 8,
@@ -25917,7 +25917,7 @@
           "terrorist_fb"
         ]
       },
-      "referee_id": null,
+      "referee_id": 2170,
       "venue_id": 28,
       "event_date": "2026-12-27T15:30:00+00:00",
       "status": "notstarted",
@@ -42178,7 +42178,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-25T16:00:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 12,
       "round_name": "",
@@ -42186,13 +42186,13 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 12",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-25T17:07:44Z",
+      "home_score": 0,
+      "away_score": 0,
+      "home_score_ht": 0,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
@@ -42209,7 +42209,15 @@
       "live_websocket": false,
       "websocket_plus": false,
       "realtime_odds": false,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "KACM 0 - 0 FUS Rabat — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=Rhj30f4f16w",
+          "thumbnail": "https://i.ytimg.com/vi/Rhj30f4f16w/maxresdefault.jpg",
+          "published_at": "2026-12-25T18:38:37+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 2,
         "home_wins": 1,
