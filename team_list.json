@@ -1119,14 +1119,6 @@
     "id": 570,
     "name": "Bendel Insurance FC"
   },
-  "582": {
-    "id": 582,
-    "name": "Nasarawa United"
-  },
-  "565": {
-    "id": 565,
-    "name": "Abia Warriors"
-  },
   "580": {
     "id": 580,
     "name": "Plateau United"
@@ -1210,6 +1202,14 @@
   "581": {
     "id": 581,
     "name": "Niger Tornadoes"
+  },
+  "582": {
+    "id": 582,
+    "name": "Nasarawa United"
+  },
+  "565": {
+    "id": 565,
+    "name": "Abia Warriors"
   },
   "568": {
     "id": 568,
