@@ -1095,14 +1095,6 @@
     "id": 2067,
     "name": "Raja Club Athletic"
   },
-  "8256": {
-    "id": 8256,
-    "name": "Ranchers Bees"
-  },
-  "5649": {
-    "id": 5649,
-    "name": "Sporting Lagos FC"
-  },
   "574": {
     "id": 574,
     "name": "Warri Wolves FC"
@@ -1134,14 +1126,6 @@
   "565": {
     "id": 565,
     "name": "Abia Warriors"
-  },
-  "5648": {
-    "id": 5648,
-    "name": "Doma United FC"
-  },
-  "577": {
-    "id": 577,
-    "name": "Shooting Stars"
   },
   "580": {
     "id": 580,
@@ -1211,6 +1195,14 @@
     "id": 31,
     "name": "Sporting Braga"
   },
+  "8256": {
+    "id": 8256,
+    "name": "Ranchers Bees"
+  },
+  "5649": {
+    "id": 5649,
+    "name": "Sporting Lagos FC"
+  },
   "8255": {
     "id": 8255,
     "name": "Inter Lagos FC"
@@ -1234,6 +1226,14 @@
   "564": {
     "id": 564,
     "name": "Rivers United"
+  },
+  "5648": {
+    "id": 5648,
+    "name": "Doma United FC"
+  },
+  "577": {
+    "id": 577,
+    "name": "Shooting Stars"
   },
   "1316": {
     "id": 1316,
