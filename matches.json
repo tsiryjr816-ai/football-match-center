@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:55:07.440051+00:00",
+  "updated_at": "2026-12-27T23:25:16.270456+00:00",
   "source": "BSD Football API",
   "date_from": "2026-12-27",
   "date_to": "2027-01-03",
@@ -43551,7 +43551,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": null,
       "has_xg": false,
@@ -44028,7 +44028,7 @@
       "attendance": null,
       "live_websocket": false,
       "websocket_plus": false,
-      "realtime_odds": false,
+      "realtime_odds": true,
       "highlights": [],
       "head_to_head": {
         "total_matches": 18,
@@ -46340,7 +46340,7 @@
       "referee_id": 3377,
       "venue_id": 779,
       "event_date": "2026-12-27T20:30:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -46348,30 +46348,38 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
-      "home_score": null,
-      "away_score": null,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-27T22:24:24Z",
+      "home_score": 1,
+      "away_score": 1,
+      "home_score_ht": 0,
+      "away_score_ht": 1,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 56,
       "weather": {
-        "code": 2,
-        "description": "cloudy",
+        "code": 1,
+        "description": "clear",
         "wind_speed": 24.8,
         "temperature_c": 13
       },
-      "pitch_condition": null,
+      "pitch_condition": 2,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Farense 1 - 1 Portimonense — Full Highlights",
+          "url": "https://youtu.be/_CfUYsbJgWw",
+          "thumbnail": "https://i.ytimg.com/vi/_CfUYsbJgWw/hqdefault.jpg",
+          "published_at": "2026-12-27T23:15:58+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 12,
         "home_wins": 2,
@@ -46539,7 +46547,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-27T20:00:00+00:00",
-      "status": "notstarted",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 12,
       "round_name": "",
@@ -46547,30 +46555,38 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 12",
-      "period": "",
-      "current_minute": null,
-      "period_started_at": null,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-27T21:08:38Z",
       "home_score": 0,
       "away_score": 0,
-      "home_score_ht": null,
-      "away_score_ht": null,
+      "home_score_ht": 0,
+      "away_score_ht": 0,
       "penalty_shootout": null,
       "extra_time_score": null,
       "is_local_derby": false,
       "is_neutral_ground": false,
       "travel_distance_km": 600,
       "weather": {
-        "code": null,
-        "description": null,
+        "code": 1,
+        "description": "clear",
         "wind_speed": null,
         "temperature_c": null
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "DHJ 0 - 0 RS Berkane — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=8QNHP8IGZm4",
+          "thumbnail": "https://i.ytimg.com/vi/8QNHP8IGZm4/maxresdefault.jpg",
+          "published_at": "2026-12-27T23:04:02+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 10,
         "home_wins": 1,
@@ -46738,7 +46754,7 @@
       "referee_id": 1907,
       "venue_id": 14,
       "event_date": "2026-12-27T19:00:00+00:00",
-      "status": "halftime",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 17,
       "round_name": "",
@@ -46746,11 +46762,11 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 17",
-      "period": "HT",
-      "current_minute": 45,
-      "period_started_at": "2026-12-27T19:00:20Z",
-      "home_score": 0,
-      "away_score": 0,
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-27T20:02:23Z",
+      "home_score": 1,
+      "away_score": 1,
       "home_score_ht": 0,
       "away_score_ht": 0,
       "penalty_shootout": null,
@@ -46759,17 +46775,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": 18,
       "weather": {
-        "code": 51,
-        "description": null,
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 19.0,
         "temperature_c": 9
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Crystal Palace 1 - 1 Arsenal — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=5Hln0tXOL_0",
+          "thumbnail": "https://i.ytimg.com/vi/5Hln0tXOL_0/maxresdefault.jpg",
+          "published_at": "2026-12-27T21:01:09+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 36,
         "home_wins": 4,
@@ -46998,7 +47022,7 @@
       "referee_id": 2137,
       "venue_id": 59,
       "event_date": "2026-12-27T18:30:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 19,
       "round_name": "",
@@ -47006,11 +47030,11 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 19",
-      "period": "2T",
-      "current_minute": 63,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-27T19:36:01Z",
       "home_score": 2,
-      "away_score": 2,
+      "away_score": 3,
       "home_score_ht": 1,
       "away_score_ht": 0,
       "penalty_shootout": null,
@@ -47019,17 +47043,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": 195,
       "weather": {
-        "code": 0,
-        "description": "unknown",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 12.6,
         "temperature_c": 5
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Sampdoria 2 - 3 Verona — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=xMWLOVyWnUY",
+          "thumbnail": "https://i.ytimg.com/vi/xMWLOVyWnUY/maxresdefault.jpg",
+          "published_at": "2026-12-27T22:30:44+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 55,
         "home_wins": 25,
@@ -47194,7 +47226,7 @@
       "referee_id": 2275,
       "venue_id": 228,
       "event_date": "2026-12-27T18:15:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -47202,11 +47234,11 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "2T",
-      "current_minute": 81,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-27T19:17:53Z",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "home_score_ht": 0,
       "away_score_ht": 0,
       "penalty_shootout": null,
@@ -47215,12 +47247,12 @@
       "is_neutral_ground": false,
       "travel_distance_km": 76,
       "weather": {
-        "code": 3,
-        "description": "rain",
+        "code": 2,
+        "description": "cloudy",
         "wind_speed": 14.9,
         "temperature_c": 2
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
@@ -47393,7 +47425,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-27T18:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 12,
       "round_name": "",
@@ -47401,9 +47433,9 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 12",
-      "period": "2T",
-      "current_minute": 93,
-      "period_started_at": "2026-12-27T19:05:57Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-27T19:06:59Z",
       "home_score": 1,
       "away_score": 1,
       "home_score_ht": 0,
@@ -47414,17 +47446,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": null,
-        "description": null,
+        "code": 1,
+        "description": "clear",
         "wind_speed": null,
         "temperature_c": null
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "WS Temara 1 - 1 Ittihad Tanger — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=CBpqMoFFb0E",
+          "thumbnail": "https://i.ytimg.com/vi/CBpqMoFFb0E/maxresdefault.jpg",
+          "published_at": "2026-12-27T22:20:36+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 1,
         "home_wins": 0,
@@ -47493,7 +47533,7 @@
       "referee_id": null,
       "venue_id": null,
       "event_date": "2026-12-27T18:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 12,
       "round_name": "",
@@ -47501,8 +47541,8 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 12",
-      "period": "2T",
-      "current_minute": 85,
+      "period": "FT",
+      "current_minute": 90,
       "period_started_at": "2026-12-27T19:13:57Z",
       "home_score": 2,
       "away_score": 2,
@@ -47524,7 +47564,15 @@
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "WAC 2 - 2 HUSA — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=AKRyJa5Nz-A",
+          "thumbnail": "https://i.ytimg.com/vi/AKRyJa5Nz-A/maxresdefault.jpg",
+          "published_at": "2026-12-27T21:46:17+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 12,
         "home_wins": 8,
@@ -47689,7 +47737,7 @@
       "referee_id": 2822,
       "venue_id": 1778,
       "event_date": "2026-12-27T18:00:00+00:00",
-      "status": "2nd_half",
+      "status": "finished",
       "replaced_by": null,
       "round_number": 16,
       "round_name": "",
@@ -47697,9 +47745,9 @@
       "stage": "regular-season",
       "stage_name": "Regular season",
       "round_label": "Regular season · Matchday 16",
-      "period": "2T",
-      "current_minute": 93,
-      "period_started_at": "2026-12-27T19:05:43Z",
+      "period": "FT",
+      "current_minute": 90,
+      "period_started_at": "2026-12-27T19:54:57Z",
       "home_score": 2,
       "away_score": 1,
       "home_score_ht": 1,
@@ -47710,17 +47758,25 @@
       "is_neutral_ground": false,
       "travel_distance_km": null,
       "weather": {
-        "code": 2,
-        "description": "cloudy",
+        "code": 1,
+        "description": "clear",
         "wind_speed": 8.9,
         "temperature_c": 5
       },
-      "pitch_condition": null,
+      "pitch_condition": 1,
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Felgueiras 2 - 1 Académica — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=4E4zk3tgNXA",
+          "thumbnail": "https://i.ytimg.com/vi/4E4zk3tgNXA/hqdefault.jpg",
+          "published_at": "2026-12-27T21:48:26+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 2,
         "home_wins": 0,
@@ -48237,7 +48293,15 @@
       "live_websocket": true,
       "websocket_plus": true,
       "realtime_odds": true,
-      "highlights": [],
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Cesena 2 - 0 Pisa — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=yA3nvXkd-OM",
+          "thumbnail": "https://i.ytimg.com/vi/yA3nvXkd-OM/maxresdefault.jpg",
+          "published_at": "2026-12-27T20:15:24+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 14,
         "home_wins": 4,
@@ -48738,8 +48802,16 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
-      "highlights": [],
+      "realtime_odds": false,
+      "highlights": [
+        {
+          "kind": "full",
+          "title": "Entella 1 - 0 Benevento — Full Highlights",
+          "url": "https://www.youtube.com/watch?v=q4ZjoO5_ZiM",
+          "thumbnail": "https://i.ytimg.com/vi/q4ZjoO5_ZiM/hqdefault.jpg",
+          "published_at": "2026-12-27T20:17:20+00:00"
+        }
+      ],
       "head_to_head": {
         "total_matches": 5,
         "home_wins": 1,
@@ -48882,7 +48954,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49023,7 +49095,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49230,7 +49302,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49437,7 +49509,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49567,7 +49639,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49652,7 +49724,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 2,
@@ -49763,7 +49835,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
@@ -49957,7 +50029,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 16,
@@ -50156,7 +50228,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 26,
@@ -50355,7 +50427,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 16,
@@ -50554,7 +50626,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": false,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 18,
@@ -50753,7 +50825,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 66,
@@ -50952,7 +51024,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [],
       "head_to_head": {
         "total_matches": 55,
@@ -51151,7 +51223,7 @@
       "attendance": null,
       "live_websocket": true,
       "websocket_plus": true,
-      "realtime_odds": true,
+      "realtime_odds": false,
       "highlights": [
         {
           "kind": "full",
