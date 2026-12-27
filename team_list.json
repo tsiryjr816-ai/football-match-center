@@ -1487,38 +1487,6 @@
     "id": 2067,
     "name": "Raja Club Athletic"
   },
-  "574": {
-    "id": 574,
-    "name": "Warri Wolves FC"
-  },
-  "567": {
-    "id": 567,
-    "name": "Barau FC"
-  },
-  "572": {
-    "id": 572,
-    "name": "Kun Khalifat FC"
-  },
-  "576": {
-    "id": 576,
-    "name": "Ikorodu City"
-  },
-  "573": {
-    "id": 573,
-    "name": "Katsina United"
-  },
-  "570": {
-    "id": 570,
-    "name": "Bendel Insurance FC"
-  },
-  "580": {
-    "id": 580,
-    "name": "Plateau United"
-  },
-  "571": {
-    "id": 571,
-    "name": "Enugu Rangers International"
-  },
   "37": {
     "id": 37,
     "name": "Benfica"
@@ -1571,6 +1539,30 @@
     "id": 581,
     "name": "Niger Tornadoes"
   },
+  "574": {
+    "id": 574,
+    "name": "Warri Wolves FC"
+  },
+  "567": {
+    "id": 567,
+    "name": "Barau FC"
+  },
+  "572": {
+    "id": 572,
+    "name": "Kun Khalifat FC"
+  },
+  "576": {
+    "id": 576,
+    "name": "Ikorodu City"
+  },
+  "573": {
+    "id": 573,
+    "name": "Katsina United"
+  },
+  "570": {
+    "id": 570,
+    "name": "Bendel Insurance FC"
+  },
   "582": {
     "id": 582,
     "name": "Nasarawa United"
@@ -1578,6 +1570,14 @@
   "565": {
     "id": 565,
     "name": "Abia Warriors"
+  },
+  "580": {
+    "id": 580,
+    "name": "Plateau United"
+  },
+  "571": {
+    "id": 571,
+    "name": "Enugu Rangers International"
   },
   "568": {
     "id": 568,
