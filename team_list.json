@@ -127,6 +127,14 @@
     "id": 38,
     "name": "Rio Ave"
   },
+  "2066": {
+    "id": 2066,
+    "name": "Fath Union Sport"
+  },
+  "586": {
+    "id": 586,
+    "name": "AS FAR Rabat"
+  },
   "49": {
     "id": 49,
     "name": "Celta Vigo"
@@ -158,6 +166,14 @@
   "73": {
     "id": 73,
     "name": "Juventus"
+  },
+  "2067": {
+    "id": 2067,
+    "name": "Raja Club Athletic"
+  },
+  "2065": {
+    "id": 2065,
+    "name": "Kawkab Athletic Club Marrakech"
   },
   "24": {
     "id": 24,
@@ -326,6 +342,22 @@
   "1395": {
     "id": 1395,
     "name": "Albacete Balompié"
+  },
+  "594": {
+    "id": 594,
+    "name": "RS Berkane"
+  },
+  "2064": {
+    "id": 2064,
+    "name": "Wydad Casablanca"
+  },
+  "2071": {
+    "id": 2071,
+    "name": "Maghreb Fes"
+  },
+  "2062": {
+    "id": 2062,
+    "name": "Union Touarga Sport"
   },
   "4831": {
     "id": 4831,
@@ -535,6 +567,14 @@
     "id": 28,
     "name": "Santa Clara"
   },
+  "2059": {
+    "id": 2059,
+    "name": "Ittihad Tanger"
+  },
+  "2070": {
+    "id": 2070,
+    "name": "CODM Meknès"
+  },
   "53": {
     "id": 53,
     "name": "Espanyol"
@@ -590,6 +630,14 @@
   "63": {
     "id": 63,
     "name": "AC Milan"
+  },
+  "8617": {
+    "id": 8617,
+    "name": "Wydad Sportive Témara"
+  },
+  "2069": {
+    "id": 2069,
+    "name": "Difaâ Hassani El-Jadidi"
   },
   "1640": {
     "id": 1640,
@@ -663,6 +711,14 @@
     "id": 3,
     "name": "Aston Villa"
   },
+  "2072": {
+    "id": 2072,
+    "name": "Renaissance Zemamra"
+  },
+  "5186": {
+    "id": 5186,
+    "name": "Moghreb Atlético Tetuán"
+  },
   "65": {
     "id": 65,
     "name": "AS Roma"
@@ -734,6 +790,14 @@
   "1467": {
     "id": 1467,
     "name": "CE Sabadell"
+  },
+  "2060": {
+    "id": 2060,
+    "name": "Hassania d'Agadir"
+  },
+  "4771": {
+    "id": 4771,
+    "name": "Union Sportive Amal Tiznit"
   },
   "10310": {
     "id": 10310,
@@ -1523,22 +1587,6 @@
     "id": 30,
     "name": "FC Alverca"
   },
-  "594": {
-    "id": 594,
-    "name": "RS Berkane"
-  },
-  "2066": {
-    "id": 2066,
-    "name": "Fath Union Sport"
-  },
-  "2069": {
-    "id": 2069,
-    "name": "Difaâ Hassani El-Jadidi"
-  },
-  "2071": {
-    "id": 2071,
-    "name": "Maghreb Fes"
-  },
   "308": {
     "id": 308,
     "name": "Club Tijuana"
@@ -1546,14 +1594,6 @@
   "306": {
     "id": 306,
     "name": "FC Juárez"
-  },
-  "2064": {
-    "id": 2064,
-    "name": "Wydad Casablanca"
-  },
-  "586": {
-    "id": 586,
-    "name": "AS FAR Rabat"
   },
   "2881": {
     "id": 2881,
@@ -1570,14 +1610,6 @@
   "32": {
     "id": 32,
     "name": "Tondela"
-  },
-  "8617": {
-    "id": 8617,
-    "name": "Wydad Sportive Témara"
-  },
-  "2067": {
-    "id": 2067,
-    "name": "Raja Club Athletic"
   },
   "37": {
     "id": 37,
