@@ -1,4 +1,116 @@
 {
+  "4827": {
+    "id": 4827,
+    "name": "AD Fafe"
+  },
+  "4675": {
+    "id": 4675,
+    "name": "USC Paredes"
+  },
+  "33": {
+    "id": 33,
+    "name": "Estoril Praia"
+  },
+  "1311": {
+    "id": 1311,
+    "name": "CS Marítimo"
+  },
+  "56": {
+    "id": 56,
+    "name": "Real Betis"
+  },
+  "45": {
+    "id": 45,
+    "name": "Deportivo Alavés"
+  },
+  "1403": {
+    "id": 1403,
+    "name": "CD Eldense"
+  },
+  "1458": {
+    "id": 1458,
+    "name": "AD Ceuta"
+  },
+  "1616": {
+    "id": 1616,
+    "name": "Stade de Reims"
+  },
+  "1613": {
+    "id": 1613,
+    "name": "Stade Lavallois"
+  },
+  "111": {
+    "id": 111,
+    "name": "Metz"
+  },
+  "1620": {
+    "id": 1620,
+    "name": "Nancy"
+  },
+  "1690": {
+    "id": 1690,
+    "name": "Annecy FC"
+  },
+  "1300": {
+    "id": 1300,
+    "name": "Saint-Étienne"
+  },
+  "3430": {
+    "id": 3430,
+    "name": "Vis Pesaro 1898"
+  },
+  "1280": {
+    "id": 1280,
+    "name": "Delfino Pescara 1936"
+  },
+  "4763": {
+    "id": 4763,
+    "name": "AS Ostiamare Lido Calcio"
+  },
+  "5765": {
+    "id": 5765,
+    "name": "AC Perugia Calcio"
+  },
+  "4805": {
+    "id": 4805,
+    "name": "Scafatese Calcio 1922"
+  },
+  "5045": {
+    "id": 5045,
+    "name": "Giugliano Calcio 1928"
+  },
+  "6191": {
+    "id": 6191,
+    "name": "Casarano Calcio"
+  },
+  "3890": {
+    "id": 3890,
+    "name": "Potenza Calcio"
+  },
+  "7280": {
+    "id": 7280,
+    "name": "Barletta 1922"
+  },
+  "3067": {
+    "id": 3067,
+    "name": "Casertana FC"
+  },
+  "1317": {
+    "id": 1317,
+    "name": "Vizela"
+  },
+  "3334": {
+    "id": 3334,
+    "name": "Leixões SC"
+  },
+  "1268": {
+    "id": 1268,
+    "name": "Leganés"
+  },
+  "3883": {
+    "id": 3883,
+    "name": "Celta Fortuna"
+  },
   "3512": {
     "id": 3512,
     "name": "CD Mafra"
@@ -486,14 +598,6 @@
   "1688": {
     "id": 1688,
     "name": "US Boulogne Côte-d'Opale"
-  },
-  "1616": {
-    "id": 1616,
-    "name": "Stade de Reims"
-  },
-  "1613": {
-    "id": 1613,
-    "name": "Stade Lavallois"
   },
   "1699": {
     "id": 1699,
@@ -1015,14 +1119,6 @@
     "id": 1883,
     "name": "Aldershot Town"
   },
-  "111": {
-    "id": 111,
-    "name": "Metz"
-  },
-  "1620": {
-    "id": 1620,
-    "name": "Nancy"
-  },
   "40": {
     "id": 40,
     "name": "Rayo Vallecano"
@@ -1423,10 +1519,6 @@
     "id": 3516,
     "name": "União de Leiria"
   },
-  "33": {
-    "id": 33,
-    "name": "Estoril Praia"
-  },
   "30": {
     "id": 30,
     "name": "FC Alverca"
@@ -1519,10 +1611,6 @@
     "id": 25,
     "name": "FC Arouca"
   },
-  "1311": {
-    "id": 1311,
-    "name": "CS Marítimo"
-  },
   "8256": {
     "id": 8256,
     "name": "Ranchers Bees"
@@ -1602,157 +1690,5 @@
   "577": {
     "id": 577,
     "name": "Shooting Stars"
-  },
-  "1313": {
-    "id": 1313,
-    "name": "Portimonense SAD"
-  },
-  "10300": {
-    "id": 10300,
-    "name": "Sport Recife U20"
-  },
-  "892": {
-    "id": 892,
-    "name": "Maguary"
-  },
-  "1271": {
-    "id": 1271,
-    "name": "Sampdoria"
-  },
-  "76": {
-    "id": 76,
-    "name": "Hellas Verona"
-  },
-  "237": {
-    "id": 237,
-    "name": "KV Mechelen"
-  },
-  "236": {
-    "id": 236,
-    "name": "SV Zulte Waregem"
-  },
-  "2059": {
-    "id": 2059,
-    "name": "Ittihad Tanger"
-  },
-  "2060": {
-    "id": 2060,
-    "name": "Hassania d'Agadir"
-  },
-  "245": {
-    "id": 245,
-    "name": "KAA Gent"
-  },
-  "233": {
-    "id": 233,
-    "name": "Royal Antwerp FC"
-  },
-  "1275": {
-    "id": 1275,
-    "name": "Cesena"
-  },
-  "72": {
-    "id": 72,
-    "name": "Pisa"
-  },
-  "4771": {
-    "id": 4771,
-    "name": "Union Sportive Amal Tiznit"
-  },
-  "146": {
-    "id": 146,
-    "name": "KRC Genk"
-  },
-  "1827": {
-    "id": 1827,
-    "name": "Lommel SK"
-  },
-  "1598": {
-    "id": 1598,
-    "name": "Virtus Entella"
-  },
-  "1281": {
-    "id": 1281,
-    "name": "Benevento"
-  },
-  "1608": {
-    "id": 1608,
-    "name": "Südtirol"
-  },
-  "1596": {
-    "id": 1596,
-    "name": "Carrarese"
-  },
-  "1607": {
-    "id": 1607,
-    "name": "Mantova"
-  },
-  "1600": {
-    "id": 1600,
-    "name": "Padova"
-  },
-  "64": {
-    "id": 64,
-    "name": "Cremonese"
-  },
-  "3889": {
-    "id": 3889,
-    "name": "Ascoli"
-  },
-  "1605": {
-    "id": 1605,
-    "name": "Catanzaro"
-  },
-  "1276": {
-    "id": 1276,
-    "name": "Empoli"
-  },
-  "3887": {
-    "id": 3887,
-    "name": "Arezzo"
-  },
-  "1601": {
-    "id": 1601,
-    "name": "L.R. Vicenza"
-  },
-  "26": {
-    "id": 26,
-    "name": "AVS - Futebol SAD"
-  },
-  "240": {
-    "id": 240,
-    "name": "RSC Anderlecht"
-  },
-  "244": {
-    "id": 244,
-    "name": "Sint-Truidense VV"
-  },
-  "1597": {
-    "id": 1597,
-    "name": "Modena"
-  },
-  "1393": {
-    "id": 1393,
-    "name": "Palermo"
-  },
-  "2350": {
-    "id": 2350,
-    "name": "Chaves"
-  },
-  "1937": {
-    "id": 1937,
-    "name": "Kashima Antlers"
-  },
-  "1972": {
-    "id": 1972,
-    "name": "Yokohama FC"
-  },
-  "1945": {
-    "id": 1945,
-    "name": "Kashiwa Reysol"
-  },
-  "1939": {
-    "id": 1939,
-    "name": "Gamba Osaka"
   }
 }
