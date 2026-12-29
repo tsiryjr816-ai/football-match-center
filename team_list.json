@@ -103,14 +103,6 @@
     "id": 1286,
     "name": "Monza"
   },
-  "4827": {
-    "id": 4827,
-    "name": "AD Fafe"
-  },
-  "4675": {
-    "id": 4675,
-    "name": "USC Paredes"
-  },
   "33": {
     "id": 33,
     "name": "Estoril Praia"
@@ -199,6 +191,14 @@
     "id": 3067,
     "name": "Casertana FC"
   },
+  "4827": {
+    "id": 4827,
+    "name": "AD Fafe"
+  },
+  "4675": {
+    "id": 4675,
+    "name": "USC Paredes"
+  },
   "1317": {
     "id": 1317,
     "name": "Vizela"
@@ -286,6 +286,14 @@
   "31": {
     "id": 31,
     "name": "Sporting Braga"
+  },
+  "4029": {
+    "id": 4029,
+    "name": "Leça FC"
+  },
+  "4819": {
+    "id": 4819,
+    "name": "CD Trofense"
   },
   "1400": {
     "id": 1400,
@@ -399,6 +407,22 @@
     "id": 112,
     "name": "RC Strasbourg"
   },
+  "594": {
+    "id": 594,
+    "name": "RS Berkane"
+  },
+  "2064": {
+    "id": 2064,
+    "name": "Wydad Casablanca"
+  },
+  "2071": {
+    "id": 2071,
+    "name": "Maghreb Fes"
+  },
+  "2062": {
+    "id": 2062,
+    "name": "Union Touarga Sport"
+  },
   "4823": {
     "id": 4823,
     "name": "UD Santarém"
@@ -447,22 +471,6 @@
     "id": 1395,
     "name": "Albacete Balompié"
   },
-  "594": {
-    "id": 594,
-    "name": "RS Berkane"
-  },
-  "2064": {
-    "id": 2064,
-    "name": "Wydad Casablanca"
-  },
-  "2071": {
-    "id": 2071,
-    "name": "Maghreb Fes"
-  },
-  "2062": {
-    "id": 2062,
-    "name": "Union Touarga Sport"
-  },
   "4831": {
     "id": 4831,
     "name": "GD Vitória Sernache"
@@ -486,14 +494,6 @@
   "1315": {
     "id": 1315,
     "name": "Paços de Ferreira"
-  },
-  "4029": {
-    "id": 4029,
-    "name": "Leça FC"
-  },
-  "4819": {
-    "id": 4819,
-    "name": "CD Trofense"
   },
   "230": {
     "id": 230,
@@ -867,6 +867,14 @@
     "id": 1595,
     "name": "Audace Cerignola"
   },
+  "2060": {
+    "id": 2060,
+    "name": "Hassania d'Agadir"
+  },
+  "4771": {
+    "id": 4771,
+    "name": "Union Sportive Amal Tiznit"
+  },
   "105": {
     "id": 105,
     "name": "Stade Brestois"
@@ -890,14 +898,6 @@
   "1467": {
     "id": 1467,
     "name": "CE Sabadell"
-  },
-  "2060": {
-    "id": 2060,
-    "name": "Hassania d'Agadir"
-  },
-  "4771": {
-    "id": 4771,
-    "name": "Union Sportive Amal Tiznit"
   },
   "10310": {
     "id": 10310,
@@ -1607,6 +1607,18 @@
     "id": 30,
     "name": "FC Alverca"
   },
+  "890": {
+    "id": 890,
+    "name": "CSA"
+  },
+  "879": {
+    "id": 879,
+    "name": "América de Propriá"
+  },
+  "5533": {
+    "id": 5533,
+    "name": "Falcon-SE FC"
+  },
   "308": {
     "id": 308,
     "name": "Club Tijuana"
@@ -1639,6 +1651,14 @@
     "id": 27,
     "name": "Famalicão"
   },
+  "1512": {
+    "id": 1512,
+    "name": "CD Tropezón"
+  },
+  "5047": {
+    "id": 5047,
+    "name": "Rayo Cantabria"
+  },
   "3517": {
     "id": 3517,
     "name": "Penafiel"
@@ -1646,5 +1666,13 @@
   "4829": {
     "id": 4829,
     "name": "Amarante FC"
+  },
+  "821": {
+    "id": 821,
+    "name": "Londrina"
+  },
+  "827": {
+    "id": 827,
+    "name": "Operário-MS"
   }
 }
