@@ -1675,14 +1675,6 @@
     "id": 7102,
     "name": "CRAC"
   },
-  "840": {
-    "id": 840,
-    "name": "Anápolis FC"
-  },
-  "903": {
-    "id": 903,
-    "name": "Ceilândia"
-  },
   "5078": {
     "id": 5078,
     "name": "Sampaio Corrêa"
@@ -1690,6 +1682,14 @@
   "832": {
     "id": 832,
     "name": "Maranhão AC"
+  },
+  "840": {
+    "id": 840,
+    "name": "Anápolis FC"
+  },
+  "903": {
+    "id": 903,
+    "name": "Ceilândia"
   },
   "890": {
     "id": 890,
