@@ -1,4 +1,108 @@
 {
+  "22": {
+    "id": 22,
+    "name": "Sporting CP"
+  },
+  "27": {
+    "id": 27,
+    "name": "Famalicão"
+  },
+  "19": {
+    "id": 19,
+    "name": "Leeds United"
+  },
+  "12": {
+    "id": 12,
+    "name": "Manchester City"
+  },
+  "1480": {
+    "id": 1480,
+    "name": "CE Europa"
+  },
+  "57": {
+    "id": 57,
+    "name": "Real Madrid"
+  },
+  "70": {
+    "id": 70,
+    "name": "Lazio"
+  },
+  "77": {
+    "id": 77,
+    "name": "Inter"
+  },
+  "200": {
+    "id": 200,
+    "name": "Ipswich Town"
+  },
+  "203": {
+    "id": 203,
+    "name": "Coventry City"
+  },
+  "6": {
+    "id": 6,
+    "name": "Fulham"
+  },
+  "9": {
+    "id": 9,
+    "name": "Tottenham Hotspur"
+  },
+  "14": {
+    "id": 14,
+    "name": "Crystal Palace"
+  },
+  "13": {
+    "id": 13,
+    "name": "Chelsea"
+  },
+  "51": {
+    "id": 51,
+    "name": "Athletic Club"
+  },
+  "1260": {
+    "id": 1260,
+    "name": "Deportivo de A Coruña"
+  },
+  "71": {
+    "id": 71,
+    "name": "Atalanta"
+  },
+  "69": {
+    "id": 69,
+    "name": "Como"
+  },
+  "1493": {
+    "id": 1493,
+    "name": "Antequera"
+  },
+  "48": {
+    "id": 48,
+    "name": "Real Sociedad"
+  },
+  "60": {
+    "id": 60,
+    "name": "Lecce"
+  },
+  "74": {
+    "id": 74,
+    "name": "Parma"
+  },
+  "1277": {
+    "id": 1277,
+    "name": "Frosinone"
+  },
+  "66": {
+    "id": 66,
+    "name": "Bologna"
+  },
+  "73": {
+    "id": 73,
+    "name": "Juventus"
+  },
+  "78": {
+    "id": 78,
+    "name": "Torino"
+  },
   "35": {
     "id": 35,
     "name": "FC Porto"
@@ -243,10 +347,6 @@
     "id": 49,
     "name": "Celta Vigo"
   },
-  "1260": {
-    "id": 1260,
-    "name": "Deportivo de A Coruña"
-  },
   "43": {
     "id": 43,
     "name": "Mallorca"
@@ -262,14 +362,6 @@
   "114": {
     "id": 114,
     "name": "Paris Saint-Germain"
-  },
-  "66": {
-    "id": 66,
-    "name": "Bologna"
-  },
-  "73": {
-    "id": 73,
-    "name": "Juventus"
   },
   "2067": {
     "id": 2067,
@@ -299,10 +391,6 @@
     "id": 1400,
     "name": "Real Racing Club"
   },
-  "51": {
-    "id": 51,
-    "name": "Athletic Club"
-  },
   "1259": {
     "id": 1259,
     "name": "Málaga CF"
@@ -326,10 +414,6 @@
   "1388": {
     "id": 1388,
     "name": "CD Tenerife"
-  },
-  "74": {
-    "id": 74,
-    "name": "Parma"
   },
   "62": {
     "id": 62,
@@ -382,14 +466,6 @@
   "4679": {
     "id": 4679,
     "name": "FC Pro Vercelli 1892"
-  },
-  "12": {
-    "id": 12,
-    "name": "Manchester City"
-  },
-  "9": {
-    "id": 9,
-    "name": "Tottenham Hotspur"
   },
   "108": {
     "id": 108,
@@ -455,10 +531,6 @@
     "id": 3402,
     "name": "Académico Viseu FC"
   },
-  "57": {
-    "id": 57,
-    "name": "Real Madrid"
-  },
   "50": {
     "id": 50,
     "name": "Getafe"
@@ -522,22 +594,6 @@
   "75": {
     "id": 75,
     "name": "Udinese"
-  },
-  "71": {
-    "id": 71,
-    "name": "Atalanta"
-  },
-  "69": {
-    "id": 69,
-    "name": "Como"
-  },
-  "60": {
-    "id": 60,
-    "name": "Lecce"
-  },
-  "13": {
-    "id": 13,
-    "name": "Chelsea"
   },
   "4": {
     "id": 4,
@@ -655,10 +711,6 @@
     "id": 4735,
     "name": "CPR Ospitaletto"
   },
-  "77": {
-    "id": 77,
-    "name": "Inter"
-  },
   "61": {
     "id": 61,
     "name": "Sassuolo"
@@ -678,10 +730,6 @@
   "3176": {
     "id": 3176,
     "name": "Perth Glory"
-  },
-  "22": {
-    "id": 22,
-    "name": "Sporting CP"
   },
   "28": {
     "id": 28,
@@ -807,10 +855,6 @@
     "id": 1659,
     "name": "Pau FC"
   },
-  "48": {
-    "id": 48,
-    "name": "Real Sociedad"
-  },
   "58": {
     "id": 58,
     "name": "Osasuna"
@@ -822,10 +866,6 @@
   "1401": {
     "id": 1401,
     "name": "Burgos Club de Fútbol"
-  },
-  "1277": {
-    "id": 1277,
-    "name": "Frosinone"
   },
   "272": {
     "id": 272,
@@ -1067,22 +1107,6 @@
     "id": 229,
     "name": "Hibernian"
   },
-  "6": {
-    "id": 6,
-    "name": "Fulham"
-  },
-  "203": {
-    "id": 203,
-    "name": "Coventry City"
-  },
-  "14": {
-    "id": 14,
-    "name": "Crystal Palace"
-  },
-  "200": {
-    "id": 200,
-    "name": "Ipswich Town"
-  },
   "3256": {
     "id": 3256,
     "name": "Diriyah"
@@ -1090,14 +1114,6 @@
   "264": {
     "id": 264,
     "name": "Al-Shabab"
-  },
-  "78": {
-    "id": 78,
-    "name": "Torino"
-  },
-  "70": {
-    "id": 70,
-    "name": "Lazio"
   },
   "4909": {
     "id": 4909,
@@ -1254,10 +1270,6 @@
   "2389": {
     "id": 2389,
     "name": "Newcastle Jets"
-  },
-  "19": {
-    "id": 19,
-    "name": "Leeds United"
   },
   "10": {
     "id": 10,
@@ -1595,6 +1607,14 @@
     "id": 2341,
     "name": "Melbourne City"
   },
+  "895": {
+    "id": 895,
+    "name": "ABC"
+  },
+  "4659": {
+    "id": 4659,
+    "name": "Campinense"
+  },
   "875": {
     "id": 875,
     "name": "Ypiranga FC"
@@ -1658,37 +1678,5 @@
   "32": {
     "id": 32,
     "name": "Tondela"
-  },
-  "21": {
-    "id": 21,
-    "name": "Casa Pia"
-  },
-  "27": {
-    "id": 27,
-    "name": "Famalicão"
-  },
-  "1512": {
-    "id": 1512,
-    "name": "CD Tropezón"
-  },
-  "5047": {
-    "id": 5047,
-    "name": "Rayo Cantabria"
-  },
-  "3517": {
-    "id": 3517,
-    "name": "Penafiel"
-  },
-  "4829": {
-    "id": 4829,
-    "name": "Amarante FC"
-  },
-  "821": {
-    "id": 821,
-    "name": "Londrina"
-  },
-  "827": {
-    "id": 827,
-    "name": "Operário-MS"
   }
 }

@@ -232,7 +232,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 254,
+            "matches": 253,
             "rounds": 30,
             "start_date": "2026-08-21",
             "end_date": "2027-05-15"
@@ -708,7 +708,7 @@
           {
             "stage": "league-phase",
             "stage_name": "League phase",
-            "matches": 248,
+            "matches": 247,
             "rounds": 30,
             "start_date": "2026-01-30",
             "end_date": "2026-12-06"
@@ -1552,7 +1552,7 @@
           {
             "stage": "preliminary",
             "stage_name": "Preliminary",
-            "matches": 66,
+            "matches": 65,
             "rounds": 1,
             "start_date": "2026-07-22",
             "end_date": "2026-09-02"
@@ -1747,7 +1747,7 @@
           {
             "stage": "round-8",
             "stage_name": "Round 8",
-            "matches": 47,
+            "matches": 46,
             "rounds": 1,
             "start_date": "2026-11-27",
             "end_date": "2026-11-29"
@@ -1755,7 +1755,7 @@
           {
             "stage": "round-of-64",
             "stage_name": "Round of 64",
-            "matches": 33,
+            "matches": 32,
             "rounds": 1,
             "start_date": "2026-12-18",
             "end_date": "2026-12-20"
