@@ -1,4 +1,92 @@
 {
+  "47": {
+    "id": 47,
+    "name": "Valencia"
+  },
+  "45": {
+    "id": 45,
+    "name": "Deportivo Alavés"
+  },
+  "1267": {
+    "id": 1267,
+    "name": "Sporting Gijón"
+  },
+  "44": {
+    "id": 44,
+    "name": "FC Barcelona"
+  },
+  "17": {
+    "id": 17,
+    "name": "Manchester United"
+  },
+  "4": {
+    "id": 4,
+    "name": "Newcastle United"
+  },
+  "62": {
+    "id": 62,
+    "name": "SSC Napoli"
+  },
+  "67": {
+    "id": 67,
+    "name": "Cagliari"
+  },
+  "1388": {
+    "id": 1388,
+    "name": "CD Tenerife"
+  },
+  "52": {
+    "id": 52,
+    "name": "Sevilla"
+  },
+  "1398": {
+    "id": 1398,
+    "name": "CD Castellón"
+  },
+  "56": {
+    "id": 56,
+    "name": "Real Betis"
+  },
+  "61": {
+    "id": 61,
+    "name": "Sassuolo"
+  },
+  "75": {
+    "id": 75,
+    "name": "Udinese"
+  },
+  "268": {
+    "id": 268,
+    "name": "Al-Fateh"
+  },
+  "267": {
+    "id": 267,
+    "name": "Al-Nassr"
+  },
+  "261": {
+    "id": 261,
+    "name": "Al-Kholood"
+  },
+  "271": {
+    "id": 271,
+    "name": "Al-Ittihad"
+  },
+  "269": {
+    "id": 269,
+    "name": "Al-Fayha"
+  },
+  "259": {
+    "id": 259,
+    "name": "Neom SC"
+  },
+  "479": {
+    "id": 479,
+    "name": "Saudi Arabia"
+  },
+  "692": {
+    "id": 692,
+    "name": "Palestine"
+  },
   "22": {
     "id": 22,
     "name": "Sporting CP"
@@ -215,14 +303,6 @@
     "id": 1311,
     "name": "CS Marítimo"
   },
-  "56": {
-    "id": 56,
-    "name": "Real Betis"
-  },
-  "45": {
-    "id": 45,
-    "name": "Deportivo Alavés"
-  },
   "1403": {
     "id": 1403,
     "name": "CD Eldense"
@@ -351,10 +431,6 @@
     "id": 43,
     "name": "Mallorca"
   },
-  "1267": {
-    "id": 1267,
-    "name": "Sporting Gijón"
-  },
   "99": {
     "id": 99,
     "name": "RC Lens"
@@ -403,21 +479,9 @@
     "id": 42,
     "name": "Real Oviedo"
   },
-  "1398": {
-    "id": 1398,
-    "name": "CD Castellón"
-  },
   "1266": {
     "id": 1266,
     "name": "UD Las Palmas"
-  },
-  "1388": {
-    "id": 1388,
-    "name": "CD Tenerife"
-  },
-  "62": {
-    "id": 62,
-    "name": "SSC Napoli"
   },
   "3886": {
     "id": 3886,
@@ -591,14 +655,6 @@
     "id": 100,
     "name": "Olympique Lyonnais"
   },
-  "75": {
-    "id": 75,
-    "name": "Udinese"
-  },
-  "4": {
-    "id": 4,
-    "name": "Newcastle United"
-  },
   "3786": {
     "id": 3786,
     "name": "AS Gubbio 1910"
@@ -683,10 +739,6 @@
     "id": 41,
     "name": "Villarreal"
   },
-  "52": {
-    "id": 52,
-    "name": "Sevilla"
-  },
   "1265": {
     "id": 1265,
     "name": "Córdoba"
@@ -727,10 +779,6 @@
     "id": 4735,
     "name": "CPR Ospitaletto"
   },
-  "61": {
-    "id": 61,
-    "name": "Sassuolo"
-  },
   "4826": {
     "id": 4826,
     "name": "Vitória SC B"
@@ -762,10 +810,6 @@
   "53": {
     "id": 53,
     "name": "Espanyol"
-  },
-  "44": {
-    "id": 44,
-    "name": "FC Barcelona"
   },
   "1261": {
     "id": 1261,
@@ -942,10 +986,6 @@
   "46": {
     "id": 46,
     "name": "Levante UD"
-  },
-  "47": {
-    "id": 47,
-    "name": "Valencia"
   },
   "39": {
     "id": 39,
@@ -1247,14 +1287,6 @@
     "id": 227,
     "name": "Dundee United"
   },
-  "17": {
-    "id": 17,
-    "name": "Manchester United"
-  },
-  "67": {
-    "id": 67,
-    "name": "Cagliari"
-  },
   "2342": {
     "id": 2342,
     "name": "Sydney FC"
@@ -1278,10 +1310,6 @@
   "219": {
     "id": 219,
     "name": "Sheffield United"
-  },
-  "267": {
-    "id": 267,
-    "name": "Al-Nassr"
   },
   "262": {
     "id": 262,
@@ -1519,10 +1547,6 @@
     "id": 212,
     "name": "Portsmouth"
   },
-  "259": {
-    "id": 259,
-    "name": "Neom SC"
-  },
   "258": {
     "id": 258,
     "name": "Al-Ahli"
@@ -1530,10 +1554,6 @@
   "2415": {
     "id": 2415,
     "name": "Abha"
-  },
-  "268": {
-    "id": 268,
-    "name": "Al-Fateh"
   },
   "210": {
     "id": 210,
@@ -1567,17 +1587,9 @@
     "id": 7810,
     "name": "Adelaide United"
   },
-  "271": {
-    "id": 271,
-    "name": "Al-Ittihad"
-  },
   "266": {
     "id": 266,
     "name": "Al-Taawoun"
-  },
-  "261": {
-    "id": 261,
-    "name": "Al-Kholood"
   },
   "257": {
     "id": 257,
@@ -1586,10 +1598,6 @@
   "260": {
     "id": 260,
     "name": "Al-Ettifaq"
-  },
-  "269": {
-    "id": 269,
-    "name": "Al-Fayha"
   },
   "4126": {
     "id": 4126,
@@ -1606,125 +1614,5 @@
   "2341": {
     "id": 2341,
     "name": "Melbourne City"
-  },
-  "905": {
-    "id": 905,
-    "name": "ASA"
-  },
-  "10326": {
-    "id": 10326,
-    "name": "AA Guarany"
-  },
-  "895": {
-    "id": 895,
-    "name": "ABC"
-  },
-  "4659": {
-    "id": 4659,
-    "name": "Campinense"
-  },
-  "6849": {
-    "id": 6849,
-    "name": "Estrela do Norte FC"
-  },
-  "869": {
-    "id": 869,
-    "name": "Desportiva Ferroviária"
-  },
-  "875": {
-    "id": 875,
-    "name": "Ypiranga FC"
-  },
-  "897": {
-    "id": 897,
-    "name": "São Luiz"
-  },
-  "906": {
-    "id": 906,
-    "name": "Caxias"
-  },
-  "10327": {
-    "id": 10327,
-    "name": "Passo Fundo"
-  },
-  "321": {
-    "id": 321,
-    "name": "Tigres UANL"
-  },
-  "4216": {
-    "id": 4216,
-    "name": "Club Jaiba Brava"
-  },
-  "2910": {
-    "id": 2910,
-    "name": "Lusitânia Lourosa"
-  },
-  "3516": {
-    "id": 3516,
-    "name": "União de Leiria"
-  },
-  "30": {
-    "id": 30,
-    "name": "FC Alverca"
-  },
-  "874": {
-    "id": 874,
-    "name": "Uberlândia EC"
-  },
-  "7102": {
-    "id": 7102,
-    "name": "CRAC"
-  },
-  "5078": {
-    "id": 5078,
-    "name": "Sampaio Corrêa"
-  },
-  "832": {
-    "id": 832,
-    "name": "Maranhão AC"
-  },
-  "840": {
-    "id": 840,
-    "name": "Anápolis FC"
-  },
-  "903": {
-    "id": 903,
-    "name": "Ceilândia"
-  },
-  "890": {
-    "id": 890,
-    "name": "CSA"
-  },
-  "879": {
-    "id": 879,
-    "name": "América de Propriá"
-  },
-  "5533": {
-    "id": 5533,
-    "name": "Falcon-SE FC"
-  },
-  "308": {
-    "id": 308,
-    "name": "Club Tijuana"
-  },
-  "306": {
-    "id": 306,
-    "name": "FC Juárez"
-  },
-  "2881": {
-    "id": 2881,
-    "name": "SL Benfica B"
-  },
-  "5023": {
-    "id": 5023,
-    "name": "Sporting CP B U21"
-  },
-  "1312": {
-    "id": 1312,
-    "name": "Feirense"
-  },
-  "32": {
-    "id": 32,
-    "name": "Tondela"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "count": 9648,
+  "count": 9711,
   "next": "https://sports.bzzoiro.com/api/v2/teams/?limit=50&offset=50",
   "previous": null,
   "results": [
@@ -247,6 +247,15 @@
       "venue_id": null
     },
     {
+      "id": 10348,
+      "name": "35-e Skola",
+      "short_name": "SKO",
+      "country": "",
+      "country_code": "",
+      "gender": "",
+      "venue_id": null
+    },
+    {
       "id": 7954,
       "name": "AaB U19",
       "short_name": "AAB",
@@ -442,15 +451,6 @@
       "country": "",
       "country_code": "",
       "gender": "",
-      "venue_id": null
-    },
-    {
-      "id": 3739,
-      "name": "AD Alcorcón B",
-      "short_name": "ALC",
-      "country": "",
-      "country_code": "",
-      "gender": "M",
       "venue_id": null
     }
   ]
