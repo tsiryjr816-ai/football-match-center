@@ -5,7 +5,7 @@
   "results": [
     {
       "id": 30,
-      "name": "Africa Cup of Nations 2025",
+      "name": "Africa Cup of Nations 2023",
       "country": "Africa",
       "is_women": false,
       "is_active": true,
@@ -318,12 +318,21 @@
         "start_date": "2027-01-01",
         "end_date": "2027-12-31",
         "is_current": true,
-        "stages": []
+        "stages": [
+          {
+            "stage": "regular-season",
+            "stage_name": "Regular season",
+            "matches": 225,
+            "rounds": 15,
+            "start_date": "2027-01-24",
+            "end_date": "2027-05-09"
+          }
+        ]
       }
     },
     {
       "id": 68,
-      "name": "AFC Asian Cup 2027",
+      "name": "AFC Asian Cup 2023",
       "country": "Asia",
       "is_women": false,
       "is_active": true,
@@ -780,7 +789,16 @@
         "start_date": "2027-01-01",
         "end_date": "2027-12-31",
         "is_current": true,
-        "stages": []
+        "stages": [
+          {
+            "stage": "regular-season",
+            "stage_name": "Regular season",
+            "matches": 10,
+            "rounds": 1,
+            "start_date": "2027-01-22",
+            "end_date": "2027-01-22"
+          }
+        ]
       }
     },
     {
@@ -911,7 +929,16 @@
         "start_date": "2027-01-01",
         "end_date": "2027-12-31",
         "is_current": true,
-        "stages": []
+        "stages": [
+          {
+            "stage": "regular-season",
+            "stage_name": "Regular season",
+            "matches": 22,
+            "rounds": 3,
+            "start_date": "2027-01-30",
+            "end_date": "2027-10-31"
+          }
+        ]
       }
     },
     {
@@ -1102,7 +1129,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 577,
+            "matches": 579,
             "rounds": 46,
             "start_date": "2026-08-15",
             "end_date": "2027-05-08"
@@ -1127,7 +1154,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 565,
+            "matches": 566,
             "rounds": 46,
             "start_date": "2026-08-15",
             "end_date": "2027-05-08"
@@ -1152,7 +1179,7 @@
           {
             "stage": "regular-season",
             "stage_name": "Regular season",
-            "matches": 565,
+            "matches": 566,
             "rounds": 46,
             "start_date": "2026-08-08",
             "end_date": "2027-04-24"
@@ -1737,7 +1764,16 @@
         "start_date": "2027-01-01",
         "end_date": "2027-12-31",
         "is_current": true,
-        "stages": []
+        "stages": [
+          {
+            "stage": "regular-season",
+            "stage_name": "Regular season",
+            "matches": 132,
+            "rounds": 0,
+            "start_date": "2027-04-02",
+            "end_date": "2027-08-30"
+          }
+        ]
       }
     },
     {

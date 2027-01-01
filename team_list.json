@@ -183,6 +183,14 @@
     "id": 262,
     "name": "Al-Hilal"
   },
+  "1292": {
+    "id": 1292,
+    "name": "SpVgg Greuther Fürth"
+  },
+  "1831": {
+    "id": 1831,
+    "name": "SV Wehen Wiesbaden"
+  },
   "3176": {
     "id": 3176,
     "name": "Perth Glory"
@@ -342,6 +350,14 @@
   "259": {
     "id": 259,
     "name": "Neom SC"
+  },
+  "82": {
+    "id": 82,
+    "name": "VfL Wolfsburg"
+  },
+  "3298": {
+    "id": 3298,
+    "name": "FC Ararat-Armenia"
   },
   "479": {
     "id": 479,
@@ -511,6 +527,30 @@
     "id": 48,
     "name": "Real Sociedad"
   },
+  "1830": {
+    "id": 1830,
+    "name": "Eintracht Braunschweig"
+  },
+  "2879": {
+    "id": 2879,
+    "name": "SV Waldhof Mannheim"
+  },
+  "1295": {
+    "id": 1295,
+    "name": "Darmstadt 98"
+  },
+  "246": {
+    "id": 246,
+    "name": "FC Zürich"
+  },
+  "402": {
+    "id": 402,
+    "name": "Shakhtar Donetsk"
+  },
+  "1364": {
+    "id": 1364,
+    "name": "FC Aarau"
+  },
   "60": {
     "id": 60,
     "name": "Lecce"
@@ -527,6 +567,14 @@
     "id": 66,
     "name": "Bologna"
   },
+  "184": {
+    "id": 184,
+    "name": "Samsunspor"
+  },
+  "148": {
+    "id": 148,
+    "name": "BSC Young Boys"
+  },
   "73": {
     "id": 73,
     "name": "Juventus"
@@ -534,6 +582,14 @@
   "78": {
     "id": 78,
     "name": "Torino"
+  },
+  "1847": {
+    "id": 1847,
+    "name": "FC Hansa Rostock"
+  },
+  "1850": {
+    "id": 1850,
+    "name": "VfB Lübeck"
   },
   "6848": {
     "id": 6848,
@@ -671,6 +727,38 @@
     "id": 1286,
     "name": "Monza"
   },
+  "79": {
+    "id": 79,
+    "name": "FC Bayern München"
+  },
+  "122": {
+    "id": 122,
+    "name": "AFC Ajax"
+  },
+  "86": {
+    "id": 86,
+    "name": "TSG Hoffenheim"
+  },
+  "121": {
+    "id": 121,
+    "name": "Bodø/Glimt"
+  },
+  "1865": {
+    "id": 1865,
+    "name": "SG Dynamo Dresden"
+  },
+  "1840": {
+    "id": 1840,
+    "name": "1. FC Saarbrücken"
+  },
+  "90": {
+    "id": 90,
+    "name": "FC Augsburg"
+  },
+  "1294": {
+    "id": 1294,
+    "name": "FC Ingolstadt 04"
+  },
   "33": {
     "id": 33,
     "name": "Estoril Praia"
@@ -774,6 +862,22 @@
   "3883": {
     "id": 3883,
     "name": "Celta Fortuna"
+  },
+  "84": {
+    "id": 84,
+    "name": "VfB Stuttgart"
+  },
+  "2871": {
+    "id": 2871,
+    "name": "SC Austria Lustenau"
+  },
+  "95": {
+    "id": 95,
+    "name": "Borussia M'gladbach"
+  },
+  "1293": {
+    "id": 1293,
+    "name": "SC Paderborn 07"
   },
   "3512": {
     "id": 3512,
