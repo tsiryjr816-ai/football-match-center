@@ -1087,14 +1087,6 @@
     "id": 207,
     "name": "Middlesbrough"
   },
-  "2763": {
-    "id": 2763,
-    "name": "KV Kortrijk"
-  },
-  "3853": {
-    "id": 3853,
-    "name": "VfL Osnabrück"
-  },
   "1865": {
     "id": 1865,
     "name": "SG Dynamo Dresden"
@@ -1102,6 +1094,14 @@
   "148": {
     "id": 148,
     "name": "BSC Young Boys"
+  },
+  "2763": {
+    "id": 2763,
+    "name": "KV Kortrijk"
+  },
+  "3853": {
+    "id": 3853,
+    "name": "VfL Osnabrück"
   },
   "921": {
     "id": 921,
@@ -1327,6 +1327,14 @@
     "id": 93,
     "name": "1. FSV Mainz 05"
   },
+  "7891": {
+    "id": 7891,
+    "name": "Jong PSV Eindhoven"
+  },
+  "1325": {
+    "id": 1325,
+    "name": "Almere City FC"
+  },
   "2051": {
     "id": 2051,
     "name": "Roda JC Kerkrade"
@@ -1366,6 +1374,14 @@
   "170": {
     "id": 170,
     "name": "Fortuna Sittard"
+  },
+  "926": {
+    "id": 926,
+    "name": "Real Madrid"
+  },
+  "925": {
+    "id": 925,
+    "name": "Logroño United"
   },
   "258": {
     "id": 258,
